@@ -1,0 +1,815 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>hdWGCNA App</title>
+  <style>
+    :root { font-family: Inter, "Noto Sans TC", "PingFang TC", system-ui, sans-serif; color: #193238; background: #f5f8f5; }
+    * { box-sizing: border-box; }
+    [hidden] { display: none !important; }
+    body { margin: 0; }
+    button, input, select { font: inherit; }
+    button { cursor: pointer; }
+    .shell { display: grid; grid-template-columns: 248px minmax(0, 1fr); min-height: 100vh; transition: grid-template-columns .2s ease; }
+    .shell.rail-collapsed { grid-template-columns: 72px minmax(0, 1fr); }
+    .rail { background: #193d40; color: #d7e8e5; padding: 26px 16px; display: flex; flex-direction: column; }
+    .rail-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 5px; }
+    .brand { display: flex; align-items: center; gap: 11px; padding: 0 10px 33px; }
+    .brand-copy { min-width: 0; }
+    .rail-toggle { flex: none; width: 30px; height: 30px; display: grid; place-items: center; border: 1px solid #5b8580; border-radius: 8px; background: transparent; color: #cce9e2; font-size: 17px; }
+    .rail-toggle:hover { background: #285154; }
+    .mark { width: 36px; height: 36px; display: grid; place-items: center; border: 1px solid #7ab9ac; border-radius: 11px; color: #a5ddcf; font-size: 19px; }
+    .brand strong { display: block; color: #fff; font-size: 15px; }
+    .brand small { color: #9dbfba; font-size: 10px; letter-spacing: .13em; }
+    .rail-label { color: #93b8b1; font-size: 10px; font-weight: 800; letter-spacing: .16em; margin: 0 10px 13px; }
+    .nav { display: grid; gap: 4px; }
+    .nav-item { display: flex; align-items: center; gap: 10px; width: 100%; padding: 11px 12px; border: 0; border-radius: 10px; color: #bdd1ce; background: transparent; font-size: 12px; text-align: left; }
+    button.nav-item:not(:disabled):hover { background: #285154; }
+    .nav-item.active { color: #185e58; font-weight: 700; background: #edf8f2; }
+    .nav-item.locked { opacity: .55; }
+    .number { width: 22px; height: 22px; flex: none; display: grid; place-items: center; border: 1px solid #6f9994; border-radius: 6px; font-size: 10px; }
+    .active .number { background: #d8f3e9; border-color: #d8f3e9; color: #1b625c; }
+    .shell.rail-collapsed .rail { padding-inline: 10px; }
+    .shell.rail-collapsed .rail-top { flex-direction: column; align-items: center; }
+    .shell.rail-collapsed .brand { padding: 0 0 14px; }
+    .shell.rail-collapsed .brand-copy, .shell.rail-collapsed .rail-label, .shell.rail-collapsed .nav-text { display: none; }
+    .shell.rail-collapsed .nav-item { justify-content: center; padding: 10px 0; }
+    .main { min-width: 0; padding: 26px clamp(22px, 4vw, 72px) 42px; }
+    .topbar { display: flex; justify-content: space-between; gap: 12px; align-items: center; color: #687d7e; font-size: 11px; }
+    .topbar b { color: #294b4d; }
+    .topbar-actions { display: flex; align-items: center; gap: 9px; }
+    .keep-visible { border: 1px solid #b9d6ca; border-radius: 99px; background: #fff; color: #276a61; padding: 7px 11px; font-size: 11px; font-weight: 700; white-space: nowrap; }
+    .keep-visible:hover { background: #eef7f3; }
+    .keep-visible:disabled { cursor: not-allowed; color: #819a91; border-color: #d9e4df; background: #f5f8f6; }
+    .pip-panel { display: none; min-height: 100vh; padding: 18px; flex-direction: column; gap: 10px; background: #f5f8f5; }
+    .pip-panel h1 { margin: 0; font-size: 16px; color: #193d40; }
+    .pip-panel p { margin: 0; color: #5f7774; font-size: 12px; line-height: 1.45; }
+    .pip-panel .button { margin-top: auto; }
+    html[data-display-mode="pip"] .shell { display: none; }
+    html[data-display-mode="pip"] .pip-panel { display: flex; }
+    .page { max-width: 1080px; margin: 37px auto 0; }
+    .eyebrow { color: #177973; font-size: 11px; font-weight: 800; letter-spacing: .16em; }
+    h1 { font-size: clamp(29px, 3vw, 40px); line-height: 1.18; letter-spacing: -.05em; margin: 11px 0 9px; }
+    .lead { color: #667b7d; line-height: 1.7; font-size: 14px; max-width: 730px; margin: 0; }
+    .progress { display: flex; align-items: center; gap: 10px; margin: 27px 0 25px; color: #78908f; font-size: 11px; }
+    .track { flex: 1; height: 7px; border-radius: 99px; background: #dcebe6; overflow: hidden; }
+    .track i { display: block; height: 100%; width: 17%; background: #6cbbab; border-radius: inherit; }
+    .grid { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(270px, .9fr); gap: 20px; align-items: start; }
+    .card { background: #fff; border: 1px solid #dce7e3; border-radius: 16px; box-shadow: 0 15px 44px rgba(21, 64, 61, .06); padding: 25px 27px; }
+    .card-head { display: flex; gap: 12px; align-items: flex-start; margin-bottom: 21px; }
+    .icon { width: 34px; height: 34px; flex: none; display: grid; place-items: center; color: #12736e; background: #e9f5f1; border-radius: 10px; font-size: 17px; }
+    h2 { font-size: 17px; letter-spacing: -.02em; margin: 1px 0 4px; }
+    .card-head p { font-size: 12px; line-height: 1.55; color: #738486; margin: 0; }
+    .field { margin-bottom: 19px; }
+    .field label { display: block; font-size: 12px; font-weight: 800; margin-bottom: 8px; }
+    .required { color: #bd6354; }
+    .field input, .field select { width: 100%; height: 45px; border: 1px solid #c9d8d3; border-radius: 9px; padding: 0 13px; outline: none; color: #193238; background: #fff; font-size: 13px; }
+    .field select[multiple] { height: auto; min-height: 180px; padding: 8px 10px; }
+    .field select[multiple] option { padding: 5px 3px; }
+    .pathway-options { max-height: 260px; overflow-y: auto; overflow-anchor: none; border: 1px solid #c9d8d3; border-radius: 9px; padding: 6px; background: #fff; }
+    .pathway-options .grouping-option input { flex-shrink: 0; }
+    .pathway-options .grouping-option:has(input:checked) { background: #e9f5ef; }
+    .module-genes-table { width:100%; border-collapse:collapse; font-size:13px; }
+    .module-genes-table th, .module-genes-table td { padding:10px 12px; text-align:left; border-bottom:1px solid #edf1ee; }
+    .module-genes-table th { background:#f3f7f5; }
+    .module-genes-table th:last-child, .module-genes-table td:last-child { text-align:right; font-variant-numeric:tabular-nums; }
+    .module-genes-table th button { font:inherit; font-weight:700; color:inherit; border:0; background:none; cursor:pointer; }
+    .module-genes-pager { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:12px; margin-top:16px; }
+    .module-genes-pager > div { display:flex; gap:8px; }
+    .pathway-selections { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+    .pathway-selections button { border: 1px solid #c9d8d3; border-radius: 8px; padding: 6px 9px; background: #eef6f2; color: #193238; text-align: left; font-size: 12px; cursor: pointer; }
+    .field input:focus, .field select:focus { border-color: #3a9b91; box-shadow: 0 0 0 3px #e1f3ee; }
+    .field input::placeholder { color: #a4b2b1; }
+    .hint, .error { font-size: 11px; margin: 7px 0 0; line-height: 1.55; color: #78908f; }
+    .error { display: none; color: #ad4c43; }
+    .field.invalid input { border-color: #c46d62; }
+    .field.invalid select { border-color: #c46d62; }
+    .field.invalid .error { display: block; }
+    .actions { display: flex; gap: 9px; flex-wrap: wrap; align-items: center; margin-top: 21px; }
+    .button { min-height: 41px; padding: 10px 15px; border-radius: 9px; border: 1px solid transparent; font-size: 12px; font-weight: 800; }
+    .button.primary { color: #fff; background: #126f70; }
+    .button.primary:hover:not(:disabled) { background: #0d595b; }
+    .button.secondary { color: #1b6664; background: #fff; border-color: #c5dbd5; }
+    .button.secondary:hover:not(:disabled) { background: #eef7f3; }
+    .button:disabled { color: #90a2a0; background: #fff; border-color: #dce7e3; cursor: not-allowed; }
+    .empty { min-height: 140px; display: grid; place-items: center; text-align: center; border: 1px dashed #d0ded9; border-radius: 10px; background: #fbfdfc; padding: 20px; }
+    .empty b { display: block; font-size: 12px; margin-bottom: 5px; }
+    .empty span { color: #78908f; font-size: 11px; line-height: 1.6; }
+    .empty-icon { width: 35px; height: 35px; border-radius: 50%; margin: 0 auto 10px; display: grid; place-items: center; color: #378c83; background: #e8f5ef; }
+    .result { display: none; }
+    .result.show { display: block; }
+    .result-head { display: flex; justify-content: space-between; align-items: center; font-size: 12px; margin-bottom: 12px; }
+    .demo { background: #fff5e7; color: #9a612c; border: 1px solid #f0d7b3; padding: 4px 8px; border-radius: 99px; font-size: 10px; font-weight: 800; }
+    .demo.live { background: #e7f4ef; color: #126f70; border-color: #c8e6da; }
+    .inspection-message { padding: 15px; border-radius: 9px; background: #f0f7f4; color: #3b6967; font-size: 12px; line-height: 1.6; }
+    .inspection-message.failure { background: #fff1ed; color: #9f4b40; }
+    .metrics { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
+    .metric { background: #f3f8f6; border-radius: 8px; padding: 10px; }
+    .metric b { display: block; font-size: 17px; }
+    .metric span { display: block; color: #788a8b; font-size: 10px; margin-top: 2px; }
+    .columns { margin-top: 15px; padding-top: 13px; border-top: 1px solid #e2ebe7; font-size: 11px; }
+    .chips { display: flex; gap: 5px; flex-wrap: wrap; margin-top: 9px; }
+    .chip { padding: 5px 7px; color: #4a6c6a; background: #f3f7f5; border: 1px solid #e0e9e5; border-radius: 6px; font-size: 10px; }
+    .footer { display: flex; justify-content: space-between; align-items: center; gap: 16px; border-top: 1px solid #dce7e3; margin-top: 23px; padding: 17px 3px 0; }
+    .footer .button { margin-left: auto; }
+    .footer .button.secondary { margin-left: 0; }
+    .footer .button[id^="next-"] { margin-left: auto; }
+    .section-title { margin: 0 0 18px; padding-bottom: 13px; border-bottom: 1px solid #e2ebe7; font-size: 12px; font-weight: 800; color: #336d68; text-transform: uppercase; letter-spacing: .08em; }
+    .param-group { border: 1px solid #dce7e3; border-radius: 10px; background: #fff; margin-top: 10px; }
+    .param-group > summary { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 15px 17px; color: #193d40; font-size: 13px; font-weight: 800; cursor: pointer; list-style: none; }
+    .param-group > summary::-webkit-details-marker { display: none; }
+    .param-group > summary::after { content: '⌄'; margin-left: auto; color: #59817c; font-size: 16px; font-weight: 400; }
+    .param-group[open] > summary::after { transform: rotate(180deg); }
+    .param-group > summary small { color: #78908f; font-size: 11px; font-weight: 500; }
+    .param-group-body { padding: 0 17px 3px; border-top: 1px solid #e7efeb; }
+    .param-group-body > .field-row:first-child, .param-group-body > .field:first-child { margin-top: 17px; }
+    .param-group-body .field:last-child, .param-group-body .field-row:last-child .field { margin-bottom: 15px; }
+    .param-group-body .actions { margin: 0 0 15px; }
+    .compact-help { margin-top: 13px; color: #607e79; font-size: 11px; }
+    .compact-help summary { cursor: pointer; color: #1b6664; font-weight: 700; }
+    .compact-help p { max-width: 550px; line-height: 1.6; margin: 8px 0 0; }
+    .field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; }
+    .field-row .field { min-width: 0; }
+    .grouping-picker { position: relative; }
+    .grouping-picker summary { display: flex; align-items: center; justify-content: space-between; min-height: 45px; padding: 0 13px; border: 1px solid #c9d8d3; border-radius: 9px; color: #193238; background: #fff; font-size: 13px; cursor: pointer; list-style: none; }
+    .grouping-picker summary::-webkit-details-marker { display: none; }
+    .grouping-picker summary::after { content: '⌄'; color: #59817c; font-size: 16px; }
+    .grouping-picker[open] summary { border-color: #3a9b91; box-shadow: 0 0 0 3px #e1f3ee; }
+    .grouping-options { position: absolute; z-index: 8; top: calc(100% + 5px); left: 0; right: 0; max-height: 220px; overflow-y: auto; padding: 6px; border: 1px solid #c9d8d3; border-radius: 9px; background: #fff; box-shadow: 0 14px 28px rgba(21, 64, 61, .13); }
+    .grouping-option { display: flex !important; align-items: center; gap: 9px; margin: 0 !important; padding: 8px 9px; border-radius: 6px; font-size: 12px !important; font-weight: 500 !important; cursor: pointer; }
+    .grouping-option:hover { background: #eff7f3; }
+    .grouping-option input { width: 15px !important; height: 15px !important; padding: 0 !important; accent-color: #126f70; }
+    .enrichr-search { width: calc(100% - 12px) !important; margin: 6px !important; }
+    .enrichr-picker .grouping-options { max-height: 300px; }
+    .prepare-card { max-width: 900px; margin: 0 auto; }
+    .ready-note { padding: 12px; border-radius: 8px; color: #236d64; background: #e9f5ef; font-size: 11px; line-height: 1.5; margin-top: 16px; }
+    .ready-note.problem { color: #9f4b40; background: #fff1ed; }
+    .analysis-overlay { position: fixed; inset: 0; z-index: 1000; display: grid; place-items: center; padding: 24px; background: rgba(13, 42, 44, .62); backdrop-filter: blur(5px); }
+    .analysis-overlay-card { width: min(100%, 420px); padding: 35px 32px; border-radius: 18px; background: #fff; box-shadow: 0 24px 80px rgba(4, 29, 31, .28); text-align: center; }
+    .analysis-spinner { width: 54px; height: 54px; margin: 0 auto 23px; border: 5px solid #dceee8; border-top-color: #137b73; border-radius: 50%; animation: analysis-spin .8s linear infinite; }
+    @keyframes analysis-spin { to { transform: rotate(360deg); } }
+    .analysis-overlay-card h2 { margin: 0 0 9px; color: #193d40; font-size: 19px; }
+    .analysis-overlay-card p { margin: 0; color: #617b79; font-size: 13px; line-height: 1.6; }
+    .analysis-elapsed { display: inline-block; margin-top: 18px; padding: 6px 11px; border-radius: 99px; color: #236d64; background: #e9f5ef; font-size: 11px; font-weight: 800; }
+    @media (prefers-reduced-motion: reduce) { .analysis-spinner { animation-duration: 2s; } }
+    .output-list { display: grid; gap: 9px; }
+    .output-row { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 13px 15px; border: 1px solid #e1ebe7; border-radius: 9px; background: #fbfdfc; font-size: 12px; }
+    .output-row span { color: #78908f; font-size: 11px; text-align: right; }
+    .review-list { display: grid; gap: 10px; }
+    .review-row { display: grid; grid-template-columns: 145px minmax(0, 1fr) auto; gap: 12px; align-items: start; padding: 13px 0; border-bottom: 1px solid #e2ebe7; font-size: 12px; }
+    .review-row:last-child { border-bottom: 0; }
+    .review-row b { color: #336d68; }
+    .review-row span { overflow-wrap: anywhere; line-height: 1.6; }
+    .review-row button { border: 0; background: transparent; color: #126f70; font-weight: 800; }
+    .module-result-tabs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; padding: 5px; margin: 20px 0 14px; border-radius: 12px; background: #e5eeea; }
+    .downstream-result-tabs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .module-result-tabs [role="tab"] { flex: 1; padding: 11px 14px; border: 0; border-radius: 8px; background: transparent; color: #506d68; font-size: 12px; font-weight: 700; white-space: normal; overflow-wrap: anywhere; }
+    .module-result-tabs [role="tab"][aria-selected="true"] { background: #fff; color: #176c63; box-shadow: 0 1px 4px #193d4014; }
+    .module-result-tabs [role="tab"]:focus-visible { outline: 2px solid #177973; outline-offset: -2px; }
+    .module-result-panel .figure-frame { min-height: 320px; background: #fff; }
+    .module-result-panel .figure-frame img { width: 100%; height: auto; max-height: none; }
+    .figure-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; margin: 0 0 20px; }
+    .figure-card { min-width: 0; }
+    .figure-card h2 { font-size: 15px; }
+    .figure-frame { min-height: 235px; display: grid; place-items: center; overflow: hidden; border: 1px dashed #cdded8; border-radius: 11px; background: #f8fbf9; text-align: center; }
+    .figure-frame img { display: block; width: 100%; height: auto; max-height: 460px; object-fit: contain; }
+    .figure-empty { padding: 24px; color: #78908f; font-size: 12px; line-height: 1.6; }
+    .figure-empty b { display: block; margin-bottom: 5px; color: #305f5b; }
+    .figure-empty .empty-icon { margin-bottom: 12px; }
+    .figure-status { display: inline-block; margin-top: 10px; padding: 4px 8px; border-radius: 99px; background: #e9f0ed; color: #5f7874; font-size: 10px; font-weight: 800; }
+    .figure-status.available { background: #e5f4ed; color: #1b756b; }
+    .figure-description { margin: 10px 0 0; font-size: 11px; line-height: 1.5; color: #718886; }
+    .network-layout { display: block; }
+    .network-plots { margin-bottom: 20px; }
+    .network-layout .figure-frame { min-height: 320px; }
+    @media (max-width: 750px) { .module-result-tabs { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 650px) { .field-row { grid-template-columns: 1fr; gap: 0; } }
+    @media (max-width: 960px) { .shell:not(.rail-collapsed) { grid-template-columns: 205px minmax(0, 1fr); } .grid { grid-template-columns: 1fr; } }
+    @media (max-width: 750px) { .figure-grid { grid-template-columns: 1fr; } }
+    @media (max-width: 650px) { .shell, .shell.rail-collapsed { display: block; } .rail { padding: 12px 17px; } .rail-top { align-items: center; } .brand { padding: 0; } .brand small, .rail-label { display: none; } .rail-toggle { display: none; } .nav { grid-template-columns: repeat(7, 1fr); margin-top: 12px; } .nav-item { justify-content: center; padding: 8px 0; } .nav-text { display: none; } .main { padding: 18px 17px 28px; } .page { margin-top: 30px; } .card { padding: 20px; } .footer { flex-direction: column; align-items: flex-start; } .footer .button[id^="next-"] { margin-left: 0; } }
+    #module-hubs-table { width:100%; border-collapse:collapse; font-size:13px; }
+    #module-hubs-table th, #module-hubs-table td { padding:9px 12px; border-bottom:1px solid #e2ebe7; text-align:left; }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <aside class="rail" aria-label="Analysis workflow">
+      <div class="rail-top"><div class="brand"><span class="mark" aria-hidden="true">✧</span><div class="brand-copy"><strong>hdWGCNA</strong><small>ANALYSIS WORKSPACE</small></div></div><button class="rail-toggle" id="rail-toggle" type="button" aria-label="Collapse workflow navigation" aria-expanded="true" title="Collapse workflow navigation">‹</button></div>
+      <div class="rail-label">WORKFLOW · 6 SECTIONS</div>
+      <nav class="nav" aria-label="Workflow sections">
+        <button class="nav-item active" id="nav-start" type="button" aria-current="step" aria-label="Step 1: Start and inspect data" title="Start & inspect data"><span class="number">01</span><span class="nav-text">Start &amp; inspect data</span></button>
+        <button class="nav-item locked" id="nav-prepare" type="button" disabled aria-label="Step 2: Prepare data" title="Prepare data"><span class="number">02</span><span class="nav-text">Prepare data</span></button>
+        <button class="nav-item locked" id="nav-network" type="button" disabled aria-label="Step 3: Select network" title="Select network"><span class="number">03</span><span class="nav-text">Select network</span></button>
+        <button class="nav-item locked" id="nav-modules" type="button" disabled aria-label="Step 4: Modules overview" title="Modules overview"><span class="number">04</span><span class="nav-text">Modules overview</span></button>
+        <button class="nav-item locked" id="nav-downstream" type="button" disabled aria-label="Step 5: Explore module" title="Explore module"><span class="number">05</span><span class="nav-text">Explore module</span></button>
+        <button class="nav-item locked" id="nav-review" type="button" disabled aria-label="Step 6: Review and finish" title="Review & finish"><span class="number">06</span><span class="nav-text">Review &amp; finish</span></button>
+      </nav>
+    </aside>
+    <main class="main">
+      <div class="topbar"><div>hdWGCNA / <b id="breadcrumb">Start &amp; inspect data</b></div><div class="topbar-actions"><button class="keep-visible" id="keep-visible" type="button" hidden>Open floating view</button></div></div>
+      <div class="page" id="page-start">
+        <div class="eyebrow">STEP 01 / 06</div>
+        <h1>Check your data before you begin</h1>
+        <p class="lead">Choose a Seurat file and output folder. Inspect the data or load saved progress.</p>
+        <div class="progress" aria-label="Workflow progress: section 1 of 6"><div class="track"><i></i></div><span>Section 1 of 6</span></div>
+        <div class="grid">
+          <section class="card" aria-labelledby="data-title">
+            <div class="card-head"><span class="icon" aria-hidden="true">▤</span><div><h2 id="data-title">Analysis data</h2><p>Provide the input file and output folder. Cell groups are chosen during data preparation.</p></div></div>
+            <div class="field" id="rds-field"><label for="rds">Seurat data file <span class="required">*</span></label><input id="rds" type="text" spellcheck="false" autocomplete="off" placeholder="For example: /data/pbmc_annotated.rds" aria-describedby="rds-hint rds-error"><p class="hint" id="rds-hint">Enter a .rds path accessible to the MCP server.</p><p class="error" id="rds-error">Enter an absolute path ending in .rds.</p></div>
+            <div class="field" id="output-field"><label for="output">Output folder <span class="required">*</span></label><input id="output" type="text" spellcheck="false" autocomplete="off" placeholder="For example: /results/hdwgcna_run_01" aria-describedby="output-hint output-error"><p class="hint" id="output-hint">Use a separate folder for each run to keep earlier results safe.</p><p class="error" id="output-error">Enter an absolute output folder path.</p></div>
+            <div class="actions"><button class="button primary" id="preview" type="button">Inspect data</button><button class="button primary" id="resume-saved" type="button">Continue saved analysis</button><button class="button secondary" id="reset" type="button">Clear fields</button></div>
+            <details class="compact-help"><summary>How saved progress works</summary><p>Continue saved analysis restores your progress from the output folder. Use the same original Seurat file to pick up where you left off.</p></details>
+          </section>
+          <section class="card" aria-labelledby="result-title"><div class="card-head"><span class="icon" aria-hidden="true">◎</span><div><h2 id="result-title">Data inspection</h2><p>Review the object structure and available fields.</p></div></div>
+            <div class="empty" id="empty"><div><div class="empty-icon" aria-hidden="true">◫</div><b>Data has not been inspected</b><span>Enter the paths on the left to preview how inspection results will appear here.</span></div></div>
+            <div class="inspection-message" id="loading" role="status" hidden>Loading the Seurat object and inspecting its metadata. This may take a few minutes for a large file.</div>
+            <div class="inspection-message failure" id="inspection-error" role="alert" hidden></div>
+            <div class="result" id="result" aria-live="polite"><div class="result-head"><b>Object summary</b><span class="demo" id="result-badge">SAMPLE DATA</span></div><div class="metrics"><div class="metric"><b id="cell-count">12,480</b><span>cells</span></div><div class="metric"><b id="gene-count">22,163</b><span>genes</span></div><div class="metric"><b id="field-count">8</b><span>metadata fields</span></div></div><div class="columns"><b id="field-heading">Example metadata fields</b><div class="chips" id="metadata-fields"><span class="chip">orig.ident</span><span class="chip">final_annotation</span><span class="chip">condition</span><span class="chip">sample_id</span><span class="chip">nCount_RNA</span><span class="chip">nFeature_RNA</span><span class="chip">percent.mt</span><span class="chip">batch</span></div></div></div>
+          </section>
+        </div>
+        <div class="footer"><button class="button secondary" id="next-prepare" type="button" disabled>Next: Prepare data →</button></div>
+      </div>
+      <div class="page" id="page-prepare" hidden>
+        <div class="eyebrow">STEP 02 / 06</div>
+        <h1>Prepare your cells for hdWGCNA</h1>
+        <p class="lead">Choose a cell group. Open the other settings only when you need to change them.</p>
+        <div class="progress" aria-label="Workflow progress: section 2 of 6"><div class="track"><i style="width: 28%"></i></div><span>Section 2 of 6</span></div>
+        <div>
+          <section class="card prepare-card" aria-labelledby="prepare-title">
+            <div class="card-head"><span class="icon" aria-hidden="true">▤</span><div><h2 id="prepare-title">Preparation settings</h2></div></div>
+            <details class="param-group" open><summary>Cell selection <small>SetDatExpr</small></summary><div class="param-group-body">
+              <div class="field-row">
+                <div class="field"><label for="annotation-column">Cell annotation column <span class="required">*</span></label><select id="annotation-column"></select></div>
+                <div class="field"><label for="cell-group">Cell group <span class="required">*</span></label><select id="cell-group"></select></div>
+              </div>
+            </div></details>
+            <details class="param-group"><summary>Metacell grouping <small>MetacellsByGroups</small></summary><div class="param-group-body">
+              <div class="field-row">
+                <div class="field"><label id="metacell-group-by-label">group.by <span class="required">*</span></label><details class="grouping-picker" id="metacell-group-by"><summary id="metacell-group-by-summary" aria-labelledby="metacell-group-by-label metacell-group-by-summary">Select metadata columns</summary><div class="grouping-options" id="metacell-group-by-options" role="group" aria-labelledby="metacell-group-by-label"></div></details></div>
+                <div class="field"><label for="metacell-ident-group">ident.group <span class="required">*</span></label><select id="metacell-ident-group"></select></div>
+              </div>
+              <div class="field-row">
+                <div class="field"><label for="metacell-k">Nearby cells (k)</label><input id="metacell-k" type="number" min="1" step="1" value="20"></div>
+                <div class="field"><label for="max-shared">Maximum shared cells</label><input id="max-shared" type="number" min="1" step="1" value="10"></div>
+              </div>
+              <div class="field-row">
+                <div class="field"><label for="min-cells">Minimum cells per group</label><input id="min-cells" type="number" min="1" step="1" value="100"></div>
+                <div class="field"><label for="target-metacells">Target metacells per group</label><input id="target-metacells" type="number" min="1" step="1" value="1000"></div>
+              </div>
+            </div></details>
+            <details class="param-group"><summary>Expression settings</summary><div class="param-group-body">
+              <div class="field-row">
+                <div class="field"><label for="assay">Expression assay <span class="required">*</span></label><select id="assay"></select></div>
+                <div class="field"><label for="reduction">Cell embedding <span class="required">*</span></label><select id="reduction"></select></div>
+              </div>
+              <div class="field-row">
+                <div class="field"><label for="gene-select">Gene selection</label><select id="gene-select"><option value="fraction">Expression fraction</option><option value="variable">Variable genes</option></select></div>
+                <div class="field" id="fraction-field"><label for="fraction">Minimum fraction</label><input id="fraction" type="number" min="0" max="1" step="0.01" value="0.05"></div>
+              </div>
+            </div></details>
+            <details class="param-group"><summary>Sample and condition metadata</summary><div class="param-group-body">
+              <div class="field-row">
+                <div class="field"><label for="sample-column">Sample column <span class="required">*</span></label><select id="sample-column"></select></div>
+                <div class="field"><label for="condition-column">Condition column <span class="required">*</span></label><select id="condition-column"></select></div>
+              </div>
+            </div></details>
+            <div class="ready-note" id="prepare-feedback" role="status" hidden></div>
+          </section>
+        </div>
+        <div class="footer"><button class="button secondary" id="back-start" type="button">← Back to data</button><button class="button primary" id="run-prepare" type="button">Run data preparation</button><button class="button secondary" id="next-network" type="button" disabled>Next: Select network →</button></div>
+      </div>
+      <div class="page" id="page-network" hidden>
+        <div class="eyebrow">STEP 03 / 06</div>
+        <h1>Select your network settings</h1>
+        <p class="lead">Review metacells, test soft power, then construct the network.</p>
+        <div class="progress" aria-label="Workflow progress: section 3 of 6"><div class="track"><i style="width: 50%"></i></div><span>Section 3 of 6</span></div>
+        <div class="network-layout"><div class="network-plots">
+          <div class="module-result-tabs" role="tablist" aria-label="Network result plots">
+            <button id="network-tab-distribution" type="button" role="tab" aria-selected="true" aria-controls="network-panel-distribution" tabindex="0">Metacell distribution</button>
+            <button id="network-tab-counts" type="button" role="tab" aria-selected="false" aria-controls="network-panel-counts" tabindex="-1">Metacell counts by cell group</button>
+            <button id="network-tab-soft-power" type="button" role="tab" aria-selected="false" aria-controls="soft-power-diagnostics" tabindex="-1">Soft-power diagnostics</button>
+          </div>
+          <section class="card figure-card module-result-panel" id="network-panel-distribution" role="tabpanel" tabindex="0" aria-labelledby="network-tab-distribution"><div class="card-head"><span class="icon" aria-hidden="true">◌</span><div><h2 id="metacell-plot-title">Metacell distribution</h2><p>First check after metacell construction.</p></div></div><div class="figure-frame"><div class="figure-empty" id="metacell-plot-empty"><div class="empty-icon" aria-hidden="true">◫</div><b>Awaiting metacell results</b><span>The metacell distribution will appear after data preparation runs.</span></div><img id="metacell-plot-image" alt="Metacell distribution across samples and conditions" hidden></div><span class="figure-status" id="metacell-plot-status">PENDING ANALYSIS</span></section>
+          <section class="card figure-card module-result-panel" id="network-panel-counts" role="tabpanel" tabindex="0" hidden aria-labelledby="network-tab-counts"><div class="card-head"><span class="icon" aria-hidden="true">▥</span><div><h2 id="metacell-counts-title">Metacell counts by cell group</h2></div></div><div class="figure-frame"><div class="figure-empty" id="metacell-counts-plot-empty"><div class="empty-icon" aria-hidden="true">▥</div><b>Awaiting metacell counts</b></div><img id="metacell-counts-plot-image" alt="Bar chart of metacell counts by the selected identity column" hidden></div><span class="figure-status" id="metacell-counts-plot-status">PENDING ANALYSIS</span></section>
+          <section class="card figure-card module-result-panel" id="soft-power-diagnostics" role="tabpanel" tabindex="0" hidden aria-labelledby="network-tab-soft-power"><div class="card-head"><span class="icon" aria-hidden="true">⌁</span><div><h2 id="soft-power-plot-title">Soft-power diagnostics</h2><p>Use the fit and connectivity plots to select a power.</p></div></div><div class="figure-frame"><div class="figure-empty" id="soft-power-plot-empty"><div class="empty-icon" aria-hidden="true">⌁</div><b>Awaiting soft-power test</b><span>Scale-free fit and mean connectivity will appear here.</span></div><img id="soft-power-plot-image" alt="Scale-free topology fit and mean connectivity by soft power" hidden></div><span class="figure-status" id="soft-power-plot-status">PENDING ANALYSIS</span><p class="figure-description">Compare the tested powers, then choose automatic selection or enter a value.</p></section>
+        </div>
+        <section class="card prepare-card" aria-labelledby="network-title">
+          <div class="card-head"><span class="icon" aria-hidden="true">◈</span><div><h2 id="network-title">Network settings</h2></div></div>
+          <details class="param-group" open><summary>Soft-power test</summary><div class="param-group-body">
+            <div class="field-row">
+              <div class="field"><label for="network-type">Network type</label><select id="network-type"><option value="signed">Signed</option><option value="unsigned">Unsigned</option><option value="signed hybrid">Signed hybrid</option></select></div>
+              <div class="field" id="threshold-field"><label for="r2-threshold">Scale-free fit threshold (R²)</label><input id="r2-threshold" type="number" min="0" max="1" step="0.01" value="0.8"></div>
+            </div>
+            <div class="actions"><button class="button primary" id="run-soft-power" type="button">Run soft-power test</button></div>
+          </div></details>
+          <div class="ready-note" id="network-feedback" role="status" hidden></div>
+          <details class="param-group" id="network-construction-settings" hidden><summary>Power selection and network construction</summary><div class="param-group-body">
+            <div class="field-row">
+              <div class="field"><label for="power-mode">Power selection</label><select id="power-mode"><option value="automatic">Choose from the test result</option><option value="manual">Enter a power manually</option></select></div>
+              <div class="field" id="manual-power-field" hidden><label for="soft-power">Soft power</label><input id="soft-power" type="number" min="1" max="30" step="1" value="7"></div>
+            </div>
+            <div class="field-row">
+              <div class="field"><label for="tom-type">Topological overlap (TOM) type</label><select id="tom-type"><option value="signed">Signed</option><option value="unsigned">Unsigned</option><option value="signed Nowick">Signed Nowick</option><option value="unsigned 2">Unsigned 2</option><option value="signed 2">Signed 2</option></select></div>
+              <div class="field"><label for="cor-type">Correlation type</label><select id="cor-type"><option value="pearson">Pearson</option><option value="bicor">Biweight midcorrelation (bicor)</option></select></div>
+            </div>
+            <div class="field-row">
+              <div class="field"><label for="min-module-size">Minimum module size</label><input id="min-module-size" type="number" min="1" step="1" value="30"></div>
+              <div class="field"><label for="merge-cut-height">Module merge cut height</label><input id="merge-cut-height" type="number" min="0" max="1" step="0.01" value="0.25"></div>
+            </div>
+          </div></details>
+        </section>
+        </div>
+        <div class="footer"><button class="button secondary" id="back-prepare" type="button">← Back to prepare data</button><button class="button primary" id="run-network" type="button" hidden>Construct network</button><button class="button secondary" id="next-modules" type="button" disabled hidden>Next: Modules overview →</button></div>
+      </div>
+      <div class="page" id="page-modules" hidden>
+        <div class="eyebrow">STEP 04 / 06</div><h1>Modules overview</h1>
+        <p class="lead">Global views across all detected modules. Use Explore module to inspect one module in detail.</p>
+        <div class="progress" aria-label="Workflow progress: section 4 of 6"><div class="track"><i style="width: 67%"></i></div><span>Section 4 of 6</span></div>
+        <section class="card figure-card prepare-card" aria-labelledby="dendrogram-title" style="margin-bottom: 20px"><div class="card-head"><span class="icon" aria-hidden="true">♧</span><div><h2 id="dendrogram-title">Co-expression module dendrogram</h2><p>Initial result of network construction.</p></div></div><div class="figure-frame"><div class="figure-empty" id="dendrogram-plot-empty"><div class="empty-icon" aria-hidden="true">♧</div><b>Awaiting network construction</b><span>The module dendrogram will appear here.</span></div><img id="dendrogram-plot-image" alt="Hierarchical dendrogram of co-expression modules" hidden></div><span class="figure-status" id="dendrogram-plot-status">PENDING ANALYSIS</span></section>
+        <div class="module-result-tabs" role="tablist" aria-label="Module result plots">
+          <button id="module-result-tab-kme" type="button" role="tab" aria-selected="true" aria-controls="module-result-kme" tabindex="0">kME distributions</button>
+          <button id="module-result-tab-activity" type="button" role="tab" aria-selected="false" aria-controls="module-result-activity" tabindex="-1">Module activity UMAP</button>
+          <button id="module-result-tab-correlogram" type="button" role="tab" aria-selected="false" aria-controls="module-result-correlogram" tabindex="-1">Module correlogram</button>
+          <button id="module-result-tab-scores" type="button" role="tab" aria-selected="false" aria-controls="module-result-scores" tabindex="-1">Module scores UMAP</button>
+          <button id="module-result-tab-hub-network" type="button" role="tab" aria-selected="false" aria-controls="module-result-hub-network" tabindex="-1">Hub gene co-expression network</button>
+          <button id="module-result-tab-gene-umap" type="button" role="tab" aria-selected="false" aria-controls="module-result-gene-umap" tabindex="-1">Gene network UMAP</button>
+        </div>
+        <section class="card figure-card module-result-panel" id="module-result-kme" role="tabpanel" tabindex="0" aria-labelledby="module-result-tab-kme"><div class="card-head"><span class="icon" aria-hidden="true">⌁</span><div><h2 id="kme-title">kME distributions</h2><p>Gene membership within each module.</p></div></div><div class="figure-frame"><div class="figure-empty" id="kme-plot-empty"><div class="empty-icon" aria-hidden="true">⌁</div><b>Awaiting module analysis</b></div><img id="kme-plot-image" alt="kME distributions by module" hidden></div><span class="figure-status" id="kme-plot-status">PENDING ANALYSIS</span></section>
+        <section class="card figure-card module-result-panel" id="module-result-activity" role="tabpanel" tabindex="0" hidden aria-labelledby="module-result-tab-activity"><div class="card-head"><span class="icon" aria-hidden="true">◎</span><div><h2 id="module-activity-title">Module activity UMAP</h2><p>Harmonized module eigengene (hME) activity across cells.</p></div></div><details class="param-group"><summary>Module activity UMAP settings</summary><div class="param-group-body"><div class="field"><label for="module-umap-reduction">Cell UMAP embedding</label><select id="module-umap-reduction"></select></div><p class="hint">This cell embedding is also used by Module scores UMAP.</p></div></details><div class="figure-frame"><div class="figure-empty" id="module-activity-plot-empty"><div class="empty-icon" aria-hidden="true">◎</div><b>Awaiting module analysis</b></div><img id="module-activity-plot-image" alt="Module eigengene activity on cell UMAP" hidden></div><span class="figure-status" id="module-activity-plot-status">PENDING ANALYSIS</span></section>
+        <section class="card figure-card module-result-panel" id="module-result-correlogram" role="tabpanel" tabindex="0" hidden aria-labelledby="module-result-tab-correlogram"><div class="card-head"><span class="icon" aria-hidden="true">▦</span><div><h2 id="correlogram-title">Module correlogram</h2><p>Relationships among modules.</p></div></div><div class="figure-frame"><div class="figure-empty" id="correlogram-plot-empty"><div class="empty-icon" aria-hidden="true">▦</div><b>Awaiting module analysis</b></div><img id="correlogram-plot-image" alt="Correlation among detected modules" hidden></div><span class="figure-status" id="correlogram-plot-status">PENDING ANALYSIS</span></section>
+        <section class="card figure-card module-result-panel" id="module-result-scores" role="tabpanel" tabindex="0" hidden aria-labelledby="module-result-tab-scores"><div class="card-head"><span class="icon" aria-hidden="true">◎</span><div><h2 id="module-scores-title">Module scores UMAP</h2><p>Cell-level module expression scores.</p></div></div>          <details class="param-group"><summary>Module scores UMAP settings</summary><div class="param-group-body">
+            <div class="field-row"><div class="field"><label for="score-method">Scoring method</label><select id="score-method"><option value="UCell">UCell</option><option value="Seurat">Seurat</option></select></div><div class="field"><label for="score-genes">Genes per module score</label><input id="score-genes" type="number" min="1" step="1" value="25"></div></div>
+          </div></details><div class="figure-frame"><div class="figure-empty" id="module-scores-plot-empty"><div class="empty-icon" aria-hidden="true">◎</div><b>Awaiting module analysis</b></div><img id="module-scores-plot-image" alt="Module expression scores on cell UMAP" hidden></div><span class="figure-status" id="module-scores-plot-status">PENDING ANALYSIS</span></section>
+          <section class="card figure-card module-result-panel" id="module-result-hub-network" role="tabpanel" tabindex="0" hidden aria-labelledby="module-result-tab-hub-network" data-title="hub-network-title"><div class="card-head"><span class="icon" aria-hidden="true">✧</span><div><h2 id="hub-network-title">Hub gene co-expression network</h2><p>Hub genes and their co-expression edges.</p></div></div>          <details class="param-group"><summary>Hub gene co-expression network settings</summary><div class="param-group-body">
+            <div class="field-row"><div class="field"><label for="n-other">Other genes per module</label><input id="n-other" type="number" min="1" step="1" value="5"></div><div class="field"><label for="edge-prop">Hub network edge proportion</label><input id="edge-prop" type="number" min="0" max="1" step="0.01" value="0.75"></div></div>
+          </div></details><div class="figure-frame"><div class="figure-empty" id="hub-network-empty"><div class="empty-icon" aria-hidden="true">✧</div><b>Awaiting network plot</b><span>The hub gene network will appear after network analysis runs.</span></div><img id="hub-network-image" alt="Hub gene co-expression network result" hidden></div><span class="figure-status" id="hub-network-status">PENDING ANALYSIS</span></section>
+          <section class="card figure-card module-result-panel" id="module-result-gene-umap" role="tabpanel" tabindex="0" hidden aria-labelledby="module-result-tab-gene-umap" data-title="gene-umap-title"><div class="card-head"><span class="icon" aria-hidden="true">◎</span><div><h2 id="gene-umap-title">Gene network UMAP</h2><p>Genes positioned by network similarity.</p></div></div>          <details class="param-group"><summary>Gene network UMAP settings</summary><div class="param-group-body"><div class="field"><label for="n-hubs">Hub genes per module</label><input id="n-hubs" type="number" min="1" step="1" value="10"></div><p class="hint">Hub genes per module also sets the exported hub gene list.</p>
+            <div class="field-row"><div class="field"><label for="umap-edge-prop">Gene UMAP edge proportion</label><input id="umap-edge-prop" type="number" min="0" max="1" step="0.01" value="0.05"></div><div class="field"><label for="umap-label-hubs">Labeled hub genes</label><input id="umap-label-hubs" type="number" min="1" step="1" value="5"></div></div>
+          </div></details><div class="figure-frame"><div class="figure-empty" id="gene-umap-empty"><div class="empty-icon" aria-hidden="true">◎</div><b>Awaiting network UMAP</b><span>The gene network UMAP will appear after network analysis runs.</span></div><img id="gene-umap-image" alt="Gene co-expression network UMAP result" hidden></div><span class="figure-status" id="gene-umap-status">PENDING ANALYSIS</span></section>
+        <div class="ready-note" id="modules-run-status" role="status" hidden></div>
+        <div class="ready-note problem" id="modules-feedback" role="alert" hidden></div>
+        <div class="footer"><button class="button secondary" id="back-network" type="button">← Back to network</button><button class="button primary" id="run-modules" type="button">Generate module results</button><button class="button secondary" id="next-downstream" type="button" disabled>Next: Explore module →</button></div>
+      </div>
+      <div class="page" id="page-downstream" hidden>
+        <div class="eyebrow">STEP 05 / 06</div><h1>Explore module</h1>
+        <p class="lead">Choose one module to inspect its network, hub genes, and enrichment results.</p>
+        <div class="progress" aria-label="Workflow progress: section 5 of 6"><div class="track"><i style="width: 83%"></i></div><span>Section 5 of 6</span></div>
+        <section class="card prepare-card" aria-labelledby="module-selector-title" style="margin-bottom:20px">
+          <div class="card-head"><div><h2 id="module-selector-title">Select a module</h2></div></div>
+          <div class="field"><label for="explore-module-select">Module</label><select id="explore-module-select" disabled><option value="">Load module results first</option></select></div>
+          <p class="hint" id="module-exploration-status" role="status">Module results will load when you open this page.</p>
+        </section>
+        <details class="card figure-card module-result-panel" open style="margin-bottom:20px">
+          <summary id="single-module-network-title">Module Network Plot</summary><p class="hint">A static network for the selected module.</p>
+          <details class="param-group"><summary>Module Network Plot settings</summary><div class="param-group-body"><div class="field-row">
+            <div class="field"><label for="module-network-inner">Inner genes</label><input id="module-network-inner" type="number" min="1" max="100" step="1" value="10"></div>
+            <div class="field"><label for="module-network-outer">Outer genes</label><input id="module-network-outer" type="number" min="1" max="200" step="1" value="15"></div>
+          </div></div></details>
+          <div class="actions"><button id="update-module-network" class="button primary" type="button">Generate plot</button></div>
+          <p id="single-module-network-status" class="hint" role="status">Select a module to view its network.</p>
+          <div class="figure-frame"><img id="single-module-network-image" alt="Static Module Network Plot for the selected module" hidden></div>
+        </details>
+        <details class="card prepare-card" open style="margin-bottom:20px">
+          <summary id="module-hubs-title">Hub genes</summary>
+          <p class="hint" id="module-hubs-source"></p><p class="hint" id="module-hubs-message" role="status"></p>
+          <div style="overflow-x:auto"><table id="module-hubs-table"><thead></thead><tbody></tbody></table></div>
+        </details>
+        <details class="card prepare-card module-genes-card" open style="margin-bottom:20px">
+          <summary>Module genes</summary>
+          <p class="hint" id="module-genes-summary">Choose a module to view all its genes.</p>
+          <p class="hint">All genes assigned to the selected module, ordered by kME.</p>
+          <div class="field-row"><div class="field"><label for="module-genes-search">Search gene name</label><input id="module-genes-search" type="search" placeholder="Search gene name"></div><div class="field"><label for="module-genes-size">Rows per page</label><select id="module-genes-size"><option value="10">10 rows per page</option><option value="20">20 rows per page</option><option value="50">50 rows per page</option></select></div></div>
+          <div style="overflow-x:auto"><table class="module-genes-table"><thead><tr><th>Gene</th><th id="module-genes-kme-heading" aria-sort="descending"><button id="module-genes-sort" type="button">kME ↓</button></th></tr></thead><tbody id="module-genes-rows"></tbody></table></div>
+          <div class="module-genes-pager"><span class="hint" id="module-genes-count" role="status"></span><div><button class="button secondary" id="module-genes-prev" type="button" disabled>← Previous</button><button class="button secondary" id="module-genes-next" type="button" disabled>Next →</button></div></div>
+          <p class="hint" id="module-genes-source" style="overflow-wrap:anywhere"></p>
+        </details>
+        <details class="card prepare-card" id="enrichment-settings-section" open>
+          <summary id="downstream-title">Enrichment</summary><p class="hint">Run enrichment analyzes all modules; the results below show the selected module. Switching modules does not rerun enrichment.</p>
+          <details class="param-group"><summary>Functional enrichment</summary><div class="param-group-body">
+            <div class="field"><label id="enrichr-dbs-label">Enrichr databases</label><details class="grouping-picker enrichr-picker" id="enrichr-dbs"><summary id="enrichr-dbs-summary" aria-labelledby="enrichr-dbs-label enrichr-dbs-summary">5 databases selected</summary><div class="grouping-options" role="group" aria-labelledby="enrichr-dbs-label"><input class="enrichr-search" id="enrichr-search" type="search" placeholder="Search Enrichr databases" aria-label="Search Enrichr databases"><div id="enrichr-db-options"></div></div></details><p class="hint" id="enrichr-db-status">Loading Enrichr database list…</p></div>
+            <div class="field-row"><div class="field"><label for="enrichr-max-genes">Maximum genes per module</label><input id="enrichr-max-genes" type="number" min="1" step="1" value="100"></div><div class="field"><label for="enrichr-n-terms">Terms plotted per module</label><input id="enrichr-n-terms" type="number" min="1" step="1" value="10"></div></div>
+          </div></details>
+          <div class="actions"><button class="button primary" id="run-downstream" type="button">Run enrichment</button></div>
+          <div class="ready-note" id="downstream-run-status" role="status" hidden></div>
+          <div class="ready-note problem" id="downstream-feedback" role="alert" hidden></div>
+        </details>
+        <details id="enrichment-plots-section" open style="margin-top:20px"><summary class="section-title" style="cursor:pointer">Enrichment plots</summary>
+        <div class="module-result-tabs downstream-result-tabs" role="tablist" aria-label="Selected module enrichment plots">
+          <button id="downstream-result-tab-enrichment" type="button" role="tab" aria-selected="true" aria-controls="downstream-result-enrichment" tabindex="0">Enrichment bar plot</button>
+          <button id="downstream-result-tab-dotplot" type="button" role="tab" aria-selected="false" aria-controls="downstream-result-dotplot" tabindex="-1">Enrichment dot plot</button>
+        </div>
+        <section class="card figure-card module-result-panel" id="downstream-result-enrichment" role="tabpanel" tabindex="0" aria-labelledby="downstream-result-tab-enrichment"><div class="card-head"><span class="icon" aria-hidden="true">✧</span><div><h2 id="enrichment-plot-title">Enrichment bar plot</h2><p>Saved enrichment results for the selected module.</p></div></div><div><div class="field"><label for="enrichment-database-select">Database</label><select id="enrichment-database-select" disabled><option value="">Awaiting enrichment analysis</option></select></div><div class="field" hidden><select id="enrichment-plot-select" aria-label="Selected module enrichment PDF" disabled><option value="">Awaiting enrichment analysis</option></select></div></div><div class="figure-frame"><div class="figure-empty" id="enrichment-plot-empty"><div class="empty-icon" aria-hidden="true">✧</div><b>Awaiting enrichment analysis</b></div><img id="enrichment-plot-image" alt="Enrichr enrichment bar plot for selected database and module" hidden></div><span class="figure-status" id="enrichment-plot-status">PENDING ANALYSIS</span></section>
+        <section class="card module-result-panel" id="downstream-result-dotplot" role="tabpanel" tabindex="0" hidden aria-labelledby="downstream-result-tab-dotplot">
+          <div class="card-head"><span class="icon" aria-hidden="true">⠿</span><div><h2>Enrichment dot plot</h2><p id="enrichment-dotplot-encoding">Point size: log(Combined.Score). Color: -log(adjusted P), capped at 10.</p></div></div>
+          <div class="field"><label for="enrichment-dotplot-mode">Pathways to display</label><select id="enrichment-dotplot-mode"><option value="top5">Top 5 pathways</option><option value="manual">Choose pathways manually</option></select></div>
+          <div class="field" id="enrichment-dotplot-selection" hidden>
+            <label for="enrichment-dotplot-search">Search pathways</label><input id="enrichment-dotplot-search" type="search" placeholder="Enter a pathway name, GO ID, or database" aria-describedby="enrichment-dotplot-search-status">
+            <p class="hint" id="enrichment-dotplot-search-status" role="status"></p>
+            <label id="enrichment-dotplot-pathways-label">Matching pathways</label><div id="enrichment-dotplot-pathways" class="pathway-options" role="group" aria-labelledby="enrichment-dotplot-pathways-label" aria-describedby="enrichment-dotplot-hint"></div><p class="hint" id="enrichment-dotplot-hint">Only pathways with adjusted P value &lt; 0.05 are listed. Click to select or deselect. Selections are kept when you search again.</p><div id="enrichment-dotplot-selected" class="pathway-selections" aria-label="Selected pathways"></div></div>
+          <p class="hint" id="enrichment-dotplot-message" role="status">No saved enrichment results. Run enrichment analysis first.</p>
+          <div id="enrichment-dotplot-chart" style="overflow-x: auto; max-width: 100%"></div>
+        </section>
+        </details>
+        <div class="footer"><button class="button secondary" id="back-modules" type="button">← Back to Modules overview</button><button class="button secondary" id="next-review" type="button" disabled>Next: Review results →</button></div>
+      </div>
+      <div class="page" id="page-review" hidden>
+        <div class="eyebrow">STEP 06 / 06</div><h1>Review your analysis</h1>
+        <p class="lead">Review settings and generated files.</p>
+        <div class="progress" aria-label="Workflow progress: section 6 of 6"><div class="track"><i style="width: 100%"></i></div><span>Section 6 of 6</span></div>
+        <section class="card prepare-card" aria-labelledby="review-title">
+          <div class="card-head"><span class="icon" aria-hidden="true">✓</span><div><h2 id="review-title">Analysis summary</h2><p id="review-subtitle">This preview shows your choices. No analysis has been run.</p></div></div>
+          <div class="review-list" id="review-list"></div>
+          <details id="artifacts-details" hidden><summary class="section-title" style="cursor:pointer; margin-top: 22px">Generated files</summary><div class="output-list" id="artifact-list"></div></details>
+        </section>
+        <div class="footer"><button class="button secondary" id="back-downstream" type="button">← Back to Explore module</button></div>
+      </div>
+    </main>
+  </div>
+  <section class="pip-panel" id="pip-panel" aria-label="hdWGCNA floating view">
+    <h1>hdWGCNA</h1>
+    <p id="pip-stage">Start &amp; inspect data</p>
+    <p id="pip-status" role="status">Ready to continue</p>
+    <button class="button secondary" id="expand-app" type="button">Open full App</button>
+  </section>
+  <div class="analysis-overlay" id="analysis-overlay" role="status" aria-live="polite" hidden>
+    <div class="analysis-overlay-card">
+      <div class="analysis-spinner" aria-hidden="true"></div>
+      <h2 id="analysis-overlay-title">Running analysis</h2>
+      <p id="analysis-overlay-detail">Your analysis is continuing in the background.</p>
+      <span class="analysis-elapsed" id="analysis-elapsed" aria-hidden="true">Elapsed 0:00</span>
+    </div>
+  </div>
+  <script>
+    const rds = document.getElementById('rds');
+    const output = document.getElementById('output');
+    const preview = document.getElementById('preview');
+    const empty = document.getElementById('empty');
+    const loading = document.getElementById('loading');
+    const inspectionError = document.getElementById('inspection-error');
+    const result = document.getElementById('result');
+    const nextPrepare = document.getElementById('next-prepare');
+    const nextNetwork = document.getElementById('next-network');
+    const navNetwork = document.getElementById('nav-network');
+    const pages = [['start', 'Start & inspect data'], ['prepare', 'Prepare data'], ['network', 'Select network'], ['modules', 'Modules overview'], ['downstream', 'Explore module'], ['review', 'Review & finish']];
+    const unlock = name => { const nav = document.getElementById(`nav-${name}`); nav.disabled = false; nav.classList.remove('locked'); };
+    const lockAfter = name => { for (const [page] of pages.slice(pages.findIndex(([item]) => item === name) + 1)) { const nav = document.getElementById(`nav-${page}`); nav.disabled = true; nav.classList.add('locked'); } };
+    const value = id => document.getElementById(id).value;
+    const positiveInteger = id => value(id) !== '' && Number.isInteger(Number(value(id))) && Number(value(id)) >= 1;
+    const unitInterval = id => value(id) !== '' && Number(value(id)) >= 0 && Number(value(id)) <= 1;
+    const feedback = (id, message) => { const box = document.getElementById(id); box.textContent = message; box.hidden = !message; box.classList.toggle('problem', !!message); };
+    const invalidate = stage => window.dispatchEvent(new CustomEvent('hdwgcna:invalidate', { detail: { stage } }));
+    const renderPlot = (kind, dataUri = '') => {
+      const image = document.getElementById(`${kind}-image`);
+      const placeholder = document.getElementById(`${kind}-empty`);
+      const status = document.getElementById(`${kind}-status`);
+      if (dataUri) image.src = dataUri;
+      else image.removeAttribute('src');
+      image.hidden = !dataUri;
+      placeholder.hidden = !!dataUri;
+      status.hidden = !!dataUri;
+      status.textContent = dataUri ? '' : 'PENDING ANALYSIS';
+      status.classList.toggle('available', !!dataUri);
+    };
+    const stageMessage = (stage, message, problem = false) => {
+      const id = { prepare: 'prepare-feedback', test_power: 'network-feedback', build_network: 'network-feedback', modules: 'modules-run-status', downstream: 'downstream-run-status' }[stage];
+      if (!id) return;
+      feedback(id, message);
+      document.getElementById(id).classList.toggle('problem', problem);
+    };
+    let busyTimer = null;
+    let busyStartedAt = 0;
+    const setBusy = (active, title = 'Running analysis', detail = 'Your analysis is continuing in the background.') => {
+      const overlay = document.getElementById('analysis-overlay');
+      const elapsed = document.getElementById('analysis-elapsed');
+      document.getElementById('analysis-overlay-title').textContent = title;
+      document.getElementById('analysis-overlay-detail').textContent = detail;
+      if (active && overlay.hidden) {
+        busyStartedAt = Date.now();
+        elapsed.textContent = 'Elapsed 0:00';
+        busyTimer = window.setInterval(() => {
+          const seconds = Math.floor((Date.now() - busyStartedAt) / 1000);
+          elapsed.textContent = `Elapsed ${Math.floor(seconds / 60)}:${String(seconds % 60).padStart(2, '0')}`;
+        }, 1000);
+      }
+      overlay.hidden = !active;
+      document.querySelector('.shell').inert = active;
+      document.querySelector('.shell').setAttribute('aria-busy', String(active));
+      if (!active && busyTimer !== null) { clearInterval(busyTimer); busyTimer = null; }
+    };
+    const runStage = async (stage, buttonId) => {
+      const bridge = window.hdwgcnaView?.runStage;
+      if (!bridge) {
+        stageMessage(stage, 'Open this page as an MCP App to run the analysis.', true);
+        return false;
+      }
+      lockAfter({ prepare: 'prepare', test_power: 'network', build_network: 'network', modules: 'modules', downstream: 'downstream' }[stage]);
+      const button = document.getElementById(buttonId);
+      button.disabled = true;
+      try { return await bridge(stage); }
+      finally { button.disabled = false; }
+    };
+    const stageReady = stage => !!window.hdwgcnaView?.stageComplete?.(stage);
+    document.querySelectorAll('.module-result-tabs').forEach(tablist => {
+      const moduleResultTabs = [...tablist.querySelectorAll('[role="tab"]')];
+      const selectModuleResult = selected => {
+        for (const tab of moduleResultTabs) {
+          const active = tab === selected;
+          tab.setAttribute('aria-selected', String(active));
+          tab.tabIndex = active ? 0 : -1;
+          document.getElementById(tab.getAttribute('aria-controls')).hidden = !active;
+        }
+      };
+      moduleResultTabs.forEach((tab, index) => {
+        tab.addEventListener('click', () => selectModuleResult(tab));
+        tab.addEventListener('keydown', event => {
+          let next;
+          if (event.key === 'ArrowRight') next = (index + 1) % moduleResultTabs.length;
+          else if (event.key === 'ArrowLeft') next = (index - 1 + moduleResultTabs.length) % moduleResultTabs.length;
+          else if (event.key === 'Home') next = 0;
+          else if (event.key === 'End') next = moduleResultTabs.length - 1;
+          else return;
+          event.preventDefault();
+          selectModuleResult(moduleResultTabs[next]);
+          moduleResultTabs[next].focus();
+        });
+      });
+    });
+    const revealSettings = page => document.querySelectorAll(`#page-${page} .param-group`).forEach(group => { group.open = true; });
+    const refreshNavigation = () => {
+      for (const [stage, id] of [['prepare', 'next-network'], ['build_network', 'next-modules'], ['modules', 'next-downstream'], ['downstream', 'next-review']]) {
+        document.getElementById(id).disabled = !stageReady(stage);
+      }
+    };
+    window.addEventListener('hdwgcna:stage-state', refreshNavigation);
+    const refreshRunLabels = () => {
+      for (const [stage, id, first, again] of [
+        ['prepare', 'run-prepare', 'Run data preparation', 'Rerun data preparation'],
+        ['test_power', 'run-soft-power', 'Run soft-power test', 'Rerun soft-power test'],
+        ['build_network', 'run-network', 'Construct network', 'Reconstruct network'],
+        ['modules', 'run-modules', 'Generate module results', 'Generate module results'],
+        ['downstream', 'run-downstream', 'Run enrichment', 'Run enrichment']
+      ]) document.getElementById(id).textContent = window.hdwgcnaView?.stageComplete?.(stage) ? again : first;
+    };
+    window.addEventListener('hdwgcna:stage-state', refreshRunLabels);
+    refreshNavigation();
+    let inspectedData = null;
+    const sampleInspection = {
+      metadata_colnames: ['orig.ident', 'final_annotation', 'condition', 'sample_id', 'nCount_RNA', 'nFeature_RNA', 'percent.mt', 'batch'],
+      metadata_column_classes: { 'orig.ident': 'factor', 'final_annotation': 'factor', condition: 'factor', sample_id: 'factor', batch: 'factor' },
+      unique_values: { final_annotation: ['Neuron', 'Astrocyte', 'Microglia'], 'orig.ident': ['Sample 1', 'Sample 2'], condition: ['Control', 'Treatment'] },
+      assays: ['RNA'], reductions: ['pca', 'umap']
+    };
+    const asList = value => Array.isArray(value) ? value.map(String) : value == null ? [] : [String(value)];
+    let groupByTouched = false;
+    let metacellColumns = [];
+    const selectedMetacellGroups = () => [...document.querySelectorAll('#metacell-group-by-options input:checked')].map(input => input.value);
+    let selectedEnrichrNames = ["GO_Biological_Process_2021", "GO_Cellular_Component_2021", "GO_Molecular_Function_2021", "WikiPathways_2019_Mouse", "KEGG_2019_Mouse"];
+    let enrichrCatalog = [...selectedEnrichrNames];
+    const selectedEnrichrDatabases = () => [...selectedEnrichrNames];
+    const refreshEnrichrSummary = () => { document.getElementById('enrichr-dbs-summary').textContent = selectedEnrichrNames.length ? `${selectedEnrichrNames.length} database${selectedEnrichrNames.length === 1 ? '' : 's'} selected` : 'Select Enrichr databases'; };
+    const renderEnrichrOptions = () => {
+      const query = document.getElementById('enrichr-search').value.trim().toLowerCase();
+      const names = [...new Set([...enrichrCatalog, ...selectedEnrichrNames])].filter(name => name.toLowerCase().includes(query));
+      document.getElementById('enrichr-db-options').replaceChildren(...names.map(name => {
+        const label = document.createElement('label'); label.className = 'grouping-option';
+        const box = document.createElement('input'); box.type = 'checkbox'; box.value = name; box.checked = selectedEnrichrNames.includes(name);
+        box.addEventListener('change', () => {
+          selectedEnrichrNames = box.checked ? [...selectedEnrichrNames, name] : selectedEnrichrNames.filter(item => item !== name);
+          refreshEnrichrSummary(); feedback('downstream-feedback', ''); lockAfter('downstream'); invalidate('downstream');
+        });
+        label.append(box, document.createTextNode(name)); return label;
+      }));
+    };
+    const setEnrichrDatabases = (names, status = '') => {
+      enrichrCatalog = names.length ? names : [...selectedEnrichrNames];
+      document.getElementById('enrichr-db-status').textContent = status || `${enrichrCatalog.length} Enrichr databases available. Select one or more.`;
+      renderEnrichrOptions();
+    };
+    const applyEnrichrSelection = names => { selectedEnrichrNames = [...new Set(names.map(String))]; refreshEnrichrSummary(); renderEnrichrOptions(); };
+    document.getElementById('enrichr-search').addEventListener('input', renderEnrichrOptions);
+    refreshEnrichrSummary(); renderEnrichrOptions();
+    if (window.parent === window) document.getElementById('enrichr-db-status').textContent = 'Open as an MCP App to load the current Enrichr database list.';
+    const setOptions = (id, values, preferred) => {
+      const select = document.getElementById(id);
+      select.replaceChildren(...values.map(value => {
+        const option = document.createElement('option'); option.value = value; option.textContent = value; return option;
+      }));
+      const match = preferred.find(value => values.some(item => item.toLowerCase() === value.toLowerCase()));
+      if (match) select.value = values.find(item => item.toLowerCase() === match.toLowerCase());
+    };
+    const updateGroupOptions = () => {
+      const column = document.getElementById('annotation-column').value;
+      const values = asList(inspectedData?.unique_values?.[column]);
+      setOptions('cell-group', values, [document.getElementById('cell-group').value]);
+      if (!groupByTouched) updateMetacellGrouping();
+      updatePreparation();
+    };
+    const updateMetacellGrouping = preferred => {
+      const selected = preferred || (groupByTouched ? selectedMetacellGroups() : [value('annotation-column'), value('sample-column'), value('condition-column')]);
+      const options = document.getElementById('metacell-group-by-options');
+      options.replaceChildren(...metacellColumns.map(column => {
+        const label = document.createElement('label'); label.className = 'grouping-option';
+        const checkbox = document.createElement('input'); checkbox.type = 'checkbox'; checkbox.value = column; checkbox.checked = selected.includes(column);
+        checkbox.addEventListener('change', () => { groupByTouched = true; refreshMetacellGrouping(); updatePreparation(); });
+        label.append(checkbox, document.createTextNode(column)); return label;
+      }));
+      refreshMetacellGrouping();
+    };
+    const refreshMetacellGrouping = preferredIdent => {
+      const groups = selectedMetacellGroups();
+      document.getElementById('metacell-group-by-summary').textContent = groups.length ? groups.join(', ') : 'Select metadata columns';
+      setOptions('metacell-ident-group', groups, [preferredIdent, value('metacell-ident-group'), value('annotation-column')].filter(Boolean));
+    };
+    const applyMetacellChoices = (groups, ident) => {
+      groupByTouched = true;
+      updateMetacellGrouping(asList(groups));
+      refreshMetacellGrouping(ident);
+    };
+    const updatePreparation = () => {
+      document.getElementById('fraction-field').hidden = document.getElementById('gene-select').value !== 'fraction';
+      document.getElementById('prepare-feedback').hidden = true;
+      lockAfter('prepare');
+      invalidate('prepare');
+    };
+    const loadPreparationChoices = data => {
+      inspectedData = data;
+      groupByTouched = false;
+      const fields = asList(data.metadata_colnames);
+      const categorical = fields.filter(name => !/integer|numeric|double/i.test(String(data.metadata_column_classes?.[name] || '')));
+      const columns = categorical.length ? categorical : fields;
+      metacellColumns = columns;
+      setOptions('annotation-column', columns, ['annotation', 'final_annotation', 'cell_type', 'cell_identity']);
+      setOptions('sample-column', columns, ['sample', 'orig.ident', 'sample_id']);
+      setOptions('condition-column', columns, ['condition', 'assignment', 'group']);
+      setOptions('assay', asList(data.assays), ['RNA']);
+      setOptions('reduction', asList(data.reductions), ['harmony', 'integrated.cca', 'pca']);
+      setOptions('module-umap-reduction', asList(data.reductions).filter(name => /umap/i.test(name)), ['umap', 'neuron_umap']);
+      updateGroupOptions();
+    };
+    const goTo = page => {
+      for (const [name, label] of pages) {
+        const active = page === name;
+        document.getElementById(`page-${name}`).hidden = !active;
+        const nav = document.getElementById(`nav-${name}`);
+        nav.classList.toggle('active', active);
+        if (active) nav.setAttribute('aria-current', 'step');
+        else nav.removeAttribute('aria-current');
+        if (active) document.getElementById('breadcrumb').textContent = label;
+      }
+      window.scrollTo(0, 0);
+      window.dispatchEvent(new CustomEvent('hdwgcna:page', { detail: { page } }));
+    };
+    const resumeToPage = page => {
+      const index = pages.findIndex(([name]) => name === page);
+      for (const [name] of pages.slice(1, index + 1)) unlock(name);
+      goTo(page);
+    };
+    const check = (input, field, valid) => { document.getElementById(field).classList.toggle('invalid', !valid); input.setAttribute('aria-invalid', String(!valid)); return valid; };
+    const validate = () => {
+      const a = check(rds, 'rds-field', /^\/.*\.rds$/i.test(rds.value.trim()));
+      const b = check(output, 'output-field', /^\//.test(output.value.trim()));
+      if (!a || !b) (a ? output : rds).focus();
+      return a && b;
+    };
+    const show = (state, message = '') => {
+      empty.hidden = state !== 'empty';
+      loading.hidden = state !== 'loading';
+      inspectionError.hidden = state !== 'error';
+      inspectionError.textContent = message;
+      result.classList.toggle('show', state === 'result');
+      preview.disabled = state === 'loading';
+      nextPrepare.disabled = state !== 'result';
+      if (state === 'result') unlock('prepare');
+      else { lockAfter('start'); invalidate('prepare'); goTo('start'); }
+    };
+    window.hdwgcnaView = { validate, show, loadPreparationChoices, applyMetacellChoices, renderPlot, stageMessage, setBusy, resumeToPage, selectedEnrichrDatabases, setEnrichrDatabases, applyEnrichrSelection };
+    const railToggle = document.getElementById('rail-toggle');
+    railToggle.addEventListener('click', () => {
+      const collapsed = document.querySelector('.shell').classList.toggle('rail-collapsed');
+      railToggle.textContent = collapsed ? '›' : '‹';
+      railToggle.setAttribute('aria-expanded', String(!collapsed));
+      railToggle.setAttribute('aria-label', collapsed ? 'Expand workflow navigation' : 'Collapse workflow navigation');
+      railToggle.title = collapsed ? 'Expand workflow navigation' : 'Collapse workflow navigation';
+    });
+    preview.addEventListener('click', () => {
+      if (window.parent !== window || !validate()) return;
+      loadPreparationChoices(sampleInspection);
+      show('result');
+    });
+    const goNext = (from, to) => { window.hdwgcnaView?.completePage?.(from); goTo(to); };
+    nextPrepare.addEventListener('click', () => { if (!nextPrepare.disabled) goNext('start', 'prepare'); });
+    for (const [name] of pages) document.getElementById(`nav-${name}`).addEventListener('click', () => { if (!document.getElementById(`nav-${name}`).disabled) goTo(name); });
+    for (const [id, page] of [['back-start', 'start'], ['back-prepare', 'prepare'], ['back-network', 'network'], ['back-modules', 'modules'], ['back-downstream', 'downstream']]) document.getElementById(id).addEventListener('click', () => goTo(page));
+    document.getElementById('annotation-column').addEventListener('change', updateGroupOptions);
+    document.getElementById('metacell-ident-group').addEventListener('input', updatePreparation);
+    for (const id of ['cell-group', 'sample-column', 'condition-column', 'assay', 'reduction', 'metacell-k', 'max-shared', 'min-cells', 'target-metacells', 'gene-select', 'fraction']) {
+      document.getElementById(id).addEventListener('input', () => { if ((id === 'sample-column' || id === 'condition-column') && !groupByTouched) updateMetacellGrouping(); updatePreparation(); });
+    }
+    document.getElementById('run-prepare').addEventListener('click', async () => {
+      const required = ['annotation-column', 'cell-group', 'sample-column', 'condition-column', 'assay', 'reduction', 'metacell-ident-group'];
+      const positive = ['metacell-k', 'max-shared', 'min-cells', 'target-metacells'].every(positiveInteger);
+      const fractionValid = value('gene-select') !== 'fraction' || unitInterval('fraction');
+      const groups = selectedMetacellGroups();
+      const ready = required.every(id => document.getElementById(id).value) && positive && fractionValid && groups.includes(value('annotation-column')) && groups.includes(value('metacell-ident-group'));
+      if (!ready) { revealSettings('prepare'); return feedback('prepare-feedback', 'Check cell selection, metacell grouping, and numeric settings.'); }
+      feedback('prepare-feedback', '');
+      if (await runStage('prepare', 'run-prepare')) unlock('network');
+    });
+    nextNetwork.addEventListener('click', () => {
+      if (!stageReady('prepare')) return feedback('prepare-feedback', 'Run data preparation before continuing.');
+      feedback('prepare-feedback', ''); unlock('network'); goNext('prepare', 'network');
+    });
+    const updateNetwork = () => {
+      const manual = document.getElementById('power-mode').value === 'manual';
+      document.getElementById('manual-power-field').hidden = !manual;
+      document.getElementById('network-feedback').hidden = true;
+      lockAfter('network');
+    };
+    const refreshNetworkStage = event => {
+      const tested = stageReady('test_power');
+      if (event?.detail?.stage === 'test_power' && event.detail.completed) {
+        document.getElementById('network-tab-soft-power').click();
+      }
+      document.getElementById('network-construction-settings').hidden = !tested;
+      document.getElementById('run-network').hidden = !tested;
+      document.getElementById('next-modules').hidden = !tested;
+    };
+    window.addEventListener('hdwgcna:stage-state', refreshNetworkStage);
+    for (const id of ['network-type', 'power-mode', 'r2-threshold', 'soft-power', 'tom-type', 'cor-type', 'min-module-size', 'merge-cut-height']) {
+      document.getElementById(id).addEventListener('input', () => { updateNetwork(); invalidate(id === 'network-type' ? 'test_power' : 'build_network'); });
+    }
+    document.getElementById('run-soft-power').addEventListener('click', () => {
+      if (!unitInterval('r2-threshold')) { revealSettings('network'); return feedback('network-feedback', 'Enter an R² threshold between 0 and 1.'); }
+      void runStage('test_power', 'run-soft-power');
+    });
+    document.getElementById('run-network').addEventListener('click', async () => {
+      const manual = document.getElementById('power-mode').value === 'manual';
+      const powerValid = manual ? positiveInteger('soft-power') && Number(value('soft-power')) <= 30 : unitInterval('r2-threshold');
+      const valid = powerValid && ['pearson', 'bicor'].includes(value('cor-type')) && positiveInteger('min-module-size') && unitInterval('merge-cut-height');
+      if (!valid) { revealSettings('network'); return feedback('network-feedback', 'Check the soft power, module size, and merge cut height values.'); }
+      feedback('network-feedback', '');
+      if (window.hdwgcnaView?.stageComplete && !window.hdwgcnaView.stageComplete('test_power')) return feedback('network-feedback', 'Run the soft-power test and inspect its plot before constructing the network.');
+      if (await runStage('build_network', 'run-network')) unlock('modules');
+    });
+    document.getElementById('next-modules').addEventListener('click', () => {
+      if (!stageReady('build_network')) return feedback('network-feedback', 'Construct the network before continuing.');
+      feedback('network-feedback', ''); unlock('modules'); goNext('network', 'modules');
+    });
+    for (const id of ['n-hubs', 'module-umap-reduction', 'score-method', 'score-genes', 'n-other', 'edge-prop', 'umap-edge-prop', 'umap-label-hubs']) document.getElementById(id).addEventListener('input', () => { feedback('modules-feedback', ''); lockAfter('modules'); invalidate('modules'); });
+    document.getElementById('run-modules').addEventListener('click', () => {
+      if (!positiveInteger('n-hubs') || !positiveInteger('n-other') || !positiveInteger('umap-label-hubs') || !unitInterval('edge-prop') || !unitInterval('umap-edge-prop') || !positiveInteger('score-genes') || !['UCell', 'Seurat'].includes(value('score-method')) || !value('module-umap-reduction')) { revealSettings('modules'); return feedback('modules-feedback', 'Check the settings in the Module activity UMAP, Module scores UMAP, and network plot tabs.'); }
+      feedback('modules-feedback', ''); void runStage('modules', 'run-modules');
+    });
+    document.getElementById('next-downstream').addEventListener('click', () => {
+      if (!positiveInteger('n-hubs') || !positiveInteger('n-other') || !positiveInteger('umap-label-hubs') || !unitInterval('edge-prop') || !unitInterval('umap-edge-prop') || !positiveInteger('score-genes') || !['UCell', 'Seurat'].includes(value('score-method')) || !value('module-umap-reduction')) return feedback('modules-feedback', 'Check the settings in the Module activity UMAP, Module scores UMAP, and network plot tabs.');
+      if (!stageReady('modules')) return feedback('modules-feedback', 'Generate module results before continuing.');
+      feedback('modules-feedback', ''); unlock('downstream'); goNext('modules', 'downstream');
+    });
+    for (const id of ['enrichr-max-genes', 'enrichr-n-terms']) document.getElementById(id).addEventListener('input', () => { feedback('downstream-feedback', ''); lockAfter('downstream'); invalidate('downstream'); });
+    document.getElementById('run-downstream').addEventListener('click', async () => {
+      const databases = selectedEnrichrDatabases();
+      const valid = ['enrichr-max-genes', 'enrichr-n-terms'].every(positiveInteger) && databases.length > 0;
+      if (!valid) { revealSettings('downstream'); return feedback('downstream-feedback', 'Check the enrichment database and gene/term settings.'); }
+      feedback('downstream-feedback', '');
+      if (await runStage('downstream', 'run-downstream')) unlock('review');
+    });
+    const renderReview = () => {
+      const items = [
+        ['Input & output', `${value('rds')} → ${value('output')}`, 'start'],
+        ['Cell selection', `${value('cell-group')} from ${value('annotation-column')}`, 'prepare'],
+        ['Metacells', `group.by: ${selectedMetacellGroups().join(', ')} · ident.group: ${value('metacell-ident-group')} · k ${value('metacell-k')} · max shared ${value('max-shared')} · min cells ${value('min-cells')} · target ${value('target-metacells')} · ${value('assay')} / ${value('reduction')} · ${value('gene-select')}${value('gene-select') === 'fraction' ? ` ${value('fraction')}` : ''}`, 'prepare'],
+        ['Metadata for later analyses', `sample: ${value('sample-column')} · condition: ${value('condition-column')}`, 'prepare'],
+        ['Network', `${value('network-type')} · ${value('tom-type')} TOM · ${value('cor-type')} · ${value('power-mode') === 'manual' ? `power ${value('soft-power')}` : `R² ${value('r2-threshold')}`} · min module ${value('min-module-size')} · merge cut ${value('merge-cut-height')}`, 'network'],
+        ['Modules', `${value('n-hubs')} hub genes · ${value('module-umap-reduction')} embedding · ${value('score-method')} scores (${value('score-genes')} genes)`, 'modules'],
+        ['Explore module', `${selectedEnrichrDatabases().join(', ')} · max ${value('enrichr-max-genes')} genes, ${value('enrichr-n-terms')} terms · module ${value('explore-module-select')}`, 'downstream'],
+        ['Module network plots', `${value('n-other')} other genes · hub edges ${value('edge-prop')} · gene UMAP edges ${value('umap-edge-prop')} · ${value('umap-label-hubs')} labels`, 'modules']
+      ];
+      document.getElementById('review-list').replaceChildren(...items.map(([label, summary, page]) => {
+        const row = document.createElement('div'); row.className = 'review-row';
+        const title = document.createElement('b'); title.textContent = label;
+        const detail = document.createElement('span'); detail.textContent = summary;
+        const edit = document.createElement('button'); edit.type = 'button'; edit.textContent = 'Edit'; edit.addEventListener('click', () => goTo(page));
+        row.append(title, detail, edit); return row;
+      }));
+    };
+    window.addEventListener('hdwgcna:render-review', renderReview);
+    document.getElementById('next-review').addEventListener('click', () => {
+      if (!stageReady('downstream')) return feedback('downstream-feedback', 'Choose a module, generate its network, and run enrichment before continuing.');
+      feedback('downstream-feedback', '');
+      document.getElementById('review-subtitle').textContent = window.hdwgcnaView?.stageComplete?.('downstream') ? 'Analysis finished. Review the selected settings and generated files in the output folder.' : 'Design preview. Analysis has not been run.';
+      renderReview(); unlock('review'); goNext('downstream', 'review');
+    });
+    for (const input of [rds, output]) input.addEventListener('input', () => show('empty'));
+    document.getElementById('reset').addEventListener('click', () => {
+      rds.value = ''; output.value = '';
+      rds.dataset.userEdited = 'true'; output.dataset.userEdited = 'true';
+      for (const id of ['rds-field', 'output-field']) document.getElementById(id).classList.remove('invalid');
+      rds.removeAttribute('aria-invalid'); output.removeAttribute('aria-invalid');
+      show('empty');
+      rds.focus();
+    });
+  </script>
+  <script type="module" src="../../frontend/src/hdwgcna.ts"></script>
+</body>
+</html>
