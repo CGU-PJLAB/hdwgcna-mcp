@@ -1,0 +1,20 @@
+# Docker build files
+
+| Path | Content |
+| --- | --- |
+| `amd64/` | Build files for the linux/amd64 image |
+| `arm64/` | Build file for the linux/arm64 image |
+| `r-packages/` | Locked R package versions |
+| `vendor/` | corrplot 0.95 source package |
+| `verify.py` | Check run during each image build |
+| `baseline/` | R environment without hdWGCNA-MCP, used in the benchmark |
+
+Build the linux/amd64 image from the repository root:
+
+```sh
+docker build --platform linux/amd64 -f docker/amd64/Dockerfile -t hdwgcna-mcp-app:1.0.0-amd64 .
+```
+
+The linux/arm64 image uses the same package versions. It was built on an earlier
+image of this project that is not published, so it cannot be rebuilt from this
+repository alone. Use the released image instead.
