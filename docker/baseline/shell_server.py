@@ -10,7 +10,7 @@ from uuid import uuid4
 from fastmcp import FastMCP
 from fastmcp.exceptions import ToolError
 
-WORKSPACE = Path(__file__).resolve().parents[3]
+WORKSPACE = Path(os.environ.get("HDWGCNA_WORKSPACE") or Path(__file__).resolve().parents[3]).expanduser().resolve()
 IMAGE = os.environ.get("HDWGCNA_BASELINE_IMAGE", "hdwgcna-baseline:0.1.2")
 DATA = WORKSPACE / "singlecell-test" / "data"
 OUTPUTS = WORKSPACE / "outputs"
