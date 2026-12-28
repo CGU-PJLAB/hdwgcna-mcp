@@ -1,0 +1,24 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "hdwgcna-mcp-app"
+version = "1.0.0"
+description = "Standalone hdWGCNA MCP server and MCP App."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = ["fastmcp>=3.3.1", "jinja2>=3.0.0", "pandas>=2.0.0", "pydantic>=2.0.0"]
+
+[project.scripts]
+hdwgcna-mcp-app = "hdwgcna_mcp_app.server:main"
+
+[tool.hatch.build.targets.wheel.force-include]
+"hdwgcna_mcp_app/view/dist/index.html" = "hdwgcna_mcp_app/view/dist/index.html"
+
+[dependency-groups]
+dev = ["pytest>=8.0.0"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
