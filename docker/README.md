@@ -9,6 +9,9 @@
 | `verify.py` | Check run during each image build |
 | `baseline/` | R environment without hdWGCNA-MCP, used in the benchmark |
 
+The benchmark environment reads `singlecell-test/data` and writes `outputs` in the folder
+set by `HDWGCNA_WORKSPACE`, or in the folder that contains this repository.
+
 Build the linux/amd64 image from the repository root:
 
 ```sh
