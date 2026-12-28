@@ -1,0 +1,12 @@
+**/.DS_Store
+.venv
+.python
+.pytest_cache
+**/__pycache__
+frontend/node_modules
+dist
+.git
+.r-library
+outputs
+**/*.rds
+**/*.RDS
