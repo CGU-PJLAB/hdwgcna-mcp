@@ -77,6 +77,7 @@ See [Output files](docs/output-files.md) for the content of the output folder.
 | `docker/` | Docker build files |
 | `docs/` | Output file guide |
 | `tests/` | Automated tests |
+| `benchmarking/` | Benchmark runs and evaluation code |
 
 ## Version
 
