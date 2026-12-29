@@ -12,7 +12,7 @@ Results, code and conversation logs of the 75 benchmark runs in the manuscript, 
 | `evaluation_code/` | Prompts, scripts that drove Goose, and scripts that compared each run with the reference |
 | `client_tests/` | One app run each in VS Code, ChatGPT, Claude Desktop and Google Antigravity |
 | `reexecution/` | The 26 R scripts saved by `Qwen3.8-27B_App_run1`, run again in a new container |
-| `example_run/` | Output folder of `Qwen3.8-27B_App_run1`, with all plots and app job files |
+| `example_run/` | Output folder of `Qwen3.8-27B_App_run1`, with all plots and app job files. Its Seurat objects and TOM file are in the [benchmark-example-run](https://github.com/CGU-PJLAB/hdwgcna-mcp/releases/tag/benchmark-example-run) release |
 
 Run folders are named `<model>_<mode>_run<N>[_P<N>]`. `P1` to `P5` are the prompt variants; app runs have none.
 
@@ -34,14 +34,14 @@ Text files over 1 MB are compressed as `.gz`. R can read a compressed CSV direct
 
 ## Not included
 
-- Seurat objects (`.rds`) and TOM files (`.rda`), which the saved scripts recreate.
+- Seurat objects (`.rds`) and TOM files (`.rda`), which the saved scripts recreate. Those of the example run are in the release linked above.
 - Plots and app job files, except in `example_run/`, and Enrichr library files downloaded by the models.
 - Chat logs of the client tests.
 - The R reference analysis. `check.py` and `check_nomcp.py` need its tables to run.
 
 ## Changes to the files
 
-The user name in file paths was replaced with `USER`, the storage location with `/Volumes/ARCHIVE`, and the address of the local model server with `LOCAL_SERVER`. Changed files therefore no longer match `original_output_sha256.txt`. No results were changed.
+The user name in file paths was replaced with `USER`, the storage location with `/Volumes/ARCHIVE`, and the address of the local model server with `LOCAL_SERVER`. In the release files, the user name was replaced with `USER___`. Changed files therefore no longer match `original_output_sha256.txt`. No results were changed.
 
 To rerun a script, replace the paths in it with your own.
 
