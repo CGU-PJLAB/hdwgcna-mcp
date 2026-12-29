@@ -1,5 +1,5 @@
 # linux/arm64 image of 1.0.0, used for the benchmark.
-# The base image holds the R environment and is not published (see docker/README.md).
+# The base image provides the R environment (see docker/README.md).
 FROM sinnn90/hdwgcna-mcp-app:0.1.2 AS runtime
 RUN python3 -m pip uninstall -y hdwgcna-mcp-app \
     && rm -rf /opt/hdwgcna /opt/hdwgcna-release
