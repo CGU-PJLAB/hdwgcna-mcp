@@ -8,5 +8,6 @@ dist
 .git
 .r-library
 outputs
+benchmarking
 **/*.rds
 **/*.RDS
