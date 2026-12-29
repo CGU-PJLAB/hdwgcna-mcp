@@ -1,0 +1,9 @@
+There were 11 warnings (use warnings() to see them)
+Writing output files to /Users/USER/MCP_apps/goose_rerun/workspace/Qwen27B_APP_1/plots/module_networks/8189e9ad3f9ccea9565c4f78[1] "magenta"
+Error in pdf(paste0(outdir, "/", cur_mod, ".pdf"), width = plot_size[1],  : 
+  cannot open file '/Users/USER/MCP_apps/goose_rerun/workspace/Qwen27B_APP_1/plots/module_networks/8189e9ad3f9ccea9565c4f78/magenta.pdf'
+Calls: ModuleNetworkPlot -> pdf
+In addition: Warning message:
+In dir.create(outdir) :
+  cannot create dir '/Users/USER/MCP_apps/goose_rerun/workspace/Qwen27B_APP_1/plots/module_networks/8189e9ad3f9ccea9565c4f78', reason 'No such file or directory'
+Execution halted

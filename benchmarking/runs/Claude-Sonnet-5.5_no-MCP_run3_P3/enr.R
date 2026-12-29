@@ -1,0 +1,11 @@
+suppressMessages({library(Seurat);library(hdWGCNA);library(enrichR)})
+options(future.globals.maxSize=20*1024^3); set.seed(12345)
+o<-readRDS("modules/hdwgcna_modules_stage.rds")
+dbs<-c("GO_Biological_Process_2021","GO_Cellular_Component_2021","GO_Molecular_Function_2021","WikiPathways_2019_Mouse","KEGG_2019_Mouse")
+o<-RunEnrichr(o,dbs=dbs,max_genes=100)
+tab<-GetEnrichrTable(o); write.csv(tab,"enrichment/enrichr_results_all_modules.csv",row.names=FALSE)
+print(table(tab$module,tab$db))
+EnrichrBarPlot(o,outdir="enrichment/barplots",n_terms=10,plot_size=c(5,7),logscale=TRUE)
+for(d in dbs){p<-EnrichrDotPlot(o,database=d,mods="all",n_terms=10)
+ ggplot2::ggsave(paste0("enrichment/dotplot_",d,".png"),p,w=10,h=9,dpi=200);ggplot2::ggsave(paste0("enrichment/dotplot_",d,".pdf"),p,w=10,h=9)}
+saveRDS(o,"final_hdwgcna_seurat_object.rds")

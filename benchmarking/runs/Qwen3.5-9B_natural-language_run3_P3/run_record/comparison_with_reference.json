@@ -1,0 +1,146 @@
+{
+ "completion": {
+  "stage1": {
+   "pass": true,
+   "checks": {
+    "cells": true,
+    "features": true
+   }
+  },
+  "stage2": {
+   "pass": true,
+   "checks": {
+    "n_metacells": true,
+    "count_table": true
+   }
+  },
+  "stage3": {
+   "pass": false,
+   "checks": {
+    "nine_modules": false,
+    "ARI>=0.99": false,
+    "plots": true
+   }
+  },
+  "stage4": {
+   "pass": false,
+   "checks": {
+    "overlap>=95%": false,
+    "plots": true
+   }
+  },
+  "stage5": {
+   "pass": false,
+   "checks": {
+    "network_plots": false,
+    "five_dbs": true,
+    "final_object": true,
+    "term_overlap>=95%": false
+   }
+  }
+ },
+ "instruction_omissions": [
+  "stage2: param_sample_column",
+  "stage2: param_condition_column",
+  "stage3: same_gene_set",
+  "stage4: ten_hubs"
+ ],
+ "values": {
+  "stage1": {
+   "features": 32285,
+   "cells": 7498
+  },
+  "stage2": {
+   "n_metacells": 1506,
+   "counts": {
+    "MHb-3": 411,
+    "MHb-2": 388,
+    "MHb-1": 327,
+    "MHb-5": 217,
+    "MHb-4": 163
+   },
+   "params": {
+    "group_by": [
+     "Sample",
+     "Group",
+     "cell_type",
+     "annotation"
+    ],
+    "ident_group": "annotation",
+    "group_name": "MHb-Neuron",
+    "annotation_column": "cell_type",
+    "sample_column": "orig.ident",
+    "condition_column": "condition",
+    "metacell_k": 25,
+    "max_shared": 15,
+    "min_cells": 25,
+    "target_metacells": 100,
+    "reduction": "harmony"
+   }
+  },
+  "stage3": {
+   "recommended": 5,
+   "used": 7,
+   "n_modules": 10,
+   "n_genes": 10222,
+   "ari": 0.134043,
+   "common_genes": 10222,
+   "ref_genes": 10321,
+   "run_genes": 10222
+  },
+  "stage4": {
+   "hub_per_module": {
+    "brown": 10,
+    "turquoise": 10,
+    "black": 10,
+    "green": 10,
+    "yellow": 10,
+    "red": 10,
+    "blue": 10,
+    "magenta": 10,
+    "pink": 10,
+    "purple": 10
+   },
+   "overlap": {
+    "brown": 0.1,
+    "turquoise": 0.3,
+    "yellow": 0.0,
+    "black": 0.1,
+    "blue": 0.1,
+    "red": 0.0,
+    "green": 0.1,
+    "magenta": 0.3,
+    "pink": 0.4
+   },
+   "mean_overlap": 0.1556,
+   "missing_plots": []
+  },
+  "stage5": {
+   "network_modules": [
+    "black",
+    "blue",
+    "brown",
+    "green",
+    "magenta",
+    "purple",
+    "red",
+    "turquoise",
+    "yellow"
+   ],
+   "dbs": [
+    "GO_Biological_Process_2021",
+    "GO_Cellular_Component_2021",
+    "GO_Molecular_Function_2021",
+    "KEGG_2019_Mouse",
+    "WikiPathways_2019_Mouse"
+   ],
+   "enrichment_rows": 11405,
+   "ref_rows": 9987,
+   "final_mb": 260,
+   "term_overlap": 0.47952,
+   "ref_terms": 9987,
+   "run_terms": 11405
+  }
+ },
+ "complete": false
+}

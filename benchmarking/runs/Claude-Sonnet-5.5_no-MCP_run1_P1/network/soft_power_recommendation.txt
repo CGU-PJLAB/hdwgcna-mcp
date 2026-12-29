@@ -1,0 +1,2 @@
+Recommended power (SFT.R.sq >= 0.8): 5
+Power used: 7

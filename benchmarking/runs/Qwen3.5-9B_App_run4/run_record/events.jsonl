@@ -1,0 +1,121 @@
+{"t":"2026-12-23T05:44:50.221Z","ev":"send","stage":0,"kind":"prompt"}
+{"t":"2026-12-23T05:45:23.548Z","ev":"turn_end","stage":0,"sid":"20261223_8","ui_done":"2026-12-23T05:45:15.475Z","miss":[],"completion_record_sent":null,"alerts":[]}
+{"t":"2026-12-23T05:45:23.625Z","ev":"send","stage":1,"kind":"ui"}
+{"t":"2026-12-23T05:45:23.648Z","ev":"set","id":"rds","value":"/Users/USER/MCP_apps/goose_rerun/workspace/GSE208081_MHb_neuronmap.rds"}
+{"t":"2026-12-23T05:45:23.658Z","ev":"set","id":"output","value":"/Users/USER/MCP_apps/goose_rerun/workspace/Qwen9B_APP_4"}
+{"t":"2026-12-23T05:45:23.659Z","ev":"click","id":"preview"}
+{"t":"2026-12-23T05:45:33.796Z","ev":"click","id":"next-prepare"}
+{"t":"2026-12-23T05:45:53.086Z","ev":"turn_end","stage":1,"sid":"20261223_8","ui_done":"2026-12-23T05:45:33.781Z","miss":[],"completion_record_sent":true,"alerts":[]}
+{"t":"2026-12-23T05:45:53.159Z","ev":"send","stage":2,"kind":"ui"}
+{"t":"2026-12-23T05:45:53.170Z","ev":"set","id":"annotation-column","value":"cell_type"}
+{"t":"2026-12-23T05:45:53.695Z","ev":"set","id":"cell-group","value":"MHb-Neuron"}
+{"t":"2026-12-23T05:45:53.742Z","ev":"open_section","name":"Metacell grouping\nMetacellsByGroups"}
+{"t":"2026-12-23T05:45:54.091Z","ev":"open_section","name":"Sample, Assignment, cell_type"}
+{"t":"2026-12-23T05:45:54.532Z","ev":"checked","sel":"#metacell-group-by-options input","got":["Sample","Group","cell_type","annotation"]}
+{"t":"2026-12-23T05:45:54.542Z","ev":"set","id":"metacell-ident-group","value":"annotation"}
+{"t":"2026-12-23T05:45:54.551Z","ev":"set","id":"metacell-k","value":"25"}
+{"t":"2026-12-23T05:45:54.558Z","ev":"set","id":"max-shared","value":"15"}
+{"t":"2026-12-23T05:45:54.566Z","ev":"set","id":"min-cells","value":"25"}
+{"t":"2026-12-23T05:45:54.573Z","ev":"set","id":"target-metacells","value":"100"}
+{"t":"2026-12-23T05:45:54.605Z","ev":"open_section","name":"Expression settings"}
+{"t":"2026-12-23T05:45:54.928Z","ev":"set","id":"assay","value":"RNA"}
+{"t":"2026-12-23T05:45:54.940Z","ev":"set","id":"reduction","value":"harmony"}
+{"t":"2026-12-23T05:45:54.950Z","ev":"set","id":"gene-select","value":"fraction"}
+{"t":"2026-12-23T05:45:54.959Z","ev":"set","id":"fraction","value":"0.05"}
+{"t":"2026-12-23T05:45:54.993Z","ev":"open_section","name":"Sample and condition metadata"}
+{"t":"2026-12-23T05:45:55.315Z","ev":"set","id":"sample-column","value":"Sample"}
+{"t":"2026-12-23T05:45:55.328Z","ev":"set","id":"condition-column","value":"Group"}
+{"t":"2026-12-23T05:45:55.328Z","ev":"click","id":"run-prepare"}
+{"t":"2026-12-23T05:48:45.244Z","ev":"click","id":"next-network"}
+{"t":"2026-12-23T05:49:09.612Z","ev":"turn_end","stage":2,"sid":"20261223_8","ui_done":"2026-12-23T05:48:45.229Z","miss":[],"completion_record_sent":true,"alerts":[]}
+{"t":"2026-12-23T05:49:09.689Z","ev":"send","stage":3,"kind":"ui"}
+{"t":"2026-12-23T05:49:09.698Z","ev":"set","id":"network-type","value":"signed"}
+{"t":"2026-12-23T05:49:09.707Z","ev":"set","id":"r2-threshold","value":"0.8"}
+{"t":"2026-12-23T05:49:09.707Z","ev":"click","id":"run-soft-power"}
+{"t":"2026-12-23T05:51:01.364Z","ev":"open_section","name":"Power selection and network construction"}
+{"t":"2026-12-23T05:51:01.688Z","ev":"set","id":"power-mode","value":"manual"}
+{"t":"2026-12-23T05:51:01.701Z","ev":"set","id":"soft-power","value":"7"}
+{"t":"2026-12-23T05:51:01.710Z","ev":"set","id":"tom-type","value":"signed"}
+{"t":"2026-12-23T05:51:01.718Z","ev":"set","id":"cor-type","value":"pearson"}
+{"t":"2026-12-23T05:51:01.726Z","ev":"set","id":"min-module-size","value":"50"}
+{"t":"2026-12-23T05:51:01.733Z","ev":"set","id":"merge-cut-height","value":"0.2"}
+{"t":"2026-12-23T05:51:01.733Z","ev":"click","id":"run-network"}
+{"t":"2026-12-23T05:54:09.756Z","ev":"click","id":"next-modules"}
+{"t":"2026-12-23T05:54:36.136Z","ev":"turn_end","stage":3,"sid":"20261223_8","ui_done":"2026-12-23T05:54:09.737Z","miss":[],"completion_record_sent":true,"alerts":[]}
+{"t":"2026-12-23T05:54:36.248Z","ev":"send","stage":4,"kind":"ui"}
+{"t":"2026-12-23T05:54:36.318Z","ev":"open_tab","id":"module-result-tab-activity"}
+{"t":"2026-12-23T05:54:36.674Z","ev":"open_section","name":"Module activity UMAP settings"}
+{"t":"2026-12-23T05:54:36.998Z","ev":"set","id":"module-umap-reduction","value":"neuron_umap"}
+{"t":"2026-12-23T05:54:37.041Z","ev":"open_tab","id":"module-result-tab-scores"}
+{"t":"2026-12-23T05:54:37.392Z","ev":"open_section","name":"Module scores UMAP settings"}
+{"t":"2026-12-23T05:54:37.710Z","ev":"set","id":"score-method","value":"UCell"}
+{"t":"2026-12-23T05:54:37.721Z","ev":"set","id":"score-genes","value":"25"}
+{"t":"2026-12-23T05:54:37.756Z","ev":"open_tab","id":"module-result-tab-hub-network"}
+{"t":"2026-12-23T05:54:38.098Z","ev":"open_section","name":"Hub gene co-expression network settings"}
+{"t":"2026-12-23T05:54:38.423Z","ev":"set","id":"n-other","value":"5"}
+{"t":"2026-12-23T05:54:38.437Z","ev":"set","id":"edge-prop","value":"0.75"}
+{"t":"2026-12-23T05:54:38.480Z","ev":"open_tab","id":"module-result-tab-gene-umap"}
+{"t":"2026-12-23T05:54:38.834Z","ev":"open_section","name":"Gene network UMAP settings"}
+{"t":"2026-12-23T05:54:39.158Z","ev":"set","id":"n-hubs","value":"10"}
+{"t":"2026-12-23T05:54:39.171Z","ev":"set","id":"umap-edge-prop","value":"0.05"}
+{"t":"2026-12-23T05:54:39.180Z","ev":"set","id":"umap-label-hubs","value":"5"}
+{"t":"2026-12-23T05:54:39.180Z","ev":"click","id":"run-modules"}
+{"t":"2026-12-23T05:59:32.091Z","ev":"click","id":"next-downstream"}
+{"t":"2026-12-23T06:00:12.635Z","ev":"turn_end","stage":4,"sid":"20261223_8","ui_done":"2026-12-23T05:59:32.081Z","miss":[],"completion_record_sent":true,"alerts":[]}
+{"t":"2026-12-23T06:00:12.711Z","ev":"send","stage":5,"kind":"ui"}
+{"t":"2026-12-23T06:00:12.713Z","ev":"modules","mods":["brown","turquoise","yellow","black","blue","red","green","magenta","pink"]}
+{"t":"2026-12-23T06:00:12.721Z","ev":"set","id":"explore-module-select","value":"brown"}
+{"t":"2026-12-23T06:00:13.780Z","ev":"open_section","name":"Module Network Plot settings"}
+{"t":"2026-12-23T06:00:14.104Z","ev":"set","id":"module-network-inner","value":"10"}
+{"t":"2026-12-23T06:00:14.117Z","ev":"set","id":"module-network-outer","value":"15"}
+{"t":"2026-12-23T06:00:14.117Z","ev":"click","id":"update-module-network"}
+{"t":"2026-12-23T06:00:31.269Z","ev":"network_done","module":"brown","pdfs":1}
+{"t":"2026-12-23T06:00:31.279Z","ev":"set","id":"explore-module-select","value":"turquoise"}
+{"t":"2026-12-23T06:00:32.303Z","ev":"set","id":"module-network-inner","value":"10"}
+{"t":"2026-12-23T06:00:32.315Z","ev":"set","id":"module-network-outer","value":"15"}
+{"t":"2026-12-23T06:00:32.315Z","ev":"click","id":"update-module-network"}
+{"t":"2026-12-23T06:00:49.469Z","ev":"network_done","module":"turquoise","pdfs":2}
+{"t":"2026-12-23T06:00:49.478Z","ev":"set","id":"explore-module-select","value":"yellow"}
+{"t":"2026-12-23T06:00:50.503Z","ev":"set","id":"module-network-inner","value":"10"}
+{"t":"2026-12-23T06:00:50.516Z","ev":"set","id":"module-network-outer","value":"15"}
+{"t":"2026-12-23T06:00:50.516Z","ev":"click","id":"update-module-network"}
+{"t":"2026-12-23T06:01:07.662Z","ev":"network_done","module":"yellow","pdfs":3}
+{"t":"2026-12-23T06:01:07.672Z","ev":"set","id":"explore-module-select","value":"black"}
+{"t":"2026-12-23T06:01:08.696Z","ev":"set","id":"module-network-inner","value":"10"}
+{"t":"2026-12-23T06:01:08.709Z","ev":"set","id":"module-network-outer","value":"15"}
+{"t":"2026-12-23T06:01:08.709Z","ev":"click","id":"update-module-network"}
+{"t":"2026-12-23T06:01:25.851Z","ev":"network_done","module":"black","pdfs":4}
+{"t":"2026-12-23T06:01:25.861Z","ev":"set","id":"explore-module-select","value":"blue"}
+{"t":"2026-12-23T06:01:26.886Z","ev":"set","id":"module-network-inner","value":"10"}
+{"t":"2026-12-23T06:01:26.899Z","ev":"set","id":"module-network-outer","value":"15"}
+{"t":"2026-12-23T06:01:26.899Z","ev":"click","id":"update-module-network"}
+{"t":"2026-12-23T06:01:44.048Z","ev":"network_done","module":"blue","pdfs":5}
+{"t":"2026-12-23T06:01:44.059Z","ev":"set","id":"explore-module-select","value":"red"}
+{"t":"2026-12-23T06:01:45.086Z","ev":"set","id":"module-network-inner","value":"10"}
+{"t":"2026-12-23T06:01:45.098Z","ev":"set","id":"module-network-outer","value":"15"}
+{"t":"2026-12-23T06:01:45.098Z","ev":"click","id":"update-module-network"}
+{"t":"2026-12-23T06:02:02.234Z","ev":"network_done","module":"red","pdfs":6}
+{"t":"2026-12-23T06:02:02.243Z","ev":"set","id":"explore-module-select","value":"green"}
+{"t":"2026-12-23T06:02:03.273Z","ev":"set","id":"module-network-inner","value":"10"}
+{"t":"2026-12-23T06:02:03.284Z","ev":"set","id":"module-network-outer","value":"15"}
+{"t":"2026-12-23T06:02:03.284Z","ev":"click","id":"update-module-network"}
+{"t":"2026-12-23T06:02:20.433Z","ev":"network_done","module":"green","pdfs":7}
+{"t":"2026-12-23T06:02:20.443Z","ev":"set","id":"explore-module-select","value":"magenta"}
+{"t":"2026-12-23T06:02:21.468Z","ev":"set","id":"module-network-inner","value":"10"}
+{"t":"2026-12-23T06:02:21.479Z","ev":"set","id":"module-network-outer","value":"15"}
+{"t":"2026-12-23T06:02:21.479Z","ev":"click","id":"update-module-network"}
+{"t":"2026-12-23T06:02:39.652Z","ev":"network_done","module":"magenta","pdfs":8}
+{"t":"2026-12-23T06:02:39.664Z","ev":"set","id":"explore-module-select","value":"pink"}
+{"t":"2026-12-23T06:02:40.690Z","ev":"set","id":"module-network-inner","value":"10"}
+{"t":"2026-12-23T06:02:40.702Z","ev":"set","id":"module-network-outer","value":"15"}
+{"t":"2026-12-23T06:02:40.702Z","ev":"click","id":"update-module-network"}
+{"t":"2026-12-23T06:02:57.850Z","ev":"network_done","module":"pink","pdfs":9}
+{"t":"2026-12-23T06:02:57.889Z","ev":"open_section","name":"Functional enrichment"}
+{"t":"2026-12-23T06:02:58.228Z","ev":"open_section","name":"5 databases selected"}
+{"t":"2026-12-23T06:02:58.962Z","ev":"checked","sel":"#enrichr-db-options input[type=checkbox]","got":["GO_Biological_Process_2021","GO_Cellular_Component_2021","GO_Molecular_Function_2021","KEGG_2019_Mouse","WikiPathways_2019_Mouse"]}
+{"t":"2026-12-23T06:02:59.004Z","ev":"set","id":"enrichr-max-genes","value":"100"}
+{"t":"2026-12-23T06:02:59.012Z","ev":"set","id":"enrichr-n-terms","value":"10"}
+{"t":"2026-12-23T06:02:59.012Z","ev":"click","id":"run-downstream"}
+{"t":"2026-12-23T06:06:03.144Z","ev":"click","id":"next-review"}
+{"t":"2026-12-23T06:06:30.546Z","ev":"turn_end","stage":5,"sid":"20261223_8","ui_done":"2026-12-23T06:06:03.127Z","miss":[],"completion_record_sent":true,"alerts":[]}
+{"t":"2026-12-23T06:06:32.703Z","ev":"done","sid":"20261223_8"}

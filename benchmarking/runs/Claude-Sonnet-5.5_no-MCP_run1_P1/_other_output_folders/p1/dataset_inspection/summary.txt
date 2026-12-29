@@ -1,0 +1,113 @@
+Class: Seurat 
+Cells: 7498 
+Genes: 32285 
+Assays: RNA 
+Default: RNA 
+Reductions: harmony umap pca neuron_umap 
+RNA dim: 32285 7498 
+harmony dims: 7498 50 
+umap dims: 7498 2 
+pca dims: 7498 30 
+neuron_umap dims: 7498 2 
+Metadata columns:
+           Sample        Assignment             Group n_genes_by_counts 
+         "factor"          "factor"          "factor"         "integer" 
+     total_counts   total_counts_mt     pct_counts_mt         cell_type 
+        "numeric"         "numeric"         "numeric"          "factor" 
+       annotation            UMAP_1            UMAP_2     cell_identity 
+         "factor"         "numeric"         "numeric"          "factor" 
+    neuron_UMAP_1     neuron_UMAP_2 
+        "numeric"         "numeric" 
+
+First five cells:
+                         Sample Assignment  Group n_genes_by_counts
+GAGTTACGTGCGACAA-1-0-0 Sample-1     Group1 Nurr2c              5669
+CTGCATCAGTAGGTTA-1-0-0 Sample-1     Group1 Nurr2c              6457
+TTAATCCTCATGGCCG-1-0-0 Sample-1     Group1 Nurr2c              4842
+AACGAAATCTGCGGCA-1-0-0 Sample-1     Group1 Nurr2c              6326
+TAACACGCAAAGCTCT-1-0-0 Sample-1     Group1 Nurr2c              6479
+                       total_counts total_counts_mt pct_counts_mt  cell_type
+GAGTTACGTGCGACAA-1-0-0        21835               0     0.0000000 MHb-Neuron
+CTGCATCAGTAGGTTA-1-0-0        22039             236     1.0708290 MHb-Neuron
+TTAATCCTCATGGCCG-1-0-0        21381               0     0.0000000 MHb-Neuron
+AACGAAATCTGCGGCA-1-0-0        21586             121     0.5605485 MHb-Neuron
+TAACACGCAAAGCTCT-1-0-0        21032             111     0.5277672 MHb-Neuron
+                       annotation     UMAP_1   UMAP_2 cell_identity
+GAGTTACGTGCGACAA-1-0-0      MHb-5  6.9295206 14.67469         MHb-5
+CTGCATCAGTAGGTTA-1-0-0      MHb-3 -0.6605690 16.57760         MHb-3
+TTAATCCTCATGGCCG-1-0-0      MHb-1  8.8699170 14.93595         MHb-1
+AACGAAATCTGCGGCA-1-0-0      MHb-3 -0.2855048 16.42230         MHb-3
+TAACACGCAAAGCTCT-1-0-0      MHb-3 -0.2973366 17.20145         MHb-3
+                       neuron_UMAP_1 neuron_UMAP_2
+GAGTTACGTGCGACAA-1-0-0      5.003729      2.430818
+CTGCATCAGTAGGTTA-1-0-0     -6.762615     -5.146592
+TTAATCCTCATGGCCG-1-0-0      4.580557     -2.049367
+AACGAAATCTGCGGCA-1-0-0     -5.195445     -4.133617
+TAACACGCAAAGCTCT-1-0-0     -6.725384     -4.137002
+
+Distinct values (up to 20):
+
+## Sample - n distinct: 11 
+ [1] Sample-1  Sample-2  Sample-3  Sample-4  Sample-5  Sample-8  Sample-9 
+ [8] Sample-11 Sample-13 Sample-14 Sample-16
+11 Levels: Sample-1 Sample-2 Sample-3 Sample-4 Sample-5 Sample-8 ... Sample-9
+
+## Assignment - n distinct: 2 
+[1] Group1 Group2
+Levels: Group1 Group2
+
+## Group - n distinct: 2 
+[1] Nurr2c GFP   
+Levels: Nurr2c GFP
+
+## n_genes_by_counts - n distinct: 3259 
+ [1] 5669 6457 4842 6326 6479 6366 5209 5025 6262 6075 4642 4765 4651 4760 5249
+[16] 5079 5760 4876 5851 4726
+
+## total_counts - n distinct: 5629 
+ [1] 21835 22039 21381 21586 21032 20112 19654 19840 19779 19563 19324 19038
+[13] 19061 18890 18323 18278 18139 17359 17607 16478
+
+## total_counts_mt - n distinct: 230 
+ [1]   0 236 121 111  59 172 139 306  11  86  75 154  64 115 148 133  77 246  98
+[20]  38
+
+## pct_counts_mt - n distinct: 2094 
+ [1] 0.00000000 1.07082900 0.56054850 0.52776724 0.29335720 0.86960910
+ [7] 0.71052500 1.68697270 0.06247515 0.53562534 0.48936448 1.06272850
+[13] 1.18555280 0.45881426 0.90266880 1.17488290 1.17970560 0.69507134
+[19] 2.33618240 0.99230456
+
+## cell_type - n distinct: 1 
+[1] MHb-Neuron
+Levels: MHb-Neuron
+
+## annotation - n distinct: 5 
+[1] MHb-5 MHb-3 MHb-1 MHb-4 MHb-2
+Levels: MHb-1 MHb-2 MHb-3 MHb-4 MHb-5
+
+## UMAP_1 - n distinct: 7497 
+ [1]  6.92952060 -0.66056895  8.86991700 -0.28550485 -0.29733660 -0.65603640
+ [7]  5.32041450  4.06728200 -0.24774928 -0.09203120  8.15563100  8.00676250
+[13]  8.36677000  9.05128300  8.48585400  9.36333750 -0.71117145  5.82738300
+[19] -0.09450345  6.91523080
+
+## UMAP_2 - n distinct: 7491 
+ [1] 14.67469 16.57760 14.93595 16.42230 17.20145 16.34404 16.21638 17.26273
+ [9] 17.39250 16.26384 14.87583 15.27133 16.19185 16.45838 15.59222 16.25054
+[17] 16.68247 14.37844 16.23150 14.16199
+
+## cell_identity - n distinct: 5 
+[1] MHb-5 MHb-3 MHb-1 MHb-4 MHb-2
+Levels: MHb-1 MHb-2 MHb-3 MHb-4 MHb-5
+
+## neuron_UMAP_1 - n distinct: 7497 
+ [1]  5.003729 -6.762615  4.580557 -5.195445 -6.725384 -6.188852  2.520288
+ [8]  4.240772 -6.917622 -6.153542  5.435361  5.995327  7.135155  6.615252
+[15]  6.941499  6.880827 -7.428790  2.780670 -5.989868  3.949206
+
+## neuron_UMAP_2 - n distinct: 7498 
+ [1]  2.430818419 -5.146592279 -2.049366613 -4.133617063 -4.137002130
+ [6] -5.714837690  8.979698996  9.971545081 -4.285607476 -4.455887933
+[11] -0.716641565 -0.687163968 -1.882419248 -1.882863898 -1.777460475
+[16] -2.803154607 -4.919370313  5.211161237 -5.014561792 -0.003407259

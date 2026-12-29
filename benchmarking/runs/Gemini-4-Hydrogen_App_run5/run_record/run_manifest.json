@@ -1,0 +1,154 @@
+{
+ "run": "Gemini_APP_5",
+ "session_id": "20261224_2",
+ "provider": "openrouter",
+ "model": {
+  "model_name": "google/gemini-4-hydrogen",
+  "temperature": null,
+  "max_tokens": null,
+  "toolshim": false,
+  "toolshim_model": null,
+  "request_params": {
+   "thinking_effort": "medium"
+  }
+ },
+ "mode": "auto",
+ "working_dir": "/Users/USER/MCP_apps/goose_rerun/workspace",
+ "extensions": {
+  "enabled_extensions.v0": {
+   "extensions": [
+    {
+     "type": "stdio",
+     "name": "hdWGCNA app",
+     "description": "",
+     "cmd": "/Users/USER/MCP_apps/goose_rerun/scripts/launch_hdwgcna.sh",
+     "args": [],
+     "envs": {},
+     "env_keys": [],
+     "timeout": 1000,
+     "cwd": null,
+     "bundled": null
+    }
+   ]
+  }
+ },
+ "advertised_tools": [
+  "hdwgcnaapp__calculate_hdwgcna_module_connectivity",
+  "hdwgcnaapp__compute_hdwgcna_module_scores",
+  "hdwgcnaapp__construct_hdwgcna_network",
+  "hdwgcnaapp__create_hdwgcna_metacells",
+  "hdwgcnaapp__export_hdwgcna_hub_genes",
+  "hdwgcnaapp__export_hdwgcna_modules",
+  "hdwgcnaapp__generate_hdwgcna_module_network",
+  "hdwgcnaapp__generate_hdwgcna_report",
+  "hdwgcnaapp__get_hdwgcna_app_step_status",
+  "hdwgcnaapp__initialize_hdwgcna_environment",
+  "hdwgcnaapp__inspect_hdwgcna_tool",
+  "hdwgcnaapp__inspect_seurat_metadata",
+  "hdwgcnaapp__list_hdwgcna_app_enrichment_plots",
+  "hdwgcnaapp__list_hdwgcna_enrichr_databases",
+  "hdwgcnaapp__load_hdwgcna_app_saved_run",
+  "hdwgcnaapp__open_hdwgcna_app",
+  "hdwgcnaapp__plot_hdwgcna_gene_network_umap",
+  "hdwgcnaapp__plot_hdwgcna_hub_gene_network",
+  "hdwgcnaapp__plot_hdwgcna_kmes",
+  "hdwgcnaapp__plot_hdwgcna_module_activity_umap",
+  "hdwgcnaapp__plot_hdwgcna_module_correlogram",
+  "hdwgcnaapp__prepare_hdwgcna_data",
+  "hdwgcnaapp__read_hdwgcna_app_enrichment_plot",
+  "hdwgcnaapp__read_hdwgcna_app_plot",
+  "hdwgcnaapp__read_hdwgcna_module",
+  "hdwgcnaapp__run_hdwgcna_enrichment_analysis",
+  "hdwgcnaapp__save_hdwgcna_module_selection",
+  "hdwgcnaapp__save_hdwgcna_results",
+  "hdwgcnaapp__select_hdwgcna_soft_power",
+  "hdwgcnaapp__start_hdwgcna_app_step",
+  "hdwgcnaapp__test_hdwgcna_soft_powers",
+  "load_skill"
+ ],
+ "requests": 7,
+ "first_request_input": 25203,
+ "input": 226077,
+ "output": 6581,
+ "total": 232658,
+ "cache_read": 151902,
+ "cost": 0.17201265000000002,
+ "compactions": 0,
+ "tool_calls": [
+  {
+   "msg": 7393,
+   "id": "call_13937360959480630723",
+   "t": 1798074148,
+   "name": "hdwgcnaapp__open_hdwgcna_app",
+   "args": {},
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": false,
+    "error": null
+   }
+  }
+ ],
+ "n_tool_calls": 1,
+ "n_tool_errors": 0,
+ "followups": [],
+ "started": "2026-12-24T01:02:25.405Z",
+ "ended": "2026-12-24T01:25:51.140Z",
+ "last_event": "done",
+ "versions": {
+  "goose": "1.52.0",
+  "docker": "28.3.2",
+  "app_image": "sha256:d9f82b388a76f33b1bed94f9e6b102dcbfeb25052ca8c30db03f83ee7f60e2fa",
+  "baseline_image": "sha256:7bcfde60cec90d67abaee2350f34959fc3661a45e1bdb599f02c06f80d8eb9de"
+ },
+ "stages": {
+  "0": {
+   "start": 1798074145.405,
+   "end": 1798074176.639,
+   "minutes": 0.5,
+   "requests": 2,
+   "total_tokens": 55688,
+   "cost": 0.090534
+  },
+  "1": {
+   "start": 1798074176.696,
+   "end": 1798074204.092,
+   "minutes": 0.5,
+   "requests": 1,
+   "total_tokens": 30653,
+   "cost": 0.0119889
+  },
+  "2": {
+   "start": 1798074204.146,
+   "end": 1798074444.638,
+   "minutes": 4.0,
+   "requests": 1,
+   "total_tokens": 32490,
+   "cost": 0.0126534
+  },
+  "3": {
+   "start": 1798074444.743,
+   "end": 1798074799.13,
+   "minutes": 5.9,
+   "requests": 1,
+   "total_tokens": 34558,
+   "cost": 0.014613825
+  },
+  "4": {
+   "start": 1798074799.217,
+   "end": 1798075150.402,
+   "minutes": 5.9,
+   "requests": 1,
+   "total_tokens": 38599,
+   "cost": 0.0240861
+  },
+  "5": {
+   "start": 1798075150.488,
+   "end": 1798075549.002,
+   "minutes": 6.6,
+   "requests": 1,
+   "total_tokens": 40670,
+   "cost": 0.018136425
+  }
+ }
+}

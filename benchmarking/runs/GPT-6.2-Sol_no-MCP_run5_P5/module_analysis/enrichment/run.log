@@ -1,0 +1,126 @@
+Warning: replacing previous import ‘S4Arrays::makeNindexFromArrayViewport’ by ‘DelayedArray::makeNindexFromArrayViewport’ when loading ‘SummarizedExperiment’
+Warning: replacing previous import ‘GenomicRanges::intersect’ by ‘SeuratObject::intersect’ when loading ‘hdWGCNA’
+Warning: replacing previous import ‘GenomicRanges::setdiff’ by ‘dplyr::setdiff’ when loading ‘hdWGCNA’
+Warning: replacing previous import ‘GenomicRanges::union’ by ‘dplyr::union’ when loading ‘hdWGCNA’
+Warning: replacing previous import ‘dplyr::as_data_frame’ by ‘igraph::as_data_frame’ when loading ‘hdWGCNA’
+Warning: replacing previous import ‘Seurat::components’ by ‘igraph::components’ when loading ‘hdWGCNA’
+Warning: replacing previous import ‘dplyr::groups’ by ‘igraph::groups’ when loading ‘hdWGCNA’
+Warning: replacing previous import ‘dplyr::union’ by ‘igraph::union’ when loading ‘hdWGCNA’
+Warning: replacing previous import ‘GenomicRanges::subtract’ by ‘magrittr::subtract’ when loading ‘hdWGCNA’
+Warning: replacing previous import ‘Matrix::as.matrix’ by ‘proxy::as.matrix’ when loading ‘hdWGCNA’
+Warning: replacing previous import ‘igraph::groups’ by ‘tidygraph::groups’ when loading ‘hdWGCNA’
+Testing module yellow
+Testing module turquoise
+Testing module brown
+Testing module red
+Testing module blue
+Testing module black
+Testing module green
+Testing module pink
+Testing module magenta
+Testing module purple
+Warning in grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  for 'FDR ≥ 0.05' in 'mbcsToSbcs': >= substituted for ≥ (U+2265)
+Warning in grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  for 'FDR ≥ 0.05' in 'mbcsToSbcs': >= substituted for ≥ (U+2265)
+Warning in grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  for 'FDR ≥ 0.05' in 'mbcsToSbcs': >= substituted for ≥ (U+2265)
+Warning in grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  for 'FDR ≥ 0.05' in 'mbcsToSbcs': >= substituted for ≥ (U+2265)
+Warning in grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  for 'FDR ≥ 0.05' in 'mbcsToSbcs': >= substituted for ≥ (U+2265)
+Warning in grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  for 'FDR ≥ 0.05' in 'mbcsToSbcs': >= substituted for ≥ (U+2265)
+Warning in grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  for 'FDR ≥ 0.05' in 'mbcsToSbcs': >= substituted for ≥ (U+2265)
+Warning in grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  for 'FDR ≥ 0.05' in 'mbcsToSbcs': >= substituted for ≥ (U+2265)
+Warning in grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  for 'FDR ≥ 0.05' in 'mbcsToSbcs': >= substituted for ≥ (U+2265)
+Warning in grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  for 'FDR ≥ 0.05' in 'mbcsToSbcs': >= substituted for ≥ (U+2265)
+Warning in grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  for 'FDR ≥ 0.05' in 'mbcsToSbcs': >= substituted for ≥ (U+2265)
+Warning in grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  for 'FDR ≥ 0.05' in 'mbcsToSbcs': >= substituted for ≥ (U+2265)
+Warning in grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  for 'FDR ≥ 0.05' in 'mbcsToSbcs': >= substituted for ≥ (U+2265)
+Warning in grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  for 'FDR ≥ 0.05' in 'mbcsToSbcs': >= substituted for ≥ (U+2265)
+Warning in grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  for 'FDR ≥ 0.05' in 'mbcsToSbcs': >= substituted for ≥ (U+2265)
+Warning in grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  for 'FDR ≥ 0.05' in 'mbcsToSbcs': >= substituted for ≥ (U+2265)
+Warning in grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  for 'FDR ≥ 0.05' in 'mbcsToSbcs': >= substituted for ≥ (U+2265)
+Warning in grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  for 'FDR ≥ 0.05' in 'mbcsToSbcs': >= substituted for ≥ (U+2265)
+Warning in grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  for 'FDR ≥ 0.05' in 'mbcsToSbcs': >= substituted for ≥ (U+2265)
+Warning in grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  for 'FDR ≥ 0.05' in 'mbcsToSbcs': >= substituted for ≥ (U+2265)
+Warning in grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  for 'FDR ≥ 0.05' in 'mbcsToSbcs': >= substituted for ≥ (U+2265)
+Warning in grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  for 'FDR ≥ 0.05' in 'mbcsToSbcs': >= substituted for ≥ (U+2265)
+Warning in grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  for 'FDR ≥ 0.05' in 'mbcsToSbcs': >= substituted for ≥ (U+2265)
+Warning in grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  for 'FDR ≥ 0.05' in 'mbcsToSbcs': >= substituted for ≥ (U+2265)
+Warning in grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  for 'FDR ≥ 0.05' in 'mbcsToSbcs': >= substituted for ≥ (U+2265)
+Warning in grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  for 'FDR ≥ 0.05' in 'mbcsToSbcs': >= substituted for ≥ (U+2265)
+Warning in grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  for 'FDR ≥ 0.05' in 'mbcsToSbcs': >= substituted for ≥ (U+2265)
+Warning in grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  for 'FDR ≥ 0.05' in 'mbcsToSbcs': >= substituted for ≥ (U+2265)
+Warning in grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  for 'FDR ≥ 0.05' in 'mbcsToSbcs': >= substituted for ≥ (U+2265)
+Warning in grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  for 'FDR ≥ 0.05' in 'mbcsToSbcs': >= substituted for ≥ (U+2265)
+Warning in grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  for 'FDR ≥ 0.05' in 'mbcsToSbcs': >= substituted for ≥ (U+2265)
+Warning in grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  for 'FDR ≥ 0.05' in 'mbcsToSbcs': >= substituted for ≥ (U+2265)
+Warning in grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  for 'FDR ≥ 0.05' in 'mbcsToSbcs': >= substituted for ≥ (U+2265)
+Warning in grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  for 'FDR ≥ 0.05' in 'mbcsToSbcs': >= substituted for ≥ (U+2265)
+Warning in grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  for 'FDR ≥ 0.05' in 'mbcsToSbcs': >= substituted for ≥ (U+2265)
+Warning in grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  for 'FDR ≥ 0.05' in 'mbcsToSbcs': >= substituted for ≥ (U+2265)
+Warning in grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  for 'FDR ≥ 0.05' in 'mbcsToSbcs': >= substituted for ≥ (U+2265)
+Warning in grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  for 'FDR ≥ 0.05' in 'mbcsToSbcs': >= substituted for ≥ (U+2265)
+Warning in grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  for 'FDR ≥ 0.05' in 'mbcsToSbcs': >= substituted for ≥ (U+2265)
+Warning in grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  for 'FDR ≥ 0.05' in 'mbcsToSbcs': >= substituted for ≥ (U+2265)
+Warning in grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  for 'FDR ≥ 0.05' in 'mbcsToSbcs': >= substituted for ≥ (U+2265)
+Warning in grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  for 'FDR ≥ 0.05' in 'mbcsToSbcs': >= substituted for ≥ (U+2265)
+Warning in grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  for 'FDR ≥ 0.05' in 'mbcsToSbcs': >= substituted for ≥ (U+2265)
+Warning in grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  for 'FDR ≥ 0.05' in 'mbcsToSbcs': >= substituted for ≥ (U+2265)
+Warning in grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  for 'FDR ≥ 0.05' in 'mbcsToSbcs': >= substituted for ≥ (U+2265)
+Warning in grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  for 'FDR ≥ 0.05' in 'mbcsToSbcs': >= substituted for ≥ (U+2265)
+Warning in grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  for 'FDR ≥ 0.05' in 'mbcsToSbcs': >= substituted for ≥ (U+2265)
+      module overlapping_terms fdr_below_0_05 plotted_terms
+1      black              1145              3            50
+2       blue              1043              1            50
+3      brown               820              3            50
+4      green              1126              9            50
+5    magenta               893              0            50
+6       pink              1149              0            50
+7     purple               721              0            50
+8        red              1021              9            50
+9  turquoise              1267             88            50
+10    yellow              1335              7            50

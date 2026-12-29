@@ -1,0 +1,5 @@
+Over-representation: one-sided hypergeometric test; BH correction within each module × library across all library terms with at least one background gene.
+Background: all ranked-network genes passing network QC, including unassigned grey genes. Case-folded names were deduplicated; no orthology inference was performed.
+Input: up to 100 unique top-kME genes per assigned module. All query genes enter the test denominator, including those not annotated by the library.
+Full results include zero overlaps. Plots show the top 10 terms with nonzero overlap (or all available if fewer) by adjusted P, then raw P, overlap count, and term name. Terms above FDR 0.05 are shown for context and distinguished visually.
+These are local tests on versioned Enrichr gene sets, not Enrichr API scores.

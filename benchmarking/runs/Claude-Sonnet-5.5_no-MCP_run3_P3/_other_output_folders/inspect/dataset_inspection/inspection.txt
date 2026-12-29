@@ -1,0 +1,70 @@
+Class: Seurat 
+Cells: 7498 Genes: 32285 
+[1] "RNA"
+Default: RNA 
+[1] "harmony"     "umap"        "pca"         "neuron_umap"
+RNA 32285 7498 layers/slots: counts,data,scale.data 
+Metadata columns:
+           Sample        Assignment             Group n_genes_by_counts 
+         "factor"          "factor"          "factor"         "integer" 
+     total_counts   total_counts_mt     pct_counts_mt         cell_type 
+        "numeric"         "numeric"         "numeric"          "factor" 
+       annotation            UMAP_1            UMAP_2     cell_identity 
+         "factor"         "numeric"         "numeric"          "factor" 
+    neuron_UMAP_1     neuron_UMAP_2 
+        "numeric"         "numeric" 
+First 5 cells:
+                         Sample Assignment  Group n_genes_by_counts total_counts total_counts_mt pct_counts_mt  cell_type annotation     UMAP_1   UMAP_2 cell_identity neuron_UMAP_1 neuron_UMAP_2
+GAGTTACGTGCGACAA-1-0-0 Sample-1     Group1 Nurr2c              5669        21835               0     0.0000000 MHb-Neuron      MHb-5  6.9295206 14.67469         MHb-5      5.003729      2.430818
+CTGCATCAGTAGGTTA-1-0-0 Sample-1     Group1 Nurr2c              6457        22039             236     1.0708290 MHb-Neuron      MHb-3 -0.6605690 16.57760         MHb-3     -6.762615     -5.146592
+TTAATCCTCATGGCCG-1-0-0 Sample-1     Group1 Nurr2c              4842        21381               0     0.0000000 MHb-Neuron      MHb-1  8.8699170 14.93595         MHb-1      4.580557     -2.049367
+AACGAAATCTGCGGCA-1-0-0 Sample-1     Group1 Nurr2c              6326        21586             121     0.5605485 MHb-Neuron      MHb-3 -0.2855048 16.42230         MHb-3     -5.195445     -4.133617
+TAACACGCAAAGCTCT-1-0-0 Sample-1     Group1 Nurr2c              6479        21032             111     0.5277672 MHb-Neuron      MHb-3 -0.2973366 17.20145         MHb-3     -6.725384     -4.137002
+
+## Sample - n distinct: 11 
+ [1] Sample-1  Sample-2  Sample-3  Sample-4  Sample-5  Sample-8  Sample-11 Sample-13 Sample-14 Sample-16 Sample-9 
+Levels: Sample-1 Sample-2 Sample-3 Sample-4 Sample-5 Sample-8 Sample-11 Sample-13 Sample-14 Sample-16 Sample-9
+
+## Assignment - n distinct: 2 
+[1] Group1 Group2
+Levels: Group1 Group2
+
+## Group - n distinct: 2 
+[1] Nurr2c GFP   
+Levels: Nurr2c GFP
+
+## n_genes_by_counts - n distinct: 3259 
+ [1] 250 252 263 267 271 276 286 303 315 321 322 324 325 327 333 337 339 340 361 368
+
+## total_counts - n distinct: 5629 
+ [1] 306 317 344 349 361 371 377 384 397 401 403 406 410 413 415 428 451 459 469 476
+
+## total_counts_mt - n distinct: 230 
+ [1]  0  1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17 18 19
+
+## pct_counts_mt - n distinct: 2094 
+ [1] 0.000000000 0.004732383 0.004754208 0.005387931 0.005668613 0.005811926 0.005870956 0.006712761 0.007727975 0.008310479 0.008368901 0.008826904 0.009156670 0.009212345 0.009774216 0.009838646 0.009852217 0.010222858 0.010242754 0.010601081
+
+## cell_type - n distinct: 1 
+[1] MHb-Neuron
+Levels: MHb-Neuron
+
+## annotation - n distinct: 5 
+[1] MHb-1 MHb-2 MHb-3 MHb-4 MHb-5
+Levels: MHb-1 MHb-2 MHb-3 MHb-4 MHb-5
+
+## UMAP_1 - n distinct: 7497 
+ [1] -5.580524 -1.335922 -1.320353 -1.309745 -1.305780 -1.300256 -1.283894 -1.281291 -1.279857 -1.276672 -1.276315 -1.275373 -1.274995 -1.272480 -1.269069 -1.266254 -1.261829 -1.261260 -1.258756 -1.257742
+
+## UMAP_2 - n distinct: 7491 
+ [1] 0.409230 1.652949 3.607857 3.663964 3.727128 4.529687 5.446542 5.591783 6.053489 6.223103 6.226291 6.234754 6.236903 6.242084 6.250522 6.251697 6.265318 7.348541 8.467371 8.469503
+
+## cell_identity - n distinct: 5 
+[1] MHb-1 MHb-2 MHb-3 MHb-4 MHb-5
+Levels: MHb-1 MHb-2 MHb-3 MHb-4 MHb-5
+
+## neuron_UMAP_1 - n distinct: 7497 
+ [1] -10.045749  -9.989449  -9.971978  -9.960058  -9.952355  -9.948349  -9.941310  -9.935307  -9.921011  -9.917426  -9.880405  -9.867729  -9.865101  -9.863113  -9.823409  -9.811644  -9.785420  -9.744613  -9.723424  -9.707262
+
+## neuron_UMAP_2 - n distinct: 7498 
+ [1] -5.794351 -5.714838 -5.711936 -5.686220 -5.680676 -5.655872 -5.634764 -5.634073 -5.632145 -5.613568 -5.605031 -5.582859 -5.551615 -5.550784 -5.541888 -5.533965 -5.517072 -5.504861 -5.494119 -5.492521

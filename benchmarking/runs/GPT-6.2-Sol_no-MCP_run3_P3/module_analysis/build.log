@@ -1,0 +1,97 @@
+There were 11 warnings (use warnings() to see them)
+Cells: 7498 Samples: 11 Modules: 9 RNA data: 32285 7498 
+[1] "brown"
+Centering and scaling data matrix
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+2784exists, retrying for cluster 69 2.35623
+[1] "grey"
+Centering and scaling data matrix
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+[1] "turquoise"
+Centering and scaling data matrix
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+1497exists, retrying for cluster 70 3.27608
+[1] "yellow"
+Centering and scaling data matrix
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+[1] "black"
+Centering and scaling data matrix
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+[1] "blue"
+Centering and scaling data matrix
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+95exists, retrying for cluster 71 2.07953
+[1] "red"
+Centering and scaling data matrix
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+[1] "green"
+Centering and scaling data matrix
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+3082exists, retrying for cluster 69 2.34346
+[1] "magenta"
+Centering and scaling data matrix
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+[1] "pink"
+Centering and scaling data matrix
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+There were 15 warnings (use warnings() to see them)
+Eigengenes complete
+Found more than one class "dist" in cache; using the first, from namespace 'spam'
+Also defined by ‘BiocGenerics’
+Found more than one class "dist" in cache; using the first, from namespace 'spam'
+Also defined by ‘BiocGenerics’
+Connectivity and UCell complete
+[1] "brown"
+[1] "turquoise"
+[1] "yellow"
+[1] "black"
+[1] "blue"
+[1] "red"
+[1] "green"
+[1] "magenta"
+[1] "pink"
+Warning message:
+`aes_string()` was deprecated in ggplot2 3.0.0.
+ℹ Please use tidy evaluation idioms with `aes()`.
+ℹ See also `vignette("ggplot2-in-packages")` for more information.
+ℹ The deprecated feature was likely used in the hdWGCNA package.
+  Please report the issue to the authors. 
+[1] "brown"
+[1] "turquoise"
+[1] "yellow"
+[1] "black"
+[1] "blue"
+[1] "red"
+[1] "green"
+[1] "magenta"
+[1] "pink"
+Activity and correlogram plots complete
+Gene networks complete
+Cells: 7498 MHb-Neuron cells from 11 samples.
+Modules: 9; grey genes retain their original unassigned status.
+Eigengenes: RNA data, first module PC; Harmony adjusted by Sample. Original Harmony and neuron_umap cell reductions retained.
+Connectivity: Pearson kME to sample-adjusted eigengenes, no reassignment. Within-module degree: sum of non-self signed TOM weights.
+UCell: top 25 genes per module by kME, maxRank 1500.
+Hub-gene network: 72 nodes, 1917 of 2556 unique positive-weight edges shown.
+Gene-network UMAP: 5786 nodes, 90 hubs, 45 labels and 25832 of 516645 eligible unique positive-weight edges shown.
+Finished after these calculations and visualizations.

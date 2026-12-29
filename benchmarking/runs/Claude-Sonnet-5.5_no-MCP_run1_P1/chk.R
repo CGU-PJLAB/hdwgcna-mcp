@@ -1,0 +1,5 @@
+suppressMessages({library(Seurat);library(hdWGCNA);library(ggplot2)})
+o<-readRDS("modules/seurat_hdWGCNA_updated.rds")
+u<-GetModuleUMAP(o);print(dim(u));print(head(u,3));print(table(u$module))
+g<-ModuleUMAPPlot(o,edge.alpha=0.25,sample_edges=TRUE,edge_prop=0.05,label_hubs=5,keep_grey_edges=FALSE)
+print(class(g))

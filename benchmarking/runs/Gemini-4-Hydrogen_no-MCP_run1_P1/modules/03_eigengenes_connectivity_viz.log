@@ -1,0 +1,264 @@
+Loading Seurat object with network...
+Original TOMFiles: /output//output/network/TOM/MHb_Neuron_TOM.rda 
+Updated TOMFiles to: /output/network/TOM/MHb_Neuron_TOM.rda 
+Computing ModuleEigengenes (group.by.vars = 'Sample')...
+[1] "brown"
+Initializing centroids
+[1] "grey"
+Initializing centroids
+[1] "turquoise"
+Initializing centroids
+[1] "yellow"
+Initializing centroids
+[1] "black"
+Initializing centroids
+[1] "blue"
+Initializing centroids
+[1] "red"
+Initializing centroids
+[1] "green"
+Initializing centroids
+[1] "magenta"
+Initializing centroids
+[1] "pink"
+Initializing centroids
+Computing ModuleConnectivity...
+[1] yellow yellow yellow yellow yellow yellow
+Levels: brown grey turquoise yellow black blue red green magenta pink
+
+=== MODULE COUNTS AFTER ModuleConnectivity ===
+      module     color Freq
+1       grey      grey 4535
+2  turquoise turquoise 3585
+3       blue      blue  592
+4      brown     brown  405
+5     yellow    yellow  380
+6      green     green  261
+7        red       red  226
+8      black     black  119
+9       pink      pink  112
+10   magenta   magenta  106
+
+=== TOP 10 HUB GENES PER MODULE ===
+       gene_name    module       kME
+1           Nrg3     brown 0.7333814
+2          Robo1     brown 0.7269462
+3        Cntnap2     brown 0.7088655
+4          Trpm3     brown 0.7087960
+5           Erc2     brown 0.6999491
+6          Fgf14     brown 0.6931050
+7          Kctd8     brown 0.6885495
+8          Car10     brown 0.6884406
+9         Ccser1     brown 0.6759629
+10         Grip1     brown 0.6720111
+11         Cox8a turquoise 0.8576082
+12          Ppia turquoise 0.8458938
+13           Ubb turquoise 0.8441050
+14        Cox4i1 turquoise 0.8295684
+15        Chchd2 turquoise 0.8292055
+16        Ndufa4 turquoise 0.8189649
+17       Atp6v0c turquoise 0.8156867
+18          Tpt1 turquoise 0.8144735
+19         Gapdh turquoise 0.8142290
+20          Rps8 turquoise 0.8140518
+21    AC149090.1    yellow 0.4735513
+22         Gsdme    yellow 0.4193286
+23        Arglu1    yellow 0.4074036
+24        Zranb2    yellow 0.3715046
+25         Rbm4b    yellow 0.3188723
+26        Prpf4b    yellow 0.3058770
+27       Slc24a5    yellow 0.3049548
+28          Clk1    yellow 0.2987709
+29         Birc6    yellow 0.2971206
+30         Srpk2    yellow 0.2893599
+31        Nkain2     black 0.7386641
+32          Vav3     black 0.7386136
+33       Slc35f3     black 0.7361320
+34        Anks1b     black 0.7332943
+35        Scube1     black 0.7213285
+36         Asic2     black 0.7151547
+37         Tenm2     black 0.7031100
+38       Macrod2     black 0.7025258
+39        Nkain3     black 0.6780324
+40        Gabbr2     black 0.6760147
+41         Prkg1      blue 0.7821089
+42        Thsd7b      blue 0.7745923
+43       Gm26871      blue 0.7437738
+44        Slc8a1      blue 0.7308408
+45       Col25a1      blue 0.7089513
+46         Oprm1      blue 0.7088506
+47         Pcdh9      blue 0.7080795
+48        Inpp4b      blue 0.7033696
+49       Galntl6      blue 0.6911692
+50         Slit2      blue 0.6798957
+51 C130073E24Rik       red 0.8395338
+52 4930555F03Rik       red 0.8354931
+53       Gm45321       red 0.8294088
+54        Gm2516       red 0.8179115
+55       Gm45323       red 0.8098375
+56         Tenm3       red 0.7968027
+57        Pde11a       red 0.7935062
+58         Cdh12       red 0.7562268
+59       Gm45341       red 0.7432963
+60       Col16a1       red 0.7038977
+61       Rapgef4     green 0.7915112
+62         Synpr     green 0.7234183
+63       Slc24a2     green 0.7142084
+64       Clec18a     green 0.7053440
+65    Rapgef4os1     green 0.6931996
+66           Ntm     green 0.6892210
+67        Sema5a     green 0.6824019
+68         Klf12     green 0.6768925
+69       Stxbp5l     green 0.6704562
+70         Prkcb     green 0.6582910
+71        Kcnma1   magenta 0.7462085
+72          Fat3   magenta 0.7191191
+73          Rgs6   magenta 0.7163791
+74         Lsamp   magenta 0.6966984
+75         Kcnd2   magenta 0.6867585
+76          Pigk   magenta 0.6815512
+77          Dpp6   magenta 0.6812676
+78         Ptprd   magenta 0.6597545
+79       Cacna1e   magenta 0.6590725
+80        Snhg11   magenta 0.6536853
+81         Cadm2      pink 0.6850166
+82          Cdh8      pink 0.6808622
+83           Dcc      pink 0.6581406
+84         Olfm3      pink 0.6569459
+85        Klhl29      pink 0.6509606
+86       Gm15680      pink 0.6246756
+87 A330008L17Rik      pink 0.6228738
+88         Opcml      pink 0.6003468
+89        Ctnna3      pink 0.5746091
+90        Schip1      pink 0.5549008
+Generating kME plots...
+Generating module activity plots (hMEs) on neuron_umap...
+[1] "brown"
+[1] "turquoise"
+[1] "yellow"
+[1] "black"
+[1] "blue"
+[1] "red"
+[1] "green"
+[1] "magenta"
+[1] "pink"
+Generating module correlogram...
+null device 
+          1 
+null device 
+          1 
+Calculating UCell module scores (top 25 genes)...
+[1] "brown"
+[1] "turquoise"
+[1] "yellow"
+[1] "black"
+[1] "blue"
+[1] "red"
+[1] "green"
+[1] "magenta"
+[1] "pink"
+Generating HubGeneNetworkPlot (n_hubs = 3, n_other = 5, edge_prop = 0.75)...
+ [1] "brown"     "grey90"    "turquoise" "yellow"    "black"     "blue"     
+ [7] "red"       "green"     "magenta"   "pink"     
+null device 
+          1 
+ [1] "brown"     "grey90"    "turquoise" "yellow"    "black"     "blue"     
+ [7] "red"       "green"     "magenta"   "pink"     
+null device 
+          1 
+Running RunModuleUMAP (n_hubs = 10)...
+Generating ModuleUMAPPlot (edge_prop = 0.05, label_hubs = 5)...
+[1] "hub labels"
+ [1] "Cntnap2"       "Erc2"          "Nrg3"          "Robo1"        
+ [5] "Trpm3"         "Chchd2"        "Cox4i1"        "Ppia"         
+ [9] "Ubb"           "Cox8a"         "Zranb2"        "Gsdme"        
+[13] "Arglu1"        "Rbm4b"         "AC149090.1"    "Vav3"         
+[17] "Slc35f3"       "Nkain2"        "Anks1b"        "Scube1"       
+[21] "Thsd7b"        "Gm26871"       "Col25a1"       "Slc8a1"       
+[25] "Prkg1"         "4930555F03Rik" "Gm45321"       "Gm45323"      
+[29] "Gm2516"        "C130073E24Rik" "Rapgef4"       "Rapgef4os1"   
+[33] "Slc24a2"       "Clec18a"       "Synpr"         "Kcnd2"        
+[37] "Fat3"          "Rgs6"          "Kcnma1"        "Lsamp"        
+[41] "Olfm3"         "Cdh8"          "Klhl29"        "Cadm2"        
+[45] "Dcc"          
+NULL
+ [1] "Cntnap2"       "Erc2"          "Nrg3"          "Robo1"        
+ [5] "Trpm3"         "Chchd2"        "Cox4i1"        "Ppia"         
+ [9] "Ubb"           "Cox8a"         "Zranb2"        "Gsdme"        
+[13] "Arglu1"        "Rbm4b"         "AC149090.1"    "Vav3"         
+[17] "Slc35f3"       "Nkain2"        "Anks1b"        "Scube1"       
+[21] "Thsd7b"        "Gm26871"       "Col25a1"       "Slc8a1"       
+[25] "Prkg1"         "4930555F03Rik" "Gm45321"       "Gm45323"      
+[29] "Gm2516"        "C130073E24Rik" "Rapgef4"       "Rapgef4os1"   
+[33] "Slc24a2"       "Clec18a"       "Synpr"         "Kcnd2"        
+[37] "Fat3"          "Rgs6"          "Kcnma1"        "Lsamp"        
+[41] "Olfm3"         "Cdh8"          "Klhl29"        "Cadm2"        
+[45] "Dcc"          
+[1] 520740      3
+[1] 2892    4
+null device 
+          1 
+[1] "hub labels"
+ [1] "Cntnap2"       "Erc2"          "Nrg3"          "Robo1"        
+ [5] "Trpm3"         "Chchd2"        "Cox4i1"        "Ppia"         
+ [9] "Ubb"           "Cox8a"         "Zranb2"        "Gsdme"        
+[13] "Arglu1"        "Rbm4b"         "AC149090.1"    "Vav3"         
+[17] "Slc35f3"       "Nkain2"        "Anks1b"        "Scube1"       
+[21] "Thsd7b"        "Gm26871"       "Col25a1"       "Slc8a1"       
+[25] "Prkg1"         "4930555F03Rik" "Gm45321"       "Gm45323"      
+[29] "Gm2516"        "C130073E24Rik" "Rapgef4"       "Rapgef4os1"   
+[33] "Slc24a2"       "Clec18a"       "Synpr"         "Kcnd2"        
+[37] "Fat3"          "Rgs6"          "Kcnma1"        "Lsamp"        
+[41] "Olfm3"         "Cdh8"          "Klhl29"        "Cadm2"        
+[45] "Dcc"          
+NULL
+ [1] "Cntnap2"       "Erc2"          "Nrg3"          "Robo1"        
+ [5] "Trpm3"         "Chchd2"        "Cox4i1"        "Ppia"         
+ [9] "Ubb"           "Cox8a"         "Zranb2"        "Gsdme"        
+[13] "Arglu1"        "Rbm4b"         "AC149090.1"    "Vav3"         
+[17] "Slc35f3"       "Nkain2"        "Anks1b"        "Scube1"       
+[21] "Thsd7b"        "Gm26871"       "Col25a1"       "Slc8a1"       
+[25] "Prkg1"         "4930555F03Rik" "Gm45321"       "Gm45323"      
+[29] "Gm2516"        "C130073E24Rik" "Rapgef4"       "Rapgef4os1"   
+[33] "Slc24a2"       "Clec18a"       "Synpr"         "Kcnd2"        
+[37] "Fat3"          "Rgs6"          "Kcnma1"        "Lsamp"        
+[41] "Olfm3"         "Cdh8"          "Klhl29"        "Cadm2"        
+[45] "Dcc"          
+[1] 520740      3
+[1] 2892    4
+null device 
+          1 
+[1] "hub labels"
+ [1] "Cntnap2"       "Erc2"          "Nrg3"          "Robo1"        
+ [5] "Trpm3"         "Chchd2"        "Cox4i1"        "Ppia"         
+ [9] "Ubb"           "Cox8a"         "Zranb2"        "Gsdme"        
+[13] "Arglu1"        "Rbm4b"         "AC149090.1"    "Vav3"         
+[17] "Slc35f3"       "Nkain2"        "Anks1b"        "Scube1"       
+[21] "Thsd7b"        "Gm26871"       "Col25a1"       "Slc8a1"       
+[25] "Prkg1"         "4930555F03Rik" "Gm45321"       "Gm45323"      
+[29] "Gm2516"        "C130073E24Rik" "Rapgef4"       "Rapgef4os1"   
+[33] "Slc24a2"       "Clec18a"       "Synpr"         "Kcnd2"        
+[37] "Fat3"          "Rgs6"          "Kcnma1"        "Lsamp"        
+[41] "Olfm3"         "Cdh8"          "Klhl29"        "Cadm2"        
+[45] "Dcc"          
+NULL
+ [1] "Cntnap2"       "Erc2"          "Nrg3"          "Robo1"        
+ [5] "Trpm3"         "Chchd2"        "Cox4i1"        "Ppia"         
+ [9] "Ubb"           "Cox8a"         "Zranb2"        "Gsdme"        
+[13] "Arglu1"        "Rbm4b"         "AC149090.1"    "Vav3"         
+[17] "Slc35f3"       "Nkain2"        "Anks1b"        "Scube1"       
+[21] "Thsd7b"        "Gm26871"       "Col25a1"       "Slc8a1"       
+[25] "Prkg1"         "4930555F03Rik" "Gm45321"       "Gm45323"      
+[29] "Gm2516"        "C130073E24Rik" "Rapgef4"       "Rapgef4os1"   
+[33] "Slc24a2"       "Clec18a"       "Synpr"         "Kcnd2"        
+[37] "Fat3"          "Rgs6"          "Kcnma1"        "Lsamp"        
+[41] "Olfm3"         "Cdh8"          "Klhl29"        "Cadm2"        
+[45] "Dcc"          
+[1] 520740      3
+[1] 2892    4
+null device 
+          1 
+null device 
+          1 
+
+All module eigengenes, connectivity, UCell scores, and network plots saved.

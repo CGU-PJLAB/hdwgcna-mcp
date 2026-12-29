@@ -1,0 +1,101 @@
+{
+ "completion": {
+  "stage1": {
+   "pass": true,
+   "checks": {
+    "cells": true,
+    "features": true
+   }
+  },
+  "stage2": {
+   "pass": true,
+   "checks": {
+    "n_metacells": true,
+    "count_table": true
+   }
+  },
+  "stage3": {
+   "pass": true,
+   "checks": {
+    "nine_modules": true,
+    "ARI>=0.99": true
+   }
+  },
+  "stage4": {
+   "pass": true,
+   "checks": {
+    "hub_overlap>=95%": true
+   }
+  },
+  "stage5": {
+   "pass": true,
+   "checks": {
+    "term_overlap>=95%": true,
+    "five_dbs": true
+   }
+  }
+ },
+ "instruction_omissions": [],
+ "workflow_finished": {
+  "stage1": true,
+  "stage2": true,
+  "stage3": true,
+  "stage4": true,
+  "stage5": true
+ },
+ "needs_reading": [],
+ "sources": {
+  "modules": "network/module_assignments_kME.csv",
+  "hubs": "network/top10_hub_genes_per_module.csv",
+  "enrichment": "network/enrichr_results_all_modules.csv",
+  "metacells": "metacells/metacell_counts_by_sample_group_annotation.csv"
+ },
+ "values": {
+  "n_modules": 9,
+  "ari": 1.0,
+  "run_genes": 10321,
+  "common_genes": 10321,
+  "ari_without_grey": 1.0,
+  "hub_overlap": {
+   "brown": 1.0,
+   "turquoise": 1.0,
+   "yellow": 1.0,
+   "black": 1.0,
+   "blue": 1.0,
+   "red": 1.0,
+   "green": 1.0,
+   "magenta": 1.0,
+   "pink": 1.0
+  },
+  "mean_hub_overlap": 1.0,
+  "enrichment_terms": 9987,
+  "term_overlap": 1.0,
+  "terms_also_in_R": 1.0,
+  "dbs": [
+   "GO_Biological_Process_2021",
+   "GO_Cellular_Component_2021",
+   "GO_Molecular_Function_2021",
+   "KEGG_2019_Mouse",
+   "WikiPathways_2019_Mouse"
+  ],
+  "metacells": 1506,
+  "metacell_counts": {
+   "MHb-1": 327,
+   "MHb-2": 388,
+   "MHb-3": 411,
+   "MHb-4": 163,
+   "MHb-5": 217
+  },
+  "plots": {
+   "all": 51,
+   "soft_power": 2,
+   "dendrogram": 1,
+   "kme": 1,
+   "module_networks": 9,
+   "enrichment": 23
+  },
+  "files_in_other_folders": {},
+  "final_object_mb": 1753
+ },
+ "complete": true
+}

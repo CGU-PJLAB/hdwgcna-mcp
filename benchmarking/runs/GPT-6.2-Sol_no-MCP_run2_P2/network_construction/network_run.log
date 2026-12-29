@@ -1,0 +1,65 @@
+There were 11 warnings (use warnings() to see them)
+pickSoftThreshold: will use block size 4334.
+ pickSoftThreshold: calculating connectivity for given powers...
+   ..working on genes 1 through 4334 of 10321
+   ..working on genes 4335 through 8668 of 10321
+   ..working on genes 8669 through 10321 of 10321
+   Power SFT.R.sq  slope truncated.R.sq mean.k. median.k. max.k.
+1      1   0.0916  6.790          0.923  5250.0  5.26e+03   5730
+2      2   0.1710 -3.410          0.598  2790.0  2.72e+03   3540
+3      3   0.4850 -2.940          0.377  1550.0  1.44e+03   2440
+4      4   0.7940 -2.670          0.794   896.0  7.81e+02   1850
+5      5   0.8400 -2.220          0.938   544.0  4.32e+02   1490
+6      6   0.8340 -1.820          0.958   347.0  2.44e+02   1250
+7      7   0.8310 -1.560          0.966   233.0  1.40e+02   1080
+8      8   0.8430 -1.380          0.975   165.0  8.15e+01    959
+9      9   0.8500 -1.250          0.976   122.0  4.83e+01    864
+10    10   0.8670 -1.160          0.978    94.6  2.88e+01    787
+11    12   0.8940 -1.040          0.976    62.7  1.07e+01    670
+12    14   0.9260 -0.972          0.982    45.8  4.09e+00    583
+13    16   0.9470 -0.929          0.983    35.5  1.61e+00    517
+14    18   0.9670 -0.901          0.991    28.6  6.64e-01    465
+15    20   0.9750 -0.881          0.990    23.7  2.80e-01    421
+16    22   0.9820 -0.873          0.990    20.0  1.19e-01    384
+17    24   0.9850 -0.871          0.991    17.1  5.23e-02    352
+18    26   0.9870 -0.869          0.991    14.8  2.32e-02    325
+19    28   0.9900 -0.872          0.992    12.9  1.06e-02    300
+20    30   0.9890 -0.874          0.989    11.3  4.83e-03    279
+Warning message:
+executing %dopar% sequentially: no parallel backend registered 
+  threshold minimum_passing_power hdWGCNA_recommended_power construction_power
+1       0.8                     5                         5                  7
+  construction_power_R2
+1             0.8312305
+ Calculating consensus modules and module eigengenes block-wise from all genes
+ Calculating topological overlaps block-wise from all genes
+   Flagging genes and samples with too many missing values...
+    ..step 1
+ ....Working on set 1
+    TOM calculation: adjacency..
+    ..will not use multithreading.
+     Fraction of slow calculations: 0.000000
+    ..connectivity..
+    ..matrix multiplication (system BLAS)..
+    ..normalization..
+    ..done.
+ ..Working on block 1 .
+ ....Working on set 1
+ ....Calculating consensus network
+ ..Working on block 1 .
+ ....clustering and detecting modules..
+ ....calculating eigengenes..
+ ....checking consensus modules for statistical meaningfulness..
+ ....checking for genes that should be reassigned..
+ ..merging consensus modules that are too close..
+     mergeCloseModules: Merging modules whose distance is less than 0.2
+       Calculating new MEs...
+# MHb neuron signed co-expression network
+
+- Input: 1500 normalized RNA metacells, pooled across all annotations, samples, and conditions; 10321 genes passed WGCNA checks (0 dropped).
+- Automatic power at R² ≥ 0.8: 5 (lowest tested passing power above 3, matching the hdWGCNA default). Lowest passing power without that guard: 5.
+- Power used: 7 (scale-free fit R² = 0.8312).
+- Network: Pearson, signed adjacency and signed TOM, one block, minimum module size 50, merge cut height 0.2.
+- Modules: 9 non-grey modules; 4695 unassigned genes (grey).
+- Stopped after network construction and dendrogram export; no downstream module analysis was run.
+- TOM file: `TOM/MHb_neurons_TOM.rda`. The network stores the TOM path as seen in the analysis workspace; update it if moving the files. 

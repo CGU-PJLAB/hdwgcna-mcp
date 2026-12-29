@@ -1,0 +1,7 @@
+Input: 1505 normalized MHb-Neuron metacells, 10321 genes (0 removed by expression QC)
+Diagnostic: signed network, Pearson correlation, R-squared threshold 0.8
+Automatically recommended power: 4 (R-squared = 0.819682)
+Network built at the requested power 7 (R-squared = 0.827695)
+Network: signed adjacency, signed TOM, Pearson correlation, minimum module size 50, merge cut height 0.2
+Assigned modules: 9; assigned genes: 6051; unassigned (grey): 4270
+Stopped after network construction; no downstream module characterization was run.

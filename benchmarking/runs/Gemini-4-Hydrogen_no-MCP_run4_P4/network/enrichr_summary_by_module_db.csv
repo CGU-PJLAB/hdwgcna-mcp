@@ -1,0 +1,46 @@
+"module","db","total_terms","sig_adj_p05","sig_raw_p05","top_term","top_adj_p"
+"black","GO_Biological_Process_2021",775,12,158,"ephrin receptor signaling pathway (GO:0048013)",0.00268068633438241
+"black","GO_Cellular_Component_2021",85,0,6,"neuron projection (GO:0043005)",0.159613674840444
+"black","GO_Molecular_Function_2021",141,0,34,"guanyl-nucleotide exchange factor activity (GO:0005085)",0.129043872918204
+"black","KEGG_2019_Mouse",85,1,10,"Axon guidance",0.00286276830639581
+"black","WikiPathways_2019_Mouse",28,1,5,"Splicing factor NOVA regulated synaptic proteins WP1983",0.0338405369270909
+"blue","GO_Biological_Process_2021",787,25,214,"regulation of NMDA receptor activity (GO:2000310)",0.00812928552716034
+"blue","GO_Cellular_Component_2021",80,21,32,"neuron projection (GO:0043005)",8.72159784849955e-06
+"blue","GO_Molecular_Function_2021",150,7,35,"voltage-gated cation channel activity (GO:0022843)",0.0189787585966853
+"blue","KEGG_2019_Mouse",101,7,18,"Vascular smooth muscle contraction",0.0349476837373164
+"blue","WikiPathways_2019_Mouse",33,0,8,"Calcium Regulation in the Cardiac Cell WP553",0.0818289426748651
+"brown","GO_Biological_Process_2021",873,36,251,"synapse organization (GO:0050808)",0.000165864642043245
+"brown","GO_Cellular_Component_2021",102,12,33,"neuron projection (GO:0043005)",0.000213360088422866
+"brown","GO_Molecular_Function_2021",152,11,43,"ion channel activity (GO:0005216)",0.00561795217209487
+"brown","KEGG_2019_Mouse",147,6,23,"Retrograde endocannabinoid signaling",0.00152379823766773
+"brown","WikiPathways_2019_Mouse",33,1,4,"Hypothetical Network for Drug Addiction WP1246",0.0162506414344035
+"green","GO_Biological_Process_2021",699,1,121,"axonal fasciculation (GO:0007413)",0.0180500633883242
+"green","GO_Cellular_Component_2021",92,0,11,"neuron projection (GO:0043005)",0.166359957630515
+"green","GO_Molecular_Function_2021",181,0,35,"GTPase activator activity (GO:0005096)",0.143084581757353
+"green","KEGG_2019_Mouse",103,0,10,"Rap1 signaling pathway",0.306947892342602
+"green","WikiPathways_2019_Mouse",39,0,2,"Acetylcholine Synthesis WP175",0.283599843365352
+"magenta","GO_Biological_Process_2021",704,0,131,"response to calcium ion (GO:0051592)",0.141260498574223
+"magenta","GO_Cellular_Component_2021",101,2,37,"glutamatergic synapse (GO:0098978)",0.0203626614579116
+"magenta","GO_Molecular_Function_2021",140,0,26,"calcium-activated potassium channel activity (GO:0015269)",0.0794476197708926
+"magenta","KEGG_2019_Mouse",85,1,6,"Insulin secretion",0.00606922477485316
+"magenta","WikiPathways_2019_Mouse",26,1,2,"Calcium Regulation in the Cardiac Cell WP553",0.0223948922786049
+"pink","GO_Biological_Process_2021",729,0,155,"axon guidance (GO:0007411)",0.0526009086689201
+"pink","GO_Cellular_Component_2021",82,2,11,"neuron projection (GO:0043005)",0.00862551391904144
+"pink","GO_Molecular_Function_2021",140,1,29,"GPI-linked ephrin receptor activity (GO:0005004)",0.0343122039397917
+"pink","KEGG_2019_Mouse",109,0,13,"Adherens junction",0.304486924063508
+"pink","WikiPathways_2019_Mouse",35,0,3,"Calcium Regulation in the Cardiac Cell WP553",0.128056639733452
+"red","GO_Biological_Process_2021",712,32,173,"cell-cell adhesion via plasma-membrane adhesion molecules (GO:0098742)",0.00157519419286647
+"red","GO_Cellular_Component_2021",97,9,29,"neuron projection (GO:0043005)",1.05749373913057e-05
+"red","GO_Molecular_Function_2021",165,8,46,"heparan sulfate sulfotransferase activity (GO:0034483)",0.00773131543949135
+"red","KEGG_2019_Mouse",63,3,13,"Morphine addiction",0.000426261426637579
+"red","WikiPathways_2019_Mouse",27,0,3,"GPCRs, Class C Metabotropic glutamate, pheromone WP327",0.0672525262406245
+"turquoise","GO_Biological_Process_2021",901,66,285,"SRP-dependent cotranslational protein targeting to membrane (GO:0006614)",1.24632820991592e-65
+"turquoise","GO_Cellular_Component_2021",116,28,48,"cytosolic large ribosomal subunit (GO:0022625)",6.32408973810194e-47
+"turquoise","GO_Molecular_Function_2021",113,21,47,"RNA binding (GO:0003723)",9.07810755816154e-25
+"turquoise","KEGG_2019_Mouse",105,11,18,"Ribosome",9.9572551878379e-58
+"turquoise","WikiPathways_2019_Mouse",32,6,8,"Cytoplasmic Ribosomal Proteins WP163",5.43808275754975e-69
+"yellow","GO_Biological_Process_2021",581,13,110,"RNA processing (GO:0006396)",9.27777798510618e-06
+"yellow","GO_Cellular_Component_2021",75,0,12,"cytoplasmic stress granule (GO:0010494)",0.153617207760351
+"yellow","GO_Molecular_Function_2021",119,1,19,"RNA binding (GO:0003723)",3.08814480959613e-09
+"yellow","KEGG_2019_Mouse",36,0,3,"Mucin type O-glycan biosynthesis",0.177938754352123
+"yellow","WikiPathways_2019_Mouse",8,1,1,"mRNA processing WP310",2.39195981340823e-05

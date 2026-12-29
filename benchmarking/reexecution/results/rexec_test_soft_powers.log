@@ -1,0 +1,53 @@
+There were 11 warnings (use warnings() to see them)
+pickSoftThreshold: will use block size 4334.
+ pickSoftThreshold: calculating connectivity for given powers...
+   ..working on genes 1 through 4334 of 10321
+   ..working on genes 4335 through 8668 of 10321
+   ..working on genes 8669 through 10321 of 10321
+   Power SFT.R.sq  slope truncated.R.sq mean.k. median.k. max.k.
+1      1   0.0501  5.030          0.918 5260.00  5.27e+03   5770
+2      2   0.1820 -4.840          0.894 2780.00  2.74e+03   3490
+3      3   0.2060 -2.870          0.527 1520.00  1.44e+03   2290
+4      4   0.6660 -2.750          0.603  858.00  7.79e+02   1620
+5      5   0.9160 -2.660          0.915  503.00  4.29e+02   1260
+6      6   0.9240 -2.230          0.969  307.00  2.40e+02   1020
+7      7   0.9220 -1.910          0.988  196.00  1.35e+02    864
+8      8   0.9080 -1.670          0.991  131.00  7.76e+01    750
+9      9   0.9040 -1.490          0.995   92.00  4.51e+01    664
+10    10   0.9030 -1.370          0.997   67.50  2.66e+01    597
+11    12   0.9050 -1.190          0.998   41.00  9.51e+00    503
+12    14   0.9100 -1.090          0.997   28.30  3.53e+00    439
+13    16   0.9190 -1.020          0.995   21.30  1.36e+00    391
+14    18   0.9320 -0.962          0.998   17.00  5.40e-01    354
+15    20   0.9340 -0.928          0.994   14.00  2.19e-01    323
+16    22   0.9380 -0.906          0.994   11.90  9.07e-02    297
+17    24   0.9430 -0.888          0.991   10.20  3.81e-02    275
+18    26   0.9510 -0.871          0.987    8.96  1.66e-02    256
+19    28   0.9550 -0.861          0.984    7.92  7.33e-03    239
+20    30   0.9550 -0.862          0.978    7.06  3.22e-03    224
+Warning messages:
+1: executing %dopar% sequentially: no parallel backend registered 
+2: In (function (x, y = NULL, robustX = TRUE, robustY = TRUE, use = "all.obs",  :
+  bicor: zero MAD in variable 'x'. Pearson correlation was used for individual columns with zero (or missing) MAD.
+3: In (function (x, y = NULL, robustX = TRUE, robustY = TRUE, use = "all.obs",  :
+  bicor: zero MAD in variable 'y'. Pearson correlation was used for individual columns with zero (or missing) MAD.
+4: In (function (x, y = NULL, robustX = TRUE, robustY = TRUE, use = "all.obs",  :
+  bicor: zero MAD in variable 'x'. Pearson correlation was used for individual columns with zero (or missing) MAD.
+5: In (function (x, y = NULL, robustX = TRUE, robustY = TRUE, use = "all.obs",  :
+  bicor: zero MAD in variable 'y'. Pearson correlation was used for individual columns with zero (or missing) MAD.
+6: In (function (x, y = NULL, robustX = TRUE, robustY = TRUE, use = "all.obs",  :
+  bicor: zero MAD in variable 'x'. Pearson correlation was used for individual columns with zero (or missing) MAD.
+7: In (function (x, y = NULL, robustX = TRUE, robustY = TRUE, use = "all.obs",  :
+  bicor: zero MAD in variable 'y'. Pearson correlation was used for individual columns with zero (or missing) MAD.
+  Power  SFT.R.sq     slope truncated.R.sq   mean.k. median.k.   max.k.
+1     1 0.0501241  5.027201      0.9177405 5261.6963 5273.9023 5768.542
+2     2 0.1816195 -4.837531      0.8940038 2778.5767 2735.1899 3486.905
+3     3 0.2064539 -2.874470      0.5273024 1517.4816 1443.8405 2287.225
+4     4 0.6656124 -2.751561      0.6027346  857.8815  778.6883 1617.276
+5     5 0.9162220 -2.655047      0.9145452  503.3021  428.5488 1256.861
+6     6 0.9239288 -2.231827      0.9691546  307.4677  239.6957 1023.533
+Warning message:
+The `size` argument of `element_rect()` is deprecated as of ggplot2 3.4.0.
+ℹ Please use the `linewidth` argument instead.
+ℹ The deprecated feature was likely used in the hdWGCNA package.
+  Please report the issue to the authors. 

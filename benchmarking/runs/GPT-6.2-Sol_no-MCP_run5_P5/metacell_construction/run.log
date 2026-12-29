@@ -1,0 +1,51 @@
+Warning: replacing previous import ‘S4Arrays::makeNindexFromArrayViewport’ by ‘DelayedArray::makeNindexFromArrayViewport’ when loading ‘SummarizedExperiment’
+Warning: replacing previous import ‘GenomicRanges::intersect’ by ‘SeuratObject::intersect’ when loading ‘hdWGCNA’
+Warning: replacing previous import ‘GenomicRanges::setdiff’ by ‘dplyr::setdiff’ when loading ‘hdWGCNA’
+Warning: replacing previous import ‘GenomicRanges::union’ by ‘dplyr::union’ when loading ‘hdWGCNA’
+Warning: replacing previous import ‘dplyr::as_data_frame’ by ‘igraph::as_data_frame’ when loading ‘hdWGCNA’
+Warning: replacing previous import ‘Seurat::components’ by ‘igraph::components’ when loading ‘hdWGCNA’
+Warning: replacing previous import ‘dplyr::groups’ by ‘igraph::groups’ when loading ‘hdWGCNA’
+Warning: replacing previous import ‘dplyr::union’ by ‘igraph::union’ when loading ‘hdWGCNA’
+Warning: replacing previous import ‘GenomicRanges::subtract’ by ‘magrittr::subtract’ when loading ‘hdWGCNA’
+Warning: replacing previous import ‘Matrix::as.matrix’ by ‘proxy::as.matrix’ when loading ‘hdWGCNA’
+Warning: replacing previous import ‘igraph::groups’ by ‘tidygraph::groups’ when loading ‘hdWGCNA’
+Sample-1#Nurr2c#MHb-Neuron#MHb-1: 100 metacells from 647 cells
+Sample-1#Nurr2c#MHb-Neuron#MHb-2: 100 metacells from 443 cells
+Sample-1#Nurr2c#MHb-Neuron#MHb-3: 23 metacells from 135 cells
+Sample-1#Nurr2c#MHb-Neuron#MHb-4: 95 metacells from 287 cells
+Sample-1#Nurr2c#MHb-Neuron#MHb-5: 100 metacells from 306 cells
+Sample-11#Nurr2c#MHb-Neuron#MHb-1: 100 metacells from 338 cells
+Sample-11#Nurr2c#MHb-Neuron#MHb-2: 100 metacells from 311 cells
+Sample-11#Nurr2c#MHb-Neuron#MHb-3: 100 metacells from 677 cells
+Sample-11#Nurr2c#MHb-Neuron#MHb-4: 4 metacells from 55 cells
+Sample-11#Nurr2c#MHb-Neuron#MHb-5: 81 metacells from 228 cells
+Sample-13#GFP#MHb-Neuron#MHb-1: 1 metacells from 25 cells
+Sample-13#GFP#MHb-Neuron#MHb-2: 1 metacells from 26 cells
+Sample-13#GFP#MHb-Neuron#MHb-3: 6 metacells from 62 cells
+Sample-14#Nurr2c#MHb-Neuron#MHb-1: 1 metacells from 30 cells
+Sample-14#Nurr2c#MHb-Neuron#MHb-2: 3 metacells from 56 cells
+Sample-14#Nurr2c#MHb-Neuron#MHb-3: 8 metacells from 83 cells
+Counts matrix provided is not sparse; vreating v5 assay in Seurat object
+Warning: Data is of class dgeMatrix. Coercing to dgCMatrix.
+Sample-16#Nurr2c#MHb-Neuron#MHb-1: 2 metacells from 37 cells
+Sample-16#Nurr2c#MHb-Neuron#MHb-2: 13 metacells from 102 cells
+Sample-16#Nurr2c#MHb-Neuron#MHb-3: 11 metacells from 99 cells
+Sample-2#Nurr2c#MHb-Neuron#MHb-1: 13 metacells from 89 cells
+Sample-2#Nurr2c#MHb-Neuron#MHb-2: 56 metacells from 210 cells
+Sample-2#Nurr2c#MHb-Neuron#MHb-3: 50 metacells from 237 cells
+Sample-2#Nurr2c#MHb-Neuron#MHb-4: 5 metacells from 60 cells
+Sample-3#Nurr2c#MHb-Neuron#MHb-3: 6 metacells from 70 cells
+Sample-3#Nurr2c#MHb-Neuron#MHb-4: 1 metacells from 25 cells
+Sample-4#GFP#MHb-Neuron#MHb-1: 22 metacells from 136 cells
+Sample-4#GFP#MHb-Neuron#MHb-2: 31 metacells from 152 cells
+Sample-4#GFP#MHb-Neuron#MHb-3: 16 metacells from 108 cells
+Sample-4#GFP#MHb-Neuron#MHb-4: 8 metacells from 68 cells
+Sample-4#GFP#MHb-Neuron#MHb-5: 5 metacells from 53 cells
+Sample-5#GFP#MHb-Neuron#MHb-1: 85 metacells from 300 cells
+Sample-5#GFP#MHb-Neuron#MHb-2: 80 metacells from 286 cells
+Sample-5#GFP#MHb-Neuron#MHb-3: 54 metacells from 256 cells
+Sample-5#GFP#MHb-Neuron#MHb-4: 55 metacells from 225 cells
+Sample-5#GFP#MHb-Neuron#MHb-5: 37 metacells from 158 cells
+Sample-8#GFP#MHb-Neuron#MHb-3: 31 metacells from 171 cells
+Sample-9#GFP#MHb-Neuron#MHb-3: 100 metacells from 771 cells
+Sample-9#GFP#MHb-Neuron#MHb-4: 1 metacells from 29 cells

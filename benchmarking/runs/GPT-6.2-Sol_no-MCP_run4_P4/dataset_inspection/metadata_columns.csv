@@ -1,0 +1,15 @@
+"column","type","distinct_excluding_missing","missing_cells","values_shown"
+"Sample","factor",11,0,11
+"Assignment","factor",2,0,2
+"Group","factor",2,0,2
+"n_genes_by_counts","integer",3259,0,20
+"total_counts","numeric",5629,0,20
+"total_counts_mt","numeric",230,0,20
+"pct_counts_mt","numeric",2094,0,20
+"cell_type","factor",1,0,1
+"annotation","factor",5,0,5
+"UMAP_1","numeric",7497,0,20
+"UMAP_2","numeric",7491,0,20
+"cell_identity","factor",5,0,5
+"neuron_UMAP_1","numeric",7497,0,20
+"neuron_UMAP_2","numeric",7498,0,20

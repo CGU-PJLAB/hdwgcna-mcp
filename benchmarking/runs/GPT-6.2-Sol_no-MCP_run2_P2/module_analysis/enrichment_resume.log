@@ -1,0 +1,35 @@
+There were 11 warnings (use warnings() to see them)
+All module networks complete; beginning functional enrichment
+Loading GO_Biological_Process_2021
+Loading GO_Cellular_Component_2021
+Loading GO_Molecular_Function_2021
+Loading WikiPathways_2019_Mouse
+Loading KEGG_2019_Mouse
+Plotting enrichment: brown
+Plotting enrichment: turquoise
+Plotting enrichment: yellow
+Plotting enrichment: black
+Plotting enrichment: blue
+Plotting enrichment: green
+Plotting enrichment: red
+Plotting enrichment: pink
+Plotting enrichment: magenta
+     module significant_terms_FDR_0.05
+1     black                         10
+2      blue                          2
+3     brown                         18
+4     green                          7
+5   magenta                          0
+6      pink                          0
+7       red                          5
+8 turquoise                         97
+9    yellow                          5
+
+10 
+45 
+                          db significant_terms_FDR_0.05
+1 GO_Biological_Process_2021                         53
+2 GO_Cellular_Component_2021                         38
+3 GO_Molecular_Function_2021                         22
+4            KEGG_2019_Mouse                         24
+5    WikiPathways_2019_Mouse                          7

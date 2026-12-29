@@ -1,0 +1,39 @@
+There were 11 warnings (use warnings() to see them)
+Found more than one class "dist" in cache; using the first, from namespace 'spam'
+Also defined by ‘BiocGenerics’
+Found more than one class "dist" in cache; using the first, from namespace 'spam'
+Also defined by ‘BiocGenerics’
+Starting network: black 
+Finished network: black (both formats)
+Starting network: blue 
+Finished network: blue (both formats)
+Starting network: brown 
+Finished network: brown (both formats)
+Starting network: green 
+Finished network: green (both formats)
+Starting network: magenta 
+Finished network: magenta (both formats)
+Starting network: pink 
+Finished network: pink (both formats)
+Starting network: red 
+Finished network: red (both formats)
+Starting network: turquoise 
+Finished network: turquoise (both formats)
+Starting network: yellow 
+Finished network: yellow (both formats)
+All network plots finished; starting enrichment.
+Enrichment plots finished: black 
+Enrichment plots finished: blue 
+Enrichment plots finished: brown 
+Enrichment plots finished: green 
+Enrichment plots finished: magenta 
+Enrichment plots finished: pink 
+Enrichment plots finished: red 
+Enrichment plots finished: turquoise 
+Enrichment plots finished: yellow 
+Modules: black, blue, brown, green, magenta, pink, red, turquoise, yellow
+Networks plotted serially: 9. Each has 10 inner and 15 outer genes ordered by kME.
+Enrichment completed for 45 module–library combinations using 100 query genes per module; 45 plots each in PDF and PNG.
+Terms with overlap: 9955; results with BH FDR <= 0.05: 105.
+Source: exact named Enrichr libraries, downloaded as GMT. Tests were local; no gene lists submitted to an external service. Background is network genes annotated in each library.
+Final Seurat object retains module-analysis results and adds enrichment results. Grey was excluded throughout.

@@ -1,0 +1,15 @@
+suppressMessages(library(Seurat))
+o<-readRDS("/data/GSE208081_MHb_neuronmap.rds")
+d="dataset_inspection"; sink(file.path(d,"inspection.txt"))
+cat("Class:",class(o),"\nCells:",ncol(o),"\nGenes:",nrow(o),"\n")
+cat("Assays:",Assays(o),"\nDefault:",DefaultAssay(o),"\n")
+for(a in Assays(o)) cat(" ",a,"features:",nrow(o[[a]]),"layers/slots:",paste(tryCatch(Layers(o[[a]]),error=function(e)""),collapse=","),"\n")
+cat("Reductions:",Reductions(o),"\n")
+for(r in Reductions(o)) cat(" ",r,"dim:",dim(Embeddings(o[[r]])),"\n")
+m<-o@meta.data
+cat("Metadata columns:",colnames(m),"\n\nPreview:\n");print(head(m,5))
+cat("\nDistinct values (up to 20):\n")
+for(c in colnames(m)){u<-unique(m[[c]]);cat("\n",c,"(",class(m[[c]]),", n distinct =",length(u),")\n")
+ if(length(u)<=20) print(table(m[[c]],useNA="ifany")) else cat("  first 20:",paste(head(u,20),collapse=", "),"\n")}
+sink()
+write.csv(head(m,5),file.path(d,"metadata_preview.csv"))

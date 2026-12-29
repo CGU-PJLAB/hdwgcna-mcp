@@ -1,0 +1,12 @@
+Input: GSE208081_MHb_neuronmap.rds
+MHb-Neuron input cells: 7498
+RNA genes detected in at least 5% of input cells: 10321 (minimum 375 cells)
+Observed strata: 54; eligible: 38; excluded below 25: 16 (147 cells)
+Normalized metacells: 1505; unique contributing input cells: 7125
+Metacells per eligible stratum: 1–100; strata reaching target of 100: 7
+Single-metacell strata (5): Sample-13#GFP#MHb-Neuron#MHb-1, Sample-13#GFP#MHb-Neuron#MHb-2, Sample-14#Nurr2c#MHb-Neuron#MHb-1, Sample-3#Nurr2c#MHb-Neuron#MHb-4, Sample-9#GFP#MHb-Neuron#MHb-4
+Maximum pairwise overlap: 15; all metacells have 25 distinct members
+Counts were averaged from the selected RNA features and then LogNormalized at scale factor 10,000.
+Grouping: Sample × Group × cell_type × annotation. Active identities: annotation. Neighbors: all 50 Harmony dimensions.
+Preview coordinates are cell-member centroids in the pre-existing neuron UMAP.
+Stopped after normalization, previews and count tables; no network analysis was run.

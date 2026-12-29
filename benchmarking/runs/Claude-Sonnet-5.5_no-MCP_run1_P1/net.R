@@ -1,0 +1,28 @@
+suppressMessages({library(Seurat);library(hdWGCNA);library(WGCNA);library(ggplot2)})
+enableWGCNAThreads(4); set.seed(12345)
+o<-readRDS("/data/GSE208081_MHb_neuronmap.rds")
+o<-o[,o$cell_type=="MHb-Neuron"]
+o<-SetupForWGCNA(o,gene_select="fraction",fraction=0.05,wgcna_name="MHb")
+o<-MetacellsByGroups(o,group.by=c("Sample","Group","cell_type","annotation"),ident.group="annotation",reduction="harmony",k=25,max_shared=15,min_cells=25,target_metacells=100,assay="RNA")
+o<-NormalizeMetacells(o)
+cat("metacells:",ncol(GetMetacellObject(o)),"\n")
+o<-SetDatExpr(o,group.by="annotation",group_name=levels(droplevels(o$annotation)),assay="RNA",use_metacells=TRUE,slot="data")
+o<-TestSoftPowers(o,networkType="signed")
+pt<-GetPowerTable(o);write.csv(pt,"network/soft_power_table.csv",row.names=FALSE)
+pt$sfit<-NULL
+png("network/soft_power_diagnostics.png",width=1800,height=1200,res=150)
+print(wrap_plots <- patchwork::wrap_plots(PlotSoftPowers(o),ncol=2));dev.off()
+pdf("network/soft_power_diagnostics.pdf",width=12,height=8);print(patchwork::wrap_plots(PlotSoftPowers(o),ncol=2));dev.off()
+tab<-GetPowerTable(o)
+ok<-tab$Power[tab$SFT.R.sq>=0.8]
+rec<-if(length(ok))min(ok) else NA
+cat("Recommended power (R2>=0.8):",rec,"\n")
+writeLines(c(paste("Recommended power (SFT.R.sq >= 0.8):",rec),"Power used: 7"),"network/soft_power_recommendation.txt")
+print(tab)
+o<-ConstructNetwork(o,soft_power=7,setDatExpr=FALSE,networkType="signed",TOMType="signed",corType="pearson",minModuleSize=50,mergeCutHeight=0.2,detectCutHeight=0.995,deepSplit=4,tom_outdir="network",tom_name="MHb",overwrite_tom=TRUE)
+png("network/dendrogram.png",width=1600,height=900,res=150);PlotDendrogram(o,main="MHb-Neuron hdWGCNA dendrogram");dev.off()
+pdf("network/dendrogram.pdf",width=11,height=6);PlotDendrogram(o,main="MHb-Neuron hdWGCNA dendrogram");dev.off()
+mods<-GetModules(o);write.csv(mods,"network/modules.csv",row.names=FALSE)
+print(table(mods$module))
+saveRDS(GetWGCNAGenes(o),"network/wgcna_genes.rds")
+saveRDS(o@misc,"network/hdWGCNA_experiment_misc.rds")

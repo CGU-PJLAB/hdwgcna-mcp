@@ -1,0 +1,79 @@
+There were 11 warnings (use warnings() to see them)
+Input dimensions (metacells, genes): 1506 10321 
+pickSoftThreshold: will use block size 4334.
+ pickSoftThreshold: calculating connectivity for given powers...
+   ..working on genes 1 through 4334 of 10321
+   ..working on genes 4335 through 8668 of 10321
+   ..working on genes 8669 through 10321 of 10321
+   Power SFT.R.sq  slope truncated.R.sq mean.k. median.k. max.k.
+1      1    0.119  7.510          0.929  5250.0  5.26e+03   5720
+2      2    0.204 -3.660          0.599  2790.0  2.71e+03   3550
+3      3    0.502 -2.990          0.394  1540.0  1.43e+03   2450
+4      4    0.803 -2.700          0.809   893.0  7.77e+02   1850
+5      5    0.835 -2.220          0.940   542.0  4.30e+02   1490
+6      6    0.824 -1.820          0.960   345.0  2.42e+02   1250
+7      7    0.829 -1.560          0.968   231.0  1.39e+02   1080
+8      8    0.838 -1.370          0.974   163.0  8.06e+01    952
+9      9    0.845 -1.250          0.975   121.0  4.76e+01    856
+10    10    0.862 -1.150          0.981    93.6  2.84e+01    780
+11    12    0.893 -1.040          0.979    62.0  1.04e+01    665
+12    14    0.926 -0.972          0.982    45.2  4.02e+00    582
+13    16    0.954 -0.930          0.986    35.0  1.58e+00    518
+14    18    0.969 -0.902          0.989    28.2  6.44e-01    465
+15    20    0.979 -0.885          0.990    23.4  2.70e-01    422
+16    22    0.985 -0.878          0.991    19.7  1.15e-01    385
+17    24    0.984 -0.873          0.986    16.8  5.05e-02    354
+18    26    0.985 -0.879          0.985    14.5  2.25e-02    326
+19    28    0.990 -0.878          0.991    12.7  1.01e-02    302
+20    30    0.991 -0.881          0.991    11.1  4.58e-03    280
+Warning message:
+executing %dopar% sequentially: no parallel backend registered 
+Recommended at 0.8: 4 ; hdWGCNA automatic with default minimum: 4 ; power 7 R²: 0.829169 
+ Calculating consensus modules and module eigengenes block-wise from all genes
+ Calculating topological overlaps block-wise from all genes
+   Flagging genes and samples with too many missing values...
+    ..step 1
+ ....Working on set 1
+    TOM calculation: adjacency..
+    ..will not use multithreading.
+     Fraction of slow calculations: 0.000000
+    ..connectivity..
+    ..matrix multiplication (system BLAS)..
+    ..normalization..
+    ..done.
+ ..Working on block 1 .
+ ....Working on set 1
+ ....Calculating consensus network
+ ..Working on block 1 .
+ ....clustering and detecting modules..
+ ....calculating eigengenes..
+ ....checking consensus modules for statistical meaningfulness..
+ ....checking for genes that should be reassigned..
+ ..merging consensus modules that are too close..
+     mergeCloseModules: Merging modules whose distance is less than 0.2
+       Calculating new MEs...
+null device 
+          1 
+null device 
+          1 
+Expression: LogNormalized RNA, all 1506 MHb-Neuron metacells pooled across samples and annotations.
+Genes: 10321 retained of 10321 after WGCNA goodGenes QC.
+Soft-power test: signed adjacency, Pearson correlation; tested 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30 
+Recommended power (lowest tested R² >= 0.8): 4 
+Recommended power R²: 0.8030808 
+Construction power: 7  | scale-free fit R²: 0.829169 
+Network: signed, Pearson, signed TOM, minimum module size 50, merge cut height 0.2.
+Modules: 9  | unassigned genes: 4535 
+    module n_genes assigned
+ turquoise    3635     TRUE
+      blue     589     TRUE
+     brown     404     TRUE
+    yellow     347     TRUE
+     green     254     TRUE
+       red     226     TRUE
+     black     118     TRUE
+      pink     109     TRUE
+   magenta     104     TRUE
+      grey    4535    FALSE
+Checkpoint references the external TOM under its container path. The standalone network RDS records the TOM path relative to this stage directory.
+Stopped after network construction; no downstream module analysis was performed.

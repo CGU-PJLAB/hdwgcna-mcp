@@ -1,0 +1,172 @@
+{
+ "run": "Qwen35B_APP_1",
+ "session_id": "20261223_44",
+ "provider": "custom_mac_studio_128g",
+ "model": {
+  "model_name": "Qwen3.6-35B-A3B-MLX-8bit",
+  "temperature": null,
+  "max_tokens": null,
+  "toolshim": false,
+  "toolshim_model": null,
+  "request_params": {
+   "thinking_effort": "medium"
+  }
+ },
+ "mode": "auto",
+ "working_dir": "/Users/USER/MCP_apps/goose_rerun/workspace",
+ "extensions": {
+  "enabled_extensions.v0": {
+   "extensions": [
+    {
+     "type": "stdio",
+     "name": "hdWGCNA app",
+     "description": "",
+     "cmd": "/Users/USER/MCP_apps/goose_rerun/scripts/launch_hdwgcna.sh",
+     "args": [],
+     "envs": {},
+     "env_keys": [],
+     "timeout": 1000,
+     "cwd": null,
+     "bundled": null
+    }
+   ]
+  }
+ },
+ "advertised_tools": [
+  "hdwgcnaapp__calculate_hdwgcna_module_connectivity",
+  "hdwgcnaapp__compute_hdwgcna_module_scores",
+  "hdwgcnaapp__construct_hdwgcna_network",
+  "hdwgcnaapp__create_hdwgcna_metacells",
+  "hdwgcnaapp__export_hdwgcna_hub_genes",
+  "hdwgcnaapp__export_hdwgcna_modules",
+  "hdwgcnaapp__generate_hdwgcna_module_network",
+  "hdwgcnaapp__generate_hdwgcna_report",
+  "hdwgcnaapp__get_hdwgcna_app_step_status",
+  "hdwgcnaapp__initialize_hdwgcna_environment",
+  "hdwgcnaapp__inspect_hdwgcna_tool",
+  "hdwgcnaapp__inspect_seurat_metadata",
+  "hdwgcnaapp__list_hdwgcna_app_enrichment_plots",
+  "hdwgcnaapp__list_hdwgcna_enrichr_databases",
+  "hdwgcnaapp__load_hdwgcna_app_saved_run",
+  "hdwgcnaapp__open_hdwgcna_app",
+  "hdwgcnaapp__plot_hdwgcna_gene_network_umap",
+  "hdwgcnaapp__plot_hdwgcna_hub_gene_network",
+  "hdwgcnaapp__plot_hdwgcna_kmes",
+  "hdwgcnaapp__plot_hdwgcna_module_activity_umap",
+  "hdwgcnaapp__plot_hdwgcna_module_correlogram",
+  "hdwgcnaapp__prepare_hdwgcna_data",
+  "hdwgcnaapp__read_hdwgcna_app_enrichment_plot",
+  "hdwgcnaapp__read_hdwgcna_app_plot",
+  "hdwgcnaapp__read_hdwgcna_module",
+  "hdwgcnaapp__run_hdwgcna_enrichment_analysis",
+  "hdwgcnaapp__save_hdwgcna_module_selection",
+  "hdwgcnaapp__save_hdwgcna_results",
+  "hdwgcnaapp__select_hdwgcna_soft_power",
+  "hdwgcnaapp__start_hdwgcna_app_step",
+  "hdwgcnaapp__test_hdwgcna_soft_powers",
+  "load_skill"
+ ],
+ "requests": 8,
+ "first_request_input": 29372,
+ "input": 325915,
+ "output": 6805,
+ "total": 332720,
+ "cache_read": 305020,
+ "cost": 0,
+ "compactions": 0,
+ "tool_calls": [
+  {
+   "msg": 7231,
+   "id": "call_1c6fbac3",
+   "t": 1798064895,
+   "name": "hdwgcnaapp__open_hdwgcna_app",
+   "args": {},
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": false,
+    "error": null
+   }
+  },
+  {
+   "msg": 7236,
+   "id": "call_081d7d59",
+   "t": 1798064939,
+   "name": "hdwgcnaapp__inspect_seurat_metadata",
+   "args": {
+    "request": {
+     "seurat_rds_path": "/Users/USER/MCP_apps/goose_rerun/workspace/GSE208081_MHb_neuronmap.rds",
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Qwen35B_APP_1"
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": false,
+    "error": null
+   }
+  }
+ ],
+ "n_tool_calls": 2,
+ "n_tool_errors": 0,
+ "followups": [],
+ "started": "2026-12-23T22:28:13.593Z",
+ "ended": "2026-12-23T22:52:35.812Z",
+ "last_event": "done",
+ "versions": {
+  "goose": "1.52.0",
+  "docker": "28.3.2",
+  "app_image": "sha256:d9f82b388a76f33b1bed94f9e6b102dcbfeb25052ca8c30db03f83ee7f60e2fa",
+  "baseline_image": "sha256:7bcfde60cec90d67abaee2350f34959fc3661a45e1bdb599f02c06f80d8eb9de"
+ },
+ "stages": {
+  "0": {
+   "start": 1798064893.593,
+   "end": 1798064926.865,
+   "minutes": 0.6,
+   "requests": 2,
+   "total_tokens": 62601,
+   "cost": 0
+  },
+  "1": {
+   "start": 1798064926.936,
+   "end": 1798064980.434,
+   "minutes": 0.9,
+   "requests": 2,
+   "total_tokens": 76299,
+   "cost": 0
+  },
+  "2": {
+   "start": 1798064980.485,
+   "end": 1798065219.021,
+   "minutes": 4.0,
+   "requests": 1,
+   "total_tokens": 44549,
+   "cost": 0
+  },
+  "3": {
+   "start": 1798065219.091,
+   "end": 1798065562.431,
+   "minutes": 5.7,
+   "requests": 1,
+   "total_tokens": 46561,
+   "cost": 0
+  },
+  "4": {
+   "start": 1798065562.497,
+   "end": 1798065949.143,
+   "minutes": 6.4,
+   "requests": 1,
+   "total_tokens": 50311,
+   "cost": 0
+  },
+  "5": {
+   "start": 1798065949.231,
+   "end": 1798066353.681,
+   "minutes": 6.7,
+   "requests": 1,
+   "total_tokens": 52399,
+   "cost": 0
+  }
+ }
+}

@@ -1,0 +1,129 @@
+Warning: replacing previous import ‘S4Arrays::makeNindexFromArrayViewport’ by ‘DelayedArray::makeNindexFromArrayViewport’ when loading ‘SummarizedExperiment’
+Warning: replacing previous import ‘GenomicRanges::intersect’ by ‘SeuratObject::intersect’ when loading ‘hdWGCNA’
+Warning: replacing previous import ‘GenomicRanges::setdiff’ by ‘dplyr::setdiff’ when loading ‘hdWGCNA’
+Warning: replacing previous import ‘GenomicRanges::union’ by ‘dplyr::union’ when loading ‘hdWGCNA’
+Warning: replacing previous import ‘dplyr::as_data_frame’ by ‘igraph::as_data_frame’ when loading ‘hdWGCNA’
+Warning: replacing previous import ‘Seurat::components’ by ‘igraph::components’ when loading ‘hdWGCNA’
+Warning: replacing previous import ‘dplyr::groups’ by ‘igraph::groups’ when loading ‘hdWGCNA’
+Warning: replacing previous import ‘dplyr::union’ by ‘igraph::union’ when loading ‘hdWGCNA’
+Warning: replacing previous import ‘GenomicRanges::subtract’ by ‘magrittr::subtract’ when loading ‘hdWGCNA’
+Warning: replacing previous import ‘Matrix::as.matrix’ by ‘proxy::as.matrix’ when loading ‘hdWGCNA’
+Warning: replacing previous import ‘igraph::groups’ by ‘tidygraph::groups’ when loading ‘hdWGCNA’
+Network input: 1505 metacells x 10321 genes; excluded 0 genes
+ pickSoftThreshold: calculating connectivity for given powers...
+   ..working on genes 1 through 1000 of 10321
+Warning: executing %dopar% sequentially: no parallel backend registered
+   ..working on genes 1001 through 2000 of 10321
+   ..working on genes 2001 through 3000 of 10321
+   ..working on genes 3001 through 4000 of 10321
+   ..working on genes 4001 through 5000 of 10321
+   ..working on genes 5001 through 6000 of 10321
+   ..working on genes 6001 through 7000 of 10321
+   ..working on genes 7001 through 8000 of 10321
+   ..working on genes 8001 through 9000 of 10321
+   ..working on genes 9001 through 10000 of 10321
+   ..working on genes 10001 through 10321 of 10321
+   Power SFT.R.sq  slope truncated.R.sq mean.k. median.k. max.k.
+1      1   0.0914  6.770          0.923  5250.0  5.26e+03   5730
+2      2   0.1720 -3.420          0.597  2790.0  2.72e+03   3540
+3      3   0.4890 -2.950          0.382  1550.0  1.44e+03   2440
+4      4   0.7930 -2.670          0.794   896.0  7.80e+02   1850
+5      5   0.8410 -2.230          0.939   543.0  4.32e+02   1490
+6      6   0.8340 -1.830          0.958   347.0  2.44e+02   1250
+7      7   0.8310 -1.560          0.966   233.0  1.40e+02   1080
+8      8   0.8430 -1.380          0.975   165.0  8.14e+01    958
+9      9   0.8500 -1.250          0.976   122.0  4.82e+01    862
+10    10   0.8670 -1.160          0.978    94.4  2.88e+01    786
+11    12   0.8940 -1.040          0.976    62.6  1.06e+01    669
+12    14   0.9270 -0.972          0.983    45.7  4.08e+00    582
+13    16   0.9480 -0.929          0.984    35.4  1.61e+00    516
+14    18   0.9680 -0.901          0.991    28.5  6.62e-01    464
+15    20   0.9760 -0.882          0.991    23.6  2.78e-01    420
+16    22   0.9820 -0.874          0.991    19.9  1.18e-01    383
+17    24   0.9850 -0.872          0.990    17.0  5.22e-02    352
+18    26   0.9860 -0.870          0.989    14.7  2.31e-02    324
+19    28   0.9900 -0.872          0.992    12.8  1.05e-02    300
+20    30   0.9890 -0.875          0.989    11.3  4.79e-03    279
+   Power   SFT.R.sq      slope truncated.R.sq    mean.k.    median.k.    max.k.
+1      1 0.09135955  6.7723478      0.9228247 5249.17272 5.257710e+03 5725.2864
+2      2 0.17215285 -3.4214041      0.5969315 2789.83282 2.717257e+03 3539.2957
+3      3 0.48852129 -2.9495281      0.3817527 1546.55964 1.438532e+03 2444.0548
+4      4 0.79340380 -2.6721513      0.7941076  895.61073 7.804921e+02 1849.2122
+5      5 0.84071393 -2.2254472      0.9390190  543.46773 4.322489e+02 1490.0000
+6      6 0.83442573 -1.8250822      0.9581544  346.64778 2.435358e+02 1251.7890
+7      7 0.83124164 -1.5562086      0.9664238  232.82813 1.396059e+02 1083.3387
+8      8 0.84264636 -1.3750113      0.9750707  164.57433 8.138454e+01  957.7995
+9      9 0.85041920 -1.2504519      0.9756654  122.03174 4.815483e+01  862.3503
+10    10 0.86718996 -1.1581267      0.9779285   94.41911 2.879157e+01  785.6988
+11    12 0.89435505 -1.0409578      0.9761253   62.58871 1.064032e+01  668.7259
+12    14 0.92698342 -0.9721022      0.9831757   45.67122 4.079568e+00  582.3662
+13    16 0.94759011 -0.9290757      0.9836913   35.40704 1.608740e+00  516.2717
+14    18 0.96758615 -0.9008572      0.9909585   28.53461 6.622477e-01  463.8585
+15    20 0.97608951 -0.8818502      0.9906999   23.60472 2.780682e-01  420.2946
+16    22 0.98244850 -0.8735631      0.9905491   19.89529 1.183278e-01  383.3785
+17    24 0.98469356 -0.8720917      0.9902395   17.00800 5.218514e-02  351.6284
+18    26 0.98578600 -0.8700870      0.9893935   14.70377 2.314935e-02  323.9993
+19    28 0.98959427 -0.8721619      0.9919286   12.82921 1.049764e-02  299.7261
+20    30 0.98900868 -0.8745437      0.9894663   11.28072 4.793836e-03  278.5551
+   meets_r_squared_0_8 automatically_recommended used_for_network
+1                FALSE                     FALSE            FALSE
+2                FALSE                     FALSE            FALSE
+3                FALSE                     FALSE            FALSE
+4                FALSE                     FALSE            FALSE
+5                 TRUE                      TRUE            FALSE
+6                 TRUE                     FALSE            FALSE
+7                 TRUE                     FALSE             TRUE
+8                 TRUE                     FALSE            FALSE
+9                 TRUE                     FALSE            FALSE
+10                TRUE                     FALSE            FALSE
+11                TRUE                     FALSE            FALSE
+12                TRUE                     FALSE            FALSE
+13                TRUE                     FALSE            FALSE
+14                TRUE                     FALSE            FALSE
+15                TRUE                     FALSE            FALSE
+16                TRUE                     FALSE            FALSE
+17                TRUE                     FALSE            FALSE
+18                TRUE                     FALSE            FALSE
+19                TRUE                     FALSE            FALSE
+20                TRUE                     FALSE            FALSE
+Warning in grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  for 'Recommended power: 5 (first tested power with R² ≥ 0.80)' in 'mbcsToSbcs': >= substituted for ≥ (U+2265)
+ Calculating consensus modules and module eigengenes block-wise from all genes
+ Calculating topological overlaps block-wise from all genes
+   Flagging genes and samples with too many missing values...
+    ..step 1
+ ....Working on set 1
+    TOM calculation: adjacency..
+    ..will not use multithreading.
+     Fraction of slow calculations: 0.000000
+    ..connectivity..
+    ..matrix multiplication (system BLAS)..
+    ..normalization..
+    ..done.
+ ..Working on block 1 .
+ ....Working on set 1
+ ....Calculating consensus network
+ ..Working on block 1 .
+ ....clustering and detecting modules..
+ ....calculating eigengenes..
+ ....checking consensus modules for statistical meaningfulness..
+ ....checking for genes that should be reassigned..
+ ..merging consensus modules that are too close..
+     mergeCloseModules: Merging modules whose distance is less than 0.2
+       Calculating new MEs...
+      module gene_count assigned
+10 turquoise       3651     TRUE
+2       blue        507     TRUE
+3      brown        428     TRUE
+11    yellow        244     TRUE
+4      green        223     TRUE
+9        red        183     TRUE
+1      black        137     TRUE
+7       pink        117     TRUE
+6    magenta         71     TRUE
+8     purple         58     TRUE
+5       grey       4702    FALSE
+null device 
+          1 
+null device 
+          1 

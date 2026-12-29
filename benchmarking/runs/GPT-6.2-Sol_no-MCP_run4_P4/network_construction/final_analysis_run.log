@@ -1,0 +1,90 @@
+There were 11 warnings (use warnings() to see them)
+Reading saved module analysis
+Found more than one class "dist" in cache; using the first, from namespace 'spam'
+Also defined by ‘BiocGenerics’
+Found more than one class "dist" in cache; using the first, from namespace 'spam'
+Also defined by ‘BiocGenerics’
+Starting network plot: green 
+Finished PDF and PNG: green 
+Starting network plot: turquoise 
+Finished PDF and PNG: turquoise 
+Starting network plot: yellow 
+Finished PDF and PNG: yellow 
+Starting network plot: blue 
+Finished PDF and PNG: blue 
+Starting network plot: red 
+Finished PDF and PNG: red 
+Starting network plot: brown 
+Finished PDF and PNG: brown 
+Starting network plot: black 
+Finished PDF and PNG: black 
+Starting network plot: magenta 
+Finished PDF and PNG: magenta 
+Starting network plot: pink 
+Finished PDF and PNG: pink 
+=== Enrichr green input genes: 100 ===
+Enrichr: green GO_Biological_Process_2021 
+Enrichr: green GO_Cellular_Component_2021 
+Enrichr: green GO_Molecular_Function_2021 
+Enrichr: green WikiPathways_2019_Mouse 
+Enrichr: green KEGG_2019_Mouse 
+=== Enrichr turquoise input genes: 100 ===
+Enrichr: turquoise GO_Biological_Process_2021 
+Enrichr: turquoise GO_Cellular_Component_2021 
+Enrichr: turquoise GO_Molecular_Function_2021 
+Enrichr: turquoise WikiPathways_2019_Mouse 
+Enrichr: turquoise KEGG_2019_Mouse 
+=== Enrichr yellow input genes: 100 ===
+Enrichr: yellow GO_Biological_Process_2021 
+Enrichr: yellow GO_Cellular_Component_2021 
+Enrichr: yellow GO_Molecular_Function_2021 
+Enrichr: yellow WikiPathways_2019_Mouse 
+Enrichr: yellow KEGG_2019_Mouse 
+=== Enrichr blue input genes: 100 ===
+Enrichr: blue GO_Biological_Process_2021 
+Enrichr: blue GO_Cellular_Component_2021 
+Enrichr: blue GO_Molecular_Function_2021 
+Enrichr: blue WikiPathways_2019_Mouse 
+Enrichr: blue KEGG_2019_Mouse 
+=== Enrichr red input genes: 100 ===
+Enrichr: red GO_Biological_Process_2021 
+Enrichr: red GO_Cellular_Component_2021 
+Enrichr: red GO_Molecular_Function_2021 
+Enrichr: red WikiPathways_2019_Mouse 
+Enrichr: red KEGG_2019_Mouse 
+=== Enrichr brown input genes: 100 ===
+Enrichr: brown GO_Biological_Process_2021 
+Enrichr: brown GO_Cellular_Component_2021 
+Enrichr: brown GO_Molecular_Function_2021 
+Enrichr: brown WikiPathways_2019_Mouse 
+Enrichr: brown KEGG_2019_Mouse 
+=== Enrichr black input genes: 100 ===
+Enrichr: black GO_Biological_Process_2021 
+Enrichr: black GO_Cellular_Component_2021 
+Enrichr: black GO_Molecular_Function_2021 
+Enrichr: black WikiPathways_2019_Mouse 
+Enrichr: black KEGG_2019_Mouse 
+=== Enrichr magenta input genes: 60 ===
+Enrichr: magenta GO_Biological_Process_2021 
+Enrichr: magenta GO_Cellular_Component_2021 
+Enrichr: magenta GO_Molecular_Function_2021 
+Enrichr: magenta WikiPathways_2019_Mouse 
+Enrichr: magenta KEGG_2019_Mouse 
+=== Enrichr pink input genes: 78 ===
+Enrichr: pink GO_Biological_Process_2021 
+Enrichr: pink GO_Cellular_Component_2021 
+Enrichr: pink GO_Molecular_Function_2021 
+Enrichr: pink WikiPathways_2019_Mouse 
+Enrichr: pink KEGG_2019_Mouse 
+null device 
+          1 
+Saving final Seurat object
+# Per-module networks and functional enrichment
+
+- Completed 9 modules, excluding unassigned grey: green, turquoise, yellow, blue, red, brown, black, magenta, pink.
+- Each network shows the 25 highest-kME genes: ranks 1–10 on the inner ring and ranks 11–25 on the outer ring. All positive undirected TOM links between plotted genes are shown, weighted by TOM.
+- Ran 45 Enrichr module–database tests; submitted up to 100 genes per module by within-module kME, using the standard Enrichr service background. Returned 9462 terms in total; 357 had adjusted p < 0.05 in their module–database result.
+- Libraries: GO_Biological_Process_2021, GO_Cellular_Component_2021, GO_Molecular_Function_2021, WikiPathways_2019_Mouse, KEGG_2019_Mouse
+- Plotted the top 10 results per module and database by adjusted p-value (or all available if fewer than 10), including nonsignificant results clearly distinguished from those with adjusted p < 0.05.
+- Files: `module_networks/`, `enrichment/enrichment_results.csv`, `enrichment/enrichment_summary.csv`, `enrichment/enrichment_plots.pdf`, `enrichment/plots/`, and `mhb_final_analysis.rds`.
+- The object retains previous module analysis and stores the Enrichr results under the active hdWGCNA experiment. No further analysis was run. 

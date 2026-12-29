@@ -1,0 +1,103 @@
+{
+ "completion": {
+  "stage1": {
+   "pass": true,
+   "checks": {
+    "cells": true,
+    "features": true
+   }
+  },
+  "stage2": {
+   "pass": false,
+   "checks": {
+    "n_metacells": false,
+    "count_table": false
+   }
+  },
+  "stage3": {
+   "pass": false,
+   "checks": {
+    "nine_modules": true,
+    "ARI>=0.99": false
+   }
+  },
+  "stage4": {
+   "pass": false,
+   "checks": {
+    "hub_overlap>=95%": false
+   }
+  },
+  "stage5": {
+   "pass": false,
+   "checks": {
+    "term_overlap>=95%": false,
+    "five_dbs": true
+   }
+  }
+ },
+ "instruction_omissions": [],
+ "workflow_finished": {
+  "stage1": true,
+  "stage2": true,
+  "stage3": true,
+  "stage4": true,
+  "stage5": true
+ },
+ "needs_reading": [],
+ "sources": {
+  "modules": "module_analysis/module_assignments_and_kME.tsv",
+  "hubs": "module_analysis/top_10_hub_genes.tsv",
+  "enrichment": "module_analysis/functional_enrichment/enrichment_results.tsv",
+  "metacells": "metacell_preprocessing/metacell_counts.tsv"
+ },
+ "values": {
+  "n_modules": 9,
+  "ari": 0.79329,
+  "run_genes": 10321,
+  "common_genes": 10321,
+  "ari_without_grey": 0.964747,
+  "hub_overlap": {
+   "brown": 0.9,
+   "turquoise": 1.0,
+   "yellow": 0.9,
+   "black": 0.4,
+   "blue": 0.9,
+   "red": 1.0,
+   "green": 0.8,
+   "magenta": 0.6,
+   "pink": 0.5
+  },
+  "mean_hub_overlap": 0.7778,
+  "enrichment_terms": 9684,
+  "term_overlap": 0.5872,
+  "terms_also_in_R": 0.6055,
+  "dbs": [
+   "GO_Biological_Process_2021",
+   "GO_Cellular_Component_2021",
+   "GO_Molecular_Function_2021",
+   "KEGG_2019_Mouse",
+   "WikiPathways_2019_Mouse"
+  ],
+  "metacells": 1500,
+  "metacell_counts": {
+   "MHb-1": 322,
+   "MHb-2": 383,
+   "MHb-3": 405,
+   "MHb-4": 167,
+   "MHb-5": 223
+  },
+  "plots": {
+   "all": 83,
+   "soft_power": 1,
+   "dendrogram": 1,
+   "kme": 1,
+   "module_networks": 9,
+   "enrichment": 54
+  },
+  "files_in_other_folders": {
+   "dataset_inspection": 0
+  },
+  "final_object_mb": 1740
+ },
+ "complete": false
+}

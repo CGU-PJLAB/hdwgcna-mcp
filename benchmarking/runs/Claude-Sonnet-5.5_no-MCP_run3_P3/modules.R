@@ -1,0 +1,36 @@
+suppressMessages({library(Seurat);library(hdWGCNA);library(WGCNA);library(ggplot2);library(patchwork)})
+set.seed(12345); options(future.globals.maxSize=20*1024^3)
+o<-readRDS("network/hdwgcna_network_stage.rds")
+cat("TOM:",tryCatch(dim(GetTOM(o)),error=function(e)conditionMessage(e)),"\n")
+o<-ModuleEigengenes(o,group.by.vars="Sample",assay="RNA")
+o<-ModuleConnectivity(o,group.by="cell_type",group_name="MHb-Neuron",assay="RNA")
+mods<-GetModules(o);write.csv(mods,"modules/module_assignments_kME.csv",row.names=FALSE)
+hub<-GetHubGenes(o,n_hubs=10);write.csv(hub,"modules/top10_hub_genes_per_module.csv",row.names=FALSE)
+MEs<-GetMEs(o,harmonized=TRUE);write.csv(MEs,"modules/harmonized_module_eigengenes.csv")
+write.csv(GetMEs(o,harmonized=FALSE),"modules/module_eigengenes.csv")
+sv<-function(p,f,w=10,h=8){pdf(paste0("modules/",f,".pdf"),w=w,h=h);print(p);dev.off();png(paste0("modules/",f,".png"),w=w*200,h=h*200,res=200);print(p);dev.off()}
+sv(PlotKMEs(o,ncol=5),"kME_plots",14,10)
+o@reductions$neuron_umap->ru
+mf<-ModuleFeaturePlot(o,reduction="neuron_umap",features="hMEs",order=TRUE)
+sv(wrap_plots(mf,ncol=4),"module_activity_hME_neuron_umap",16,10)
+pdf("modules/module_correlogram.pdf",w=8,h=8);ModuleCorrelogram(o);dev.off()
+png("modules/module_correlogram.png",w=1600,h=1600,res=200);ModuleCorrelogram(o);dev.off()
+o<-ModuleExprScore(o,n_genes=25,method="UCell")
+mf<-ModuleFeaturePlot(o,reduction="neuron_umap",features="scores",order=TRUE,ucell=TRUE)
+sv(wrap_plots(mf,ncol=4),"module_UCell_scores_neuron_umap",16,10)
+um<-o@meta.data[,grep("^[a-z]+$",colnames(o@meta.data)),drop=FALSE]
+tryCatch({
+pdf("modules/hub_gene_network.pdf",w=10,h=10)
+HubGeneNetworkPlot(o,n_hubs=3,n_other=5,edge_prop=0.75,mods="all")
+dev.off()
+png("modules/hub_gene_network.png",w=2000,h=2000,res=200)
+HubGeneNetworkPlot(o,n_hubs=3,n_other=5,edge_prop=0.75,mods="all")
+dev.off()},error=function(e)cat("HUBNET ERR",conditionMessage(e),"\n"))
+o<-RunModuleUMAP(o,n_hubs=10,n_neighbors=15,min_dist=0.1,spread=1)
+for(ext in c("pdf","png")){
+ if(ext=="pdf")pdf("modules/gene_network_umap.pdf",w=10,h=10) else png("modules/gene_network_umap.png",w=2000,h=2000,res=200)
+ ModuleUMAPPlot(o,edge.alpha=0.25,sample_edges=TRUE,edge_prop=0.05,label_hubs=5,keep_grey_edges=FALSE);dev.off()}
+write.csv(GetModuleUMAP(o),"modules/module_umap_coordinates.csv")
+write.csv(GetModuleScores(o),"modules/ucell_module_scores_cells.csv")
+saveRDS(o,"modules/hdwgcna_modules_stage.rds")
+print(hub[,1:3] |> head(3)); print(table(hub$module))

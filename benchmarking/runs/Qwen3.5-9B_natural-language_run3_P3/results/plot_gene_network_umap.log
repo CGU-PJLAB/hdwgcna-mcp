@@ -1,0 +1,44 @@
+[1] "hub labels"
+ [1] "Dpp6"          "Cntnap2"       "Fat3"          "Nkain2"       
+ [5] "Mgat4c"        "Ubb"           "Pcp4"          "Gm42418"      
+ [9] "Hsp90ab1"      "Cox8a"         "Reln"          "Rbms3"        
+[13] "Stxbp5l"       "Cadm2"         "Dcc"           "Kcnb2"        
+[17] "Erbb4"         "D130009I18Rik" "Htr4"          "Gfra1"        
+[21] "Slit2"         "Foxp2"         "Sox5"          "Cntn5"        
+[25] "Cadm1"         "Tenm4"         "Tenm2"         "Gm12128"      
+[29] "Gm12130"       "Smoc1"         "Clta"          "Rnf11"        
+[33] "Psma4"         "Ywhae"         "AY036118"      "Shroom3"      
+[37] "Myo16"         "Opcml"         "Ntm"           "Il1rapl2"     
+[41] "Ntng1"         "Ptprd"         "Ebf3"          "Ctnna3"       
+[45] "Enox1"         "Cox6b1"        "Tm2d3"         "Ctsd"         
+[49] "Rpsa"          "Fam173a"      
+NULL
+ [1] "Dpp6"          "Cntnap2"       "Fat3"          "Nkain2"       
+ [5] "Mgat4c"        "Ubb"           "Pcp4"          "Gm42418"      
+ [9] "Hsp90ab1"      "Cox8a"         "Reln"          "Rbms3"        
+[13] "Stxbp5l"       "Cadm2"         "Dcc"           "Kcnb2"        
+[17] "Erbb4"         "D130009I18Rik" "Htr4"          "Gfra1"        
+[21] "Slit2"         "Foxp2"         "Sox5"          "Cntn5"        
+[25] "Cadm1"         "Tenm4"         "Tenm2"         "Gm12128"      
+[29] "Gm12130"       "Smoc1"         "Clta"          "Rnf11"        
+[33] "Psma4"         "Ywhae"         "AY036118"      "Shroom3"      
+[37] "Myo16"         "Opcml"         "Ntm"           "Il1rapl2"     
+[41] "Ntng1"         "Ptprd"         "Ebf3"          "Ctnna3"       
+[45] "Enox1"         "Cox6b1"        "Tm2d3"         "Ctsd"         
+[49] "Rpsa"          "Fam173a"      
+[1] 229600      3
+[1] 1148    4
+null device 
+          1 
+
+There were 11 warnings (use warnings() to see them)
+Selecting by kME_brown
+Selecting by kME_turquoise
+Selecting by kME_black
+Selecting by kME_green
+Selecting by kME_yellow
+Selecting by kME_red
+Selecting by kME_blue
+Selecting by kME_magenta
+Selecting by kME_pink
+Selecting by kME_purple

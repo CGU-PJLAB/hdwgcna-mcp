@@ -1,0 +1,6 @@
+options(future.globals.maxSize=8*1024^3)
+suppressMessages({library(Seurat);library(hdWGCNA);library(ggplot2)})
+o<-readRDS("modules/seurat_hdWGCNA_updated.rds")
+f<-function()ModuleUMAPPlot(o,edge.alpha=0.25,sample_edges=TRUE,edge_prop=0.05,label_hubs=5,keep_grey_edges=FALSE)
+pdf("modules/gene_network_umap.pdf",width=10,height=10);f();dev.off()
+png("modules/gene_network_umap.png",width=1500,height=1500,res=150);f();dev.off()

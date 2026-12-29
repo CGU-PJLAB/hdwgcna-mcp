@@ -1,0 +1,65 @@
+Warning: stack imbalance in 'invisible', 2 then 4
+There were 11 warnings (use warnings() to see them)
+Expression matrix: 1505 metacells by 10321 genes
+pickSoftThreshold: will use block size 4334.
+ pickSoftThreshold: calculating connectivity for given powers...
+   ..working on genes 1 through 4334 of 10321
+   ..working on genes 4335 through 8668 of 10321
+   ..working on genes 8669 through 10321 of 10321
+   Power SFT.R.sq  slope truncated.R.sq mean.k. median.k. max.k.
+1      1    0.201  8.680          0.938  5260.0  5.26e+03   5740
+2      2    0.183 -3.070          0.556  2800.0  2.72e+03   3590
+3      3    0.652 -3.200          0.555  1550.0  1.43e+03   2490
+4      4    0.820 -2.670          0.857   900.0  7.75e+02   1890
+5      5    0.834 -2.160          0.947   547.0  4.29e+02   1520
+6      6    0.829 -1.780          0.965   350.0  2.41e+02   1280
+7      7    0.828 -1.530          0.969   235.0  1.38e+02   1100
+8      8    0.843 -1.350          0.978   167.0  8.05e+01    975
+9      9    0.852 -1.230          0.979   124.0  4.76e+01    877
+10    10    0.863 -1.140          0.978    96.1  2.84e+01    799
+11    12    0.899 -1.030          0.978    63.9  1.05e+01    679
+12    14    0.928 -0.963          0.983    46.8  4.02e+00    591
+13    16    0.947 -0.925          0.983    36.3  1.59e+00    525
+14    18    0.969 -0.894          0.992    29.3  6.43e-01    471
+15    20    0.976 -0.879          0.991    24.2  2.71e-01    427
+16    22    0.983 -0.873          0.991    20.4  1.15e-01    390
+17    24    0.985 -0.868          0.989    17.5  5.01e-02    358
+18    26    0.988 -0.866          0.991    15.1  2.23e-02    330
+19    28    0.990 -0.869          0.993    13.2  1.01e-02    305
+20    30    0.990 -0.872          0.991    11.6  4.64e-03    283
+Warning message:
+executing %dopar% sequentially: no parallel backend registered 
+Recommended: 4 ; used: 7 
+Warning message:
+In grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  for 'Blue: lowest tested power with R² ≥ 0.8 (4); orange: requested power (7)' in 'mbcsToSbcs': >= substituted for ≥ (U+2265)
+ Calculating consensus modules and module eigengenes block-wise from all genes
+ Calculating topological overlaps block-wise from all genes
+   Flagging genes and samples with too many missing values...
+    ..step 1
+ ....Working on set 1
+    TOM calculation: adjacency..
+    ..will not use multithreading.
+     Fraction of slow calculations: 0.000000
+    ..connectivity..
+    ..matrix multiplication (system BLAS)..
+    ..normalization..
+    ..done.
+ ..Working on block 1 .
+ ....Working on set 1
+ ....Calculating consensus network
+ ..Working on block 1 .
+ ....clustering and detecting modules..
+ ....calculating eigengenes..
+ ....checking consensus modules for statistical meaningfulness..
+ ....checking for genes that should be reassigned..
+ ..merging consensus modules that are too close..
+     mergeCloseModules: Merging modules whose distance is less than 0.2
+       Calculating new MEs...
+Input: 1505 normalized MHb-Neuron metacells, 10321 genes (0 removed by expression QC)
+Diagnostic: signed network, Pearson correlation, R-squared threshold 0.8
+Automatically recommended power: 4 (R-squared = 0.819682)
+Network built at the requested power 7 (R-squared = 0.827695)
+Network: signed adjacency, signed TOM, Pearson correlation, minimum module size 50, merge cut height 0.2
+Assigned modules: 9; assigned genes: 6051; unassigned (grey): 4270
+Stopped after network construction; no downstream module characterization was run.

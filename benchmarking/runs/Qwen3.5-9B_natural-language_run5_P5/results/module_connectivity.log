@@ -1,0 +1,806 @@
+[1] "brown"
+Initializing centroids
+[1] "grey"
+Initializing centroids
+[1] "turquoise"
+Initializing centroids
+[1] "black"
+Initializing centroids
+[1] "green"
+Initializing centroids
+[1] "yellow"
+Initializing centroids
+[1] "red"
+Initializing centroids
+[1] "blue"
+Initializing centroids
+[1] "magenta"
+Initializing centroids
+[1] "pink"
+Initializing centroids
+[1] "purple"
+Initializing centroids
+[1] blue    blue    blue    magenta pink    green  
+11 Levels: brown grey turquoise black green yellow red blue magenta ... purple
+
+There were 11 warnings (use warnings() to see them)
+Centering and scaling data matrix
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+Centering and scaling data matrix
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+pcabrown_ 1 
+Positive:  Fat3, Robo1, Lsamp, Dpp6, Scube1, Kctd8, Macrod2, Car10, Nkain2, Cntnap2 
+	   Kcnma1, Cacna1e, Fam155a, Anks1b, 8030451O07Rik, Vav3, Ralyl, Mgat4c, Cdk14, Pbx1 
+	   A230057D06Rik, Sntg1, Dach1, Prkn, Rere, Msi2, Gria4, Ano1, Meg3, Frmpd4 
+Negative:  Suclg1, Psmb7, Arpc1a, Phb, Cwc15, Mrpl33, U2af1, Erh, Cdkn2aipnl, Srsf3 
+	   Abhd11, Usp2, Prkar1b, Fads1, Hprt, Fbxo31, Pcx, Nt5c3b, Smim1, Gpt2 
+	   Nova1, Cdh7, Mir9-3hg, Fam168a, Dbndd1, Hexim1, Prdx4, Phactr3, Scg5, Cacna2d3 
+pcabrown_ 2 
+Positive:  Tspan18, Klf12, Dgkb, Zfp536, Pld5, Kcnma1, Slc35f3, Dock10, 4930419G24Rik, Ntrk3 
+	   Ano1, Muc15, Gm37459, Epha6, Nav3, 4930428E07Rik, Gabbr2, Celf2, Gm29626, Cacna2d3 
+	   Gm10097, Vav3, Nkain2, Gm42948, Gm36146, Suclg1, Msi2, Psmb7, Nrp2, U2af1 
+Negative:  Dlg2, Sntg1, Cntnap2, Xkr4, Robo1, Mmp16, Frmpd4, Phactr3, Nrxn1, Cep112 
+	   Gm44129, Nalcn, Cdh7, Meg3, Pbx1, Magi2, Nol4, Kctd8, 8030451O07Rik, Gria1 
+	   Pcsk2os2, Gucy1a2, Car10, Rabgap1l, Rit2, Zeb1, Nbea, Rims2, A230057D06Rik, Fhit 
+pcabrown_ 3 
+Positive:  Gabbr2, Slc35f3, Anks1b, Vav3, Nkain2, Lcorl, Vat1l, Macrod2, Scube1, Pbx1 
+	   Ano1, Ralyl, Tspan18, Kctd8, Tmtc2, Robo1, Rere, Mpp6, Lsamp, Dok6 
+	   Kcnma1, Cdk14, Magi2, Dpp6, Fat3, Prkn, Cacna1e, Ank3, Gm47591, Rnf216 
+Negative:  Gm37459, 4930419G24Rik, Gm16226, Gm26936, Mmp16, 4930547E14Rik, Cdh7, Gm15336, Epha6, Dmd 
+	   Timp3, Gm43376, 1700109K24Rik, Ntrk3, 4930532I03Rik, Gm50368, 8030451O07Rik, Fam168a, 4930595D18Rik, Gm5441 
+	   Gm26979, Gria4, Gm36146, Gm48749, Gm12224, C630031E19Rik, Usp2, Gm10097, Celf2, Gm29626 
+pcabrown_ 4 
+Positive:  Celf2, Dmd, Ntrk3, Klf12, Nav3, Epha6, Gria4, Pld5, Mmp16, Meg3 
+	   Snhg14, Mgat4c, Frmd4a, Cdh7, Frmpd4, Zfp536, Cntnap2, Dach1, Lrrc4c, Dock3 
+	   Sntg1, Gphn, Nova1, Nrxn1, Syn3, Car10, Msi2, Gucy1a2, Nbea, Rit2 
+Negative:  8030451O07Rik, Gm16168, A230009B12Rik, Gm44129, Gm20319, Pard3bos1, Gm45645, Grip1os2, Macrod2os1, 1700109K24Rik 
+	   Gm28750, Pcsk2os2, Gm14372, 4930595D18Rik, Gabbr2, Gm21798, Gm10097, Gm37679, 5530401A14Rik, Slc35f3 
+	   Gm21954, Gm36146, Gm5441, Sorbs2os, Grip1os1, Gm50250, Gm42948, Muc15, Gm47027, C630031E19Rik 
+pcabrown_ 5 
+Positive:  Kcnma1, Epha6, Dmd, Pld5, Gm20319, Klf12, Nrp2, Gria4, Ano1, 4930532I03Rik 
+	   Car10, Gm29626, Ralyl, Gm26979, Frmpd4, Cacna1e, Msi2, Dlg2, Grip1os2, Fat3 
+	   Gm15336, Celf2, Gm26936, Cntnap2, Gria1, Srrm3, Lsamp, Gm48749, Kansl1l, Mgat4c 
+Negative:  Arpc1a, Psmb7, Suclg1, Cwc15, Srsf3, U2af1, Phactr3, Prkar1b, Erh, Phb 
+	   Frmd4a, Hprt, Scg5, Mrpl33, Lrrc4c, Abhd11, Dock10, Dgkb, 4930445B16Rik, Vat1l 
+	   Fam168a, Xkr4, Zeb1, Nova1, Magi2, Nt5c3b, Mir9-3hg, Macrod2, Rab10, Cdkn2aipnl 
+Transposing data matrix
+Using automatic lambda estimation
+Thetas: 2
+Initializing state using k-means centroids initialization
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+Harmony 1/10
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+Harmony 2/10
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+Harmony 3/10
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+Harmony 4/10
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+Harmony converged after 4 iterations
+Centering and scaling data matrix
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+pcagrey_ 1 
+Positive:  Nrg3, Trpm3, Erc2, Ptprn2, Pigk, Ube3a, Dpp10, Ctnna2, Rgs6, Egfem1 
+	   Syt9, Il1rapl1, Cacna1d, Dip2c, Pde1a, Kcnip1, Tmem117, Cnnm2, Gria2, Lncpint 
+	   Smyd3, Hecw2, 5330434G04Rik, Strbp, 5330438D12Rik, Cdr1os, Nr6a1, Mbd5, Nkain3, Pcsk2 
+Negative:  mt-Co1, Rplp1, mt-Cytb, mt-Co2, Tpt1, Rps27a, Apoe, mt-Nd4, Rpl35a, Pcsk1n 
+	   Rpl9, Rpl32, Rpl37a, Rpl21, Rpl26, Rplp2, Rps23, Rps7, Rpl34, Calm1 
+	   Cox5b, Rps3, Atp5k, Rps9, Rpl15, Calm3, Ndufs5, Rps28, Rps14, Rps15a 
+pcagrey_ 2 
+Positive:  Tenm3, Gm45323, Kcnip4, Gm45321, Gm45341, Gm19744, C130073E24Rik, Col16a1, 4930555F03Rik, Gm2516 
+	   Kcnc2, Sorcs3, Gm28905, Col5a3, Pde11a, mt-Nd4, Tnfrsf11a, Itpr1, Wif1, Stxbp6 
+	   Lin7a, Gng2, mt-Co1, B230209E15Rik, Tafa4, Cpne8, D430041D05Rik, Vwc2l, mt-Co2, Grin2b 
+Negative:  Necab3, Atp6v1d, Spcs2, Dad1, Synpr, Cacybp, Snrpd1, Esd, BC031181, Polr2g 
+	   Insyn1, Ppa1, Kif21a, Kcnip1, Coa3, Cpne9, Znrd2, Tspyl1, Arpc3, Timm13 
+	   Gabbr1, Cplx1, Psma7, Nudc, Rap1gap, Bex4, Mien1, Grcc10, Cct8, Psmb6 
+pcagrey_ 3 
+Positive:  Synpr, Gdpd5, Lmo3, Cpne9, Necab3, 4930517O19Rik, Ank1, Robo3, 1700003F12Rik, Kcnip1 
+	   Atrnl1, Chrnb3, Nrcam, Chat, Ebf4, Cplx1, Ryr3, Rgs6, Luzp1, Slc4a10 
+	   Rnf150, Rap1gap, Lrrc55, Nfam1, Kif21a, Egf, Rasgrp1, Zdhhc18, Chd7, Adam11 
+Negative:  Tenm3, C130073E24Rik, 4930555F03Rik, Gm45321, Gm2516, Gm45323, Gm28905, Kirrel3, Col16a1, Luzp2 
+	   Gm45341, Sorcs3, Pde11a, Gm19744, Gabrb1, Tafa4, Itpr1, Col5a3, Wif1, Calb1 
+	   Plxna2, Baiap3, Cpne8, Sema3d, Spon1, Tnfrsf11a, Efcab1, Spag16, Robo2, Phactr1 
+pcagrey_ 4 
+Positive:  Robo2, Kcnip4, Grin2b, Pde11a, Cntn4, Gm45323, Kcnc2, Mir100hg, Lin7a, Gm45321 
+	   C130073E24Rik, Gm45341, Hs3st4, D430041D05Rik, Gm2516, 4930555F03Rik, Slc44a5, Cdh11, Ryr3, Gm19744 
+	   Snap25, Kif5c, Gng2, Tenm3, Hs3st5, Ndst4, Ptprm, Dock5, Cmss1, Htr7 
+Negative:  Nkain3, Spon1, Syt15, Tll1, Col5a3, Ints3, Gm28905, Gnb4, St6galnac1, Sema3d 
+	   6330411D24Rik, Slc22a23, Klhl1, Gm37640, Htr5b, Akap13, Kcnmb4os2, C79798, P2ry14, Clic5 
+	   Ubl3, Gm11437, Pcsk2, Plscr4, Adamts3, 4930447F24Rik, Riiad1, Cnnm2, Rprm, Spag16 
+pcagrey_ 5 
+Positive:  4930555F03Rik, Gm45321, Gm2516, Pde11a, C130073E24Rik, Gm45323, Gm19744, Robo2, Gm45341, Col16a1 
+	   Gm5089, Tenm3, D130079A08Rik, Hs3st4, Myo1b, Tnfrsf11a, Slc44a5, Hs3st5, Wif1, Grin2b 
+	   Gm27151, 1700003F12Rik, Ndst4, 4930517O19Rik, Slc16a11, Drg1, Gm46367, Lin7a, Gm37240, Dtnbos 
+Negative:  Plp1, mt-Nd4, Ptgds, Nkain3, Mobp, Tll1, Spon1, mt-Co2, mt-Co1, Mbp 
+	   Trf, mt-Cytb, Grm7, Qk, Cmss1, Lars2, Slc4a4, Shisa6, Qdpr, Apoe 
+	   Dbndd2, Sema3d, Plcb1, Cnp, Paqr8, Atp1b2, Daam2, Bcas1, Prnp, Pakap 
+Transposing data matrix
+Using automatic lambda estimation
+Thetas: 2
+Initializing state using k-means centroids initialization
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+Harmony 1/10
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+Harmony 2/10
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+Harmony 3/10
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+Harmony 4/10
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+Harmony converged after 4 iterations
+Centering and scaling data matrix
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+pcaturquoise_ 1 
+Positive:  Ubb, Cox8a, Chchd2, Eef1a1, Cox4i1, Rpl13, Ppia, Eif1, Gapdh, Fau 
+	   Rps8, Ndufa4, Atp6v0c, Hsp90ab1, Hspa8, Slc25a4, Aldoa, Ndufa13, Rpl8, Rpl19 
+	   Rpl24, Chchd10, Cox6c, Rpl6, Atp5h, Pcp4, Actb, Rpl41, Oaz1, Rps29 
+Negative:  Snhg11, Malat1, Snrnp70, Srek1, Gm17106, Leng8, Gm11418, Chfr, Rbm26, Mir124a-1hg 
+	   Arglu1, Ahi1, Gm19461, AC149090.1, Srpk2, Kidins220, Clec18a, Gm16552, Ttc19, Hltf 
+	   Clk1, Cdh2, Dhx30, Prpf4b, Ncoa5, Phf6, Acvr1, Rbm4b, Eif2s3y, Cpt1c 
+pcaturquoise_ 2 
+Positive:  Malat1, Snhg11, Gm11418, Son, AC149090.1, Gsdme, Zranb2, Arglu1, Etv1, Snrnp70 
+	   Slc24a5, Rsrp1, Celf3, Brd9, Pde2a, Srsf7, Ahi1, Gm16105, Snrpf, Rbm4b 
+	   Gm17106, Gm39090, Tcf7l2, Mir124a-1hg, Impdh1, Clec18a, Srek1, Dalrd3, Clk1, Slc38a2 
+Negative:  Gm42418, Fth1, Rps21, Rps29, Uchl1, Ppia, Uqcr11, Uqcrh, Rps17, Rpl39 
+	   Cox6c, Cox7c, Cox7b, Rpl41, Rpl27, Cox7a2, Rpl36, Ndufa4, Uqcrq, Cox6a1 
+	   Rpl18a, Atp5g1, Fau, Rpl19, Atp5j2, Cox5a, Cox4i1, Ndufb9, Scoc, Atp5h 
+pcaturquoise_ 3 
+Positive:  Kcnmb4, Ahi1, Malat1, Cdh12, Cdh6, Acp1, Pdcd4, Pnmal2, Tmem130, Gpr85 
+	   Pcp4, Ctnnbip1, Tceal3, Olfm1, Celf3, Ptprq, Snx7, Nrsn1, Zcchc18, Gpr151 
+	   Col4a1, Hopx, Syt13, Gnas, Cbln2, Amigo2, Nsg2, Caly, Ttc3, Tex50 
+Negative:  Clec18a, Mir124a-1hg, Plch2, Pde2a, Impdh1, Tesc, Slc17a7, Kcna2, Nrgn, Gas6 
+	   Sh3d19, Etv1, Gm13889, Gm11418, Ddx39b, Cdh2, Csdc2, Tpcn1, Cntnap1, Ccdc12 
+	   Gm5741, Vstm2l, Ndrg3, Sv2a, Chst2, Zfand5, Cox7b, Cript, Ndufa4, Atp5g1 
+pcaturquoise_ 4 
+Positive:  Gsdme, Kcnmb4, Ctnnbip1, Malat1, Celf3, Micos13, Rps2, Atp6v0b, Rps29, Ndufa5 
+	   Acp1, Cdh6, Mrpl23, Nppa, Rps27, Gm11418, Mrps33, Ndufb2, Tesc, Dctn3 
+	   Mrpl18, Slc24a5, Atp5j2, Mtln, Mrpl55, 0610012G03Rik, Ahi1, Edf1, Bex1, Hopx 
+Negative:  Sv2a, Aplp2, Oip5os1, Atp1b1, Ywhab, Ywhaz, Ndrg4, Sptbn1, Purb, Eif4g2 
+	   Gdi1, Hsp90aa1, Syt11, Spock2, Zbtb7a, Thy1, Nfe2l1, Cltc, Ttc3, Map1a 
+	   Syt4, Kcna2, Nme7, Tubb4a, Cntnap1, Ncl, Olfm1, Tmbim6, Hnrnpul2, Psap 
+pcaturquoise_ 5 
+Positive:  Etv1, Ctnnbip1, Pde2a, Plch2, Gsdme, Cacnb3, Nr4a2, Nrgn, Tesc, Kcnmb4 
+	   Gm5741, Kif2a, Chst2, Zfand5, Neurod1, Tubb2a, Btbd8, Gpr151, Nppa, Ubb 
+	   Rasl10b, Eef1a2, Mapk8ip2, Tcf7l2, Trp53i11, Dnaja1, Cds2, Slc25a4, Hopx, Hsp90ab1 
+Negative:  Cdh12, Ptprq, Tsc22d4, Lamp1, Aplp1, Gas5, Cntn6, Kctd13, Mat2a, AC149090.1 
+	   Tmem147, Fth1, Malat1, Abca2, Rpl27, M6pr, Sh3d19, Mrps33, Snx7, Rps21 
+	   Ptprn, Lsm5, Rps17, Cntnap1, Rsrp1, Selenom, Serf2, Lrp1, Ring1, Tubb4a 
+Transposing data matrix
+Using automatic lambda estimation
+Thetas: 2
+Initializing state using k-means centroids initialization
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+Harmony 1/10
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+Harmony 2/10
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+Harmony 3/10
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+Harmony 4/10
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+Harmony converged after 4 iterations
+Centering and scaling data matrix
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+pcablack_ 1 
+Positive:  Stxbp5l, Cadm2, Rbms3, Dcc, Ryr2, Fgf14, Syne1, Galnt13, Kcnd2, Rapgef4os1 
+	   Nfib, Pex5l, Nwd2, Lhfpl3, Epha7, Fgf12, Rbfox3, Olfm3, Ebf1, Rims1 
+	   Ptprr, Nfat5, Sema5a, Schip1, Pclo, Ctnnd2, Nedd4l, B3galt1, Kif13a, 2600014E21Rik 
+Negative:  Rps12, Brk1, Cyb5a, Gpi1, Ctnna1, Ntrk2, Nfix, Zfp423, Csmd3, Mir99ahg 
+	   Kcnt1, Rbfox1, Nell2, A830018L16Rik, Dlc1, Nfia, Rnf152, Megf11, Dok5, Hdac7 
+	   Lingo2, Map4k2, Cap2, Kcnq5, Tesk2, Gm2115, Arfgef3, Adarb1, Acer3, Sh3bp4 
+pcablack_ 2 
+Positive:  Kcnd2, Nwd2, Enox2, Syne1, Nedd4l, Fry, Ptprr, Fgf14, Ryr2, Ctnnd2 
+	   Lhfpl3, Mdga2, Pclo, Rbms3, Cdh10, Stxbp5l, Ppfia2, Bcas3, Galnt13, Fgf12 
+	   Myo9a, Wnk2, Immp2l, Arid1b, Nfat5, Bcl11a, Gmds, Cntnap4, Sh3bp4, Hecw1 
+Negative:  Ntrk2, Lingo2, Rbfox1, Dlc1, Galnt17, Rps12, Reln, Plce1, Mir99ahg, Epha3 
+	   Scn1a, Gm32442, Nfia, Olfm3, Rnf152, 2600014E21Rik, Garnl3, Kcnt1, Adcy2, Nell2 
+	   Csmd3, Nfix, Dcc, Cemip, Gpi1, Zfp423, Megf11, Tanc1, Nfib, Adarb1 
+pcablack_ 3 
+Positive:  Csmd3, Mdga2, Hecw1, Cntnap4, Dlgap1, Nell2, Zfp618, Rims1, Galnt17, Fgf14 
+	   Dlc1, Csmd1, Ppfia2, Gm48091, Rbms3, Galnt13, Plce1, Zfp423, Rnf152, Lingo2 
+	   Reln, Dgki, Ctnnd2, Gmds, Megf11, B3galt1, Dok5, Olfm3, Kcnd2, Cadm2 
+Negative:  Sema5a, Pdzd8, Rapgef4os1, Ebf1, Rbfox3, Adarb1, Nfib, Sphkap, Ndst3, Fgf10 
+	   Rps12, Cdh10, Syne1, Sh3bp4, 2600014E21Rik, Sorcs2, Gm2115, Gpi1, Tanc1, Stxbp5l 
+	   Gm2164, Lhfpl3, Dcc, Pex5l, Epha3, Nfia, Rbfox1, Mir99ahg, Fry, Scn1a 
+pcablack_ 4 
+Positive:  Csmd1, Kcnq5, Csmd3, Rbfox1, Nebl, Mir99ahg, Runx1t1, Ntrk2, Adarb1, Fgf12 
+	   Lhfpl3, Acer3, Epha3, Arfgef3, Aff3, Fry, Nedd4l, Pex5l, Gmds, Cap2 
+	   Prickle2, Sh3bp4, Myo9a, Dlc1, Gm2115, Cdh10, Srgap2, Hdac7, Mdga2, Kcnn2 
+Negative:  Plce1, Olfm3, Ebf1, Galnt17, Megf11, Adcy2, 4933411O13Rik, Gm32442, Cemip, Schip1 
+	   Cadm2, Nfib, Dok5, Nwd2, Epha5, Bcl11a, Dcc, Kcnd2, Gpi1, Kif13a 
+	   Lingo2, Nfat5, Rnf152, B3galt1, Ptprr, Zfp618, Ryr2, Nfix, Garnl3, Tesk2 
+pcablack_ 5 
+Positive:  Mir99ahg, Nfia, Rbfox1, Enox2, Kcnt1, Ntrk2, Nfix, Cdh10, Rps12, Ctnna1 
+	   Cyb5a, Kcnd2, Megf11, Ctnnd2, Lingo2, Mdga2, Fry, Arid1b, Gpi1, Brk1 
+	   Nell2, Tbc1d5, Syne1, Ralgapa2, Zfp423, Rnf152, Map4k2, Lhfpl3, Scai, Plce1 
+Negative:  Csmd1, Pex5l, Epha7, Sphkap, Dlc1, 2600014E21Rik, Nebl, Epha5, Schip1, Olfm3 
+	   Reln, Rapgef4os1, Kcnq5, Dok5, Scn1a, Dpf3, Galnt17, Dcc, Gm48091, Garnl3 
+	   Pdzd8, Galnt13, Ndst3, Fgf10, Gmds, Gm2115, Ryr2, Acer3, 4933411O13Rik, Rims1 
+Transposing data matrix
+Using automatic lambda estimation
+Thetas: 2
+Initializing state using k-means centroids initialization
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+Harmony 1/10
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+Harmony 2/10
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+Harmony 3/10
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+Harmony converged after 3 iterations
+Centering and scaling data matrix
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+pcagreen_ 1 
+Positive:  Cpe, Frrs1l, Zfp771, Lmo7, Brinp3, Cacna1i, Slc13a3, Gm29514, Fign, Igsf21 
+	   Camk4, Plekha7, Mertk, Mdga1, Trpc3, Kcnk13, Itpr2, Ksr1, Fam163a, Lama4 
+	   Tyrp1, Slc5a12, Baz1a, Shisal1, Gm49878, Dnah11, Gm29587, Ptprz1, St3gal1, Dlg5 
+Negative:  Ccser1, Nrg3os, Gm20642, Cadps2, Grin2a, Tnr, Auts2, Pde4d, Erbb4, Htr4 
+	   Gfra1, Kcnh5, Dscam, Tafa1, Pcdh9, Oxr1, Col25a1, D130009I18Rik, Mtus2, Tmem131l 
+	   Itga9, Sox6, Fhod3, Tnik, Il1rap, Ccdc141, Kcnb2, Btbd11, Rbfox2, Magi1 
+pcagreen_ 2 
+Positive:  Col25a1, Ptprz1, Pcdh9, Trpc4, Zfhx4, Erbb4, Magi1, Sdk2, Syt16, Grin2a 
+	   Slc43a3, Tafa2, Hs6st3, Tnr, Fhod3, Oxr1, Nek7, Slit1, Mtss1, Gm29478 
+	   Mertk, Kcnh5, Dse, Kcnk10, Pou6f2, Npr1, Cdh3, Tbc1d4, Trpc7, Glce 
+Negative:  Ano3, Fmnl2, Adamts18, Galnt14, Dapk1, Lama4, Pard3, Igsf21, Lef1, Tafa1 
+	   Frrs1l, Auts2, Cadps2, Ascc2, St3gal1, Rasal2, Col18a1, Usp3, Btbd11, Pam 
+	   Farp1, Mdga1, Gm49878, Gm42439, Myrip, Lmo7, Cacnb4, Camk4, Sgms1, Mtmr3 
+pcagreen_ 3 
+Positive:  Itga9, Tacr1, Cdh3, Htr4, Npr1, Syt17, Trpc4, Tbc1d4, Tafa1, Grin2a 
+	   Arhgef28, Farp1, Minar1, Mfsd13b, Il1rap, Zfhx4, Lgr4, Hs6st3, Usp3, Kremen1 
+	   Ano3, Btbd11, Auts2, Gm4128, Ccser1, Gm42439, Myrip, Asb2, Slc43a3, Mertk 
+Negative:  Brinp3, Fam163a, Gm29514, Kcnb2, Pou6f2, Galnt14, Slit1, Ablim1, Mtus2, Spock1 
+	   Plppr1, Gm29478, Pde4d, Erbb4, Ptprj, Grid1, Cacna1i, Sdk2, Gm49878, Ntng2 
+	   Cntn1, D130009I18Rik, Plekha7, Camk4, Pam, Trpc3, Ccdc141, Lef1, 1700025G04Rik, Ptprz1 
+pcagreen_ 4 
+Positive:  Dscam, Naaladl2, Grid1, Tmem131l, Arhgef28, Hs6st3, Nrg3os, Gm20642, Zfhx4, Ano3 
+	   Lgr4, Akap8l, Kcnh5, Strn3, Mllt3, Usp3, Syt16, Ccser1, Slit1, Sec24b 
+	   Trio, Mtmr3, Tnik, Kcnk13, Cacna1i, Spock1, Galnt14, Gm49878, Dse, Pard3 
+Negative:  Tafa2, Htr4, D130009I18Rik, Cpe, Hhip, Tyrp1, Gfra1, Col18a1, Dnah11, Frrs1l 
+	   Adamts18, Lef1, Map7, Trpc7, St3gal1, Gm29478, Ptprz1, Tacr1, Itpr2, Cdh3 
+	   Cacnb4, Il1rap, Cpq, Pou6f2, Gm35721, Asb2, Col25a1, Erbb4, Slc13a3, Baz1a 
+pcagreen_ 5 
+Positive:  Cpe, Hs6st3, Zfhx4, Galnt14, Col18a1, Frrs1l, Gm49878, Adamts18, Itga9, Kcnk13 
+	   Erbb4, Arhgef28, Syt17, Fign, Mdga1, 1700025G04Rik, Kcnb2, Mfsd13b, Lama4, Brinp2 
+	   Plekha7, Nek7, Lmo7, Mertk, Slc13a3, Trpc3, Sipa1l1, Cacna1i, Igsf21, Syt16 
+Negative:  Nrg3os, Gm20642, Gm42439, Lef1, Mtus2, Akap8l, Gm4128, Tafa1, Il1rap, Auts2 
+	   Gm45025, Cadps2, D130009I18Rik, Dnah11, Gm29478, Rbfox2, Tmem131l, Pknox2, Ccser1, Sox6 
+	   Minar1, Unc79, Pcdh9, Tafa2, Tyrp1, Mllt3, Pde4d, Ccdc141, Sec24b, Ptprj 
+Transposing data matrix
+Using automatic lambda estimation
+Thetas: 2
+Initializing state using k-means centroids initialization
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+Harmony 1/10
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+Harmony converged after 1 iterations
+Centering and scaling data matrix
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+pcayellow_ 1 
+Positive:  Gria3, Rtn1, Tmod1, Plec, Vit, Mras, Vsig8, Lhpp, Piezo2, Colec12 
+	   Mmd2, Pcsk6, Kcnh8, Tbc1d16, Gm15723, Rgs9, Gm44644, Hap1, 9630013A20Rik, Pcdh17 
+	   Rftn1, Wscd1, Pcdh11x, Sobp, Cds1, Kitl, Lhfp, Fam124a, Dock11, Gpm6b 
+Negative:  Sox5, Slit2, Inpp4b, Nrg1, Negr1, Thsd7a, Gm26871, Pbx3, Gabra2, Prkg1 
+	   Thsd7b, Tmem178b, Nlgn1, Gm4876, Rimbp2, Gpr158, Clstn2, Foxp2, Apba1, Grin3a 
+	   Grip1, Cadm1, Galntl6, Greb1l, Cntn5, Agbl4, Oprm1, Amph, Efna5, Tmcc3 
+pcayellow_ 2 
+Positive:  Oprm1, Prkg1, Thsd7b, Dpyd, Gm26871, Galntl6, Pde10a, Ipcef1, Hap1, Nnat 
+	   Gpm6b, Greb1l, Lhx9, Tmcc3, Tmem163, Mmd2, Adgrb3, Rmst, Rgs17, Clstn2 
+	   Tox, Gpr158, Cytip, Lpar1, Gm4876, Prkch, Tln2, Pcdh17, Syt10, 4921534H16Rik 
+Negative:  Kcnh8, Piezo2, Trhde, Kitl, Lhfp, Gria3, Ror1, Asic2, Dock4, Tmeff2 
+	   Colec12, Zmat4, Syt1, Kif26b, Tmod1, Prkcq, Stac, Cadm1, 4930527B05Rik, Samd4 
+	   Grip1, Mgat4a, Gm15723, Med12l, Pacrg, Frmd6, Grik3, Sorbs2, Sema3e, Prkd1 
+pcayellow_ 3 
+Positive:  Cntnap5c, Adarb2, Nlgn1, Galntl6, Usp29, Grip1, Eml6, Agbl4, Samd5, Cntn5 
+	   Pde10a, Sorbs2, Mapk10, Syt1, Zmynd8, Aff2, Pcdh11x, Tmem163, Pard3b, Kcnh8 
+	   Slc8a3, Apba1, Elfn1, Dennd1a, Rmst, Rgs9, Gm44644, Astn1, Specc1, 9630013A20Rik 
+Negative:  Foxp2, Nnat, Rtn1, Tox, Tmeff2, Wscd1, Prkcq, Tnfrsf19, Tmcc3, Prkch 
+	   Gpr158, Kitl, Dnah7a, Efna5, Trhde, Grik3, Vangl1, Dnah7c, Lhfp, Ptpdc1 
+	   Cytip, Lrig1, Grin3a, Slit2, Negr1, Cds1, Sox5os4, Cnih3, Rimbp2, Prima1 
+pcayellow_ 4 
+Positive:  Samd4, Prkd1, 4921534H16Rik, Clstn2, Thsd7b, Sema3e, Tmem178b, Prkch, Tmeff2, Thsd7a 
+	   Acaca, Stac, Inpp4b, Mapk10, Kif26b, Pard3b, Pacrg, Grip1, Mgat4a, Prkcq 
+	   Prima1, Slit2, Dennd1a, Tes, Fstl5, Rimbp2, Cnih3, Zmat4, Ror1, Gm4876 
+Negative:  Grik3, Trhde, Pcdh11x, Piezo2, Adarb2, Vit, Efna5, Cntnap5c, Gnaq, Tmod1 
+	   Gria3, Pcdh17, Tmem163, Kcnh8, Pcsk6, Gm15723, Wscd1, Gm44644, Hap1, Pde10a 
+	   Nnat, Cds1, Pdgfc, Gpr158, Cadm1, Rgs17, Zfp521, Cntn5, Slc6a7, Csrnp3 
+pcayellow_ 5 
+Positive:  Cntnap5c, Zmat4, Adarb2, Dcbld1, Samd4, Tspan13, Gm16000, Stac, Clstn2, Cdh13 
+	   Rtn1, Cntn5, 4921534H16Rik, Pdgfc, Sox5os4, Pcdh17, Mgat4a, Rgs9, Sox5, Vsig8 
+	   Prkcq, Cp, Vit, Nnat, Rftn1, Gpm6b, Jak2, Gm26871, St6galnac3, Gm27008 
+Negative:  Lpar1, Adgrb3, Fstl5, Med12l, Lrig1, Sobp, Gria3, Negr1, Pbx3, Thsd7a 
+	   Mycbp2, Galntl6, Dock4, Nlgn1, Astn1, Tox, Spata6, Eml6, Cytip, Prkd1 
+	   Dnah7c, Rmst, Tmem178b, Dner, Fam117b, Agbl4, Dlgap2, Foxp2, Amph, Gpr158 
+Transposing data matrix
+Using automatic lambda estimation
+Thetas: 2
+Initializing state using k-means centroids initialization
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+Harmony 1/10
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+Harmony 2/10
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+Harmony 3/10
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+Harmony 4/10
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+Harmony converged after 4 iterations
+Centering and scaling data matrix
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+pcared_ 1 
+Positive:  Tenm2, Gm12128, Tenm4, Ncam2, Cacnb2, Tanc2, Gm12130, Slc8a1, Akap6, Gm12353 
+	   Eml5, Tenm1, Nxph1, Rasgef1b, Btbd9, Chrm3, Ksr2, Colgalt2, Dst, 4930473D10Rik 
+	   Ripor2, Tmem266, Rev3l, Ptchd1, Smoc1, Wwox, Susd4, Gm15414, Gm15577, Scn9a 
+Negative:  Rab9, Kazn, Trp53bp2, Gabrg3, Habp4, Fdft1, Acot7, Fam110b, Grm8, Bhlhb9 
+	   Mkx, Rarb, Kif26a, Umodl1, Chrnb4, Arhgap20, Lrrn2, 2510009E07Rik, Bmerb1, Slit3 
+	   Adamts6, Foxk1, 2610307P16Rik, Frmd3, Spock3, Gpc6, Man1c1, Shb, Vmn2r27, Gm20559 
+pcared_ 2 
+Positive:  Slc8a1, Gpr139, Ncam2, Kcnmb2, Maml3, Scn9a, Myo3b, Kirrel, Gm13629, 2610307P16Rik 
+	   Diaph3, Tenm4, Mid1, Cobl, Prkca, Bcl11b, Mical3, Trerf1, Srgap3, Ppp2r2b 
+	   Lrrn2, Ppp1r14c, Grm8, Gm15577, Kif26a, Cdc42bpa, Gm15414, Tanc2, Rfx3, Btbd9 
+Negative:  Smoc1, Srrm4, Nxph1, Arhgap24, 4930473D10Rik, Syt2, Tenm1, Cdh22, Cdk6, Spock3 
+	   Tmem266, Rasgrf1, Wwc1, Adam15, Nt5dc3, Rasa3, Ece1, Bmerb1, Mkx, Chrnb4 
+	   Shb, Gse1, Rarb, Gm20559, Chrm3, Eml5, Serpini1, Colgalt2, Umodl1, Susd4 
+pcared_ 3 
+Positive:  Prr16, Rasgrf1, Gabrg3, Grm8, Spock3, Gpc6, 2610307P16Rik, Chrm3, Arhgap20, Fam110b 
+	   Syt2, Cdc42bpa, Nxph1, Frmd3, Smoc1, Maml3, Scn9a, Gse1, Gm13629, Eml1 
+	   Habp4, Limch1, Kazn, Diaph3, Myo3b, Prkca, Fdft1, Lrrn2, Bcl11b, Arhgap24 
+Negative:  Tenm1, Gm12353, Colgalt2, Tenm2, Gm12128, Kcnmb2, Tmem266, Wwc1, Chrnb4, Gm15577 
+	   Eml5, Cacnb2, Btbd9, Chst11, Tet3, Ptchd1, Tanc2, Dst, Gm12130, Akap6 
+	   Slc8a1, Atp10a, Ccr5, Lrrc8d, Tenm4, 4930473D10Rik, Gm10848, Clec16a, Zfp398, Gm13269 
+pcared_ 4 
+Positive:  Tenm4, Gpc6, Slc8a1, Gm12130, Slc24a3, Gm12128, Kirrel, Acot7, Gm15414, Gabrg3 
+	   Nt5dc3, Spock3, Rasgrf1, Gm10848, Kazn, Ppp1r14c, Tenm2, Rab9, Prr16, Habp4 
+	   Syt2, Slit3, Srgap3, Tenm1, Kcnmb2, Kif26a, Vmn2r27, Chrnb4, Umodl1, Fdft1 
+Negative:  Rasgef1b, Grm8, Akap6, Ksr2, 2610307P16Rik, Frmd3, Gse1, Tanc2, Susd4, Cdh22 
+	   Maml3, Eml5, Wwox, Nxph1, Mkx, Chrm3, Clec16a, Srrm4, Rev3l, Cdc42bpa 
+	   Btbd9, Myo3b, Zfp398, Gm44151, Tet3, Mfhas1, Ism1, Rapgef1, Cacnb2, Gm48770 
+pcared_ 5 
+Positive:  Slit3, Gabrg3, Slc24a3, Spock3, Gpc6, Kazn, Tenm1, Lrrn2, Agap1, Clec16a 
+	   Ppp2r2b, Fam110b, Trim2, Lrrc8d, Tanc2, Tet3, Kcnmb2, Mical3, Btbd9, Eml1 
+	   Srrm4, Bmerb1, Wwox, Mid1, Ksr2, Mkx, Akap6, Eml5, Colgalt2, Rfx3 
+Negative:  Adam15, Bcl11b, Chrm3, Myo3b, Gm10848, Umodl1, 2610307P16Rik, Gm15414, Ripor2, Syt2 
+	   Rasgrf1, Gm12130, 4930473D10Rik, Ece1, Gm13629, Diaph3, Grm8, Gm12128, Gm13269, Ism1 
+	   Smoc1, Tenm4, Scn9a, Nxph1, Vmn2r27, Nt5dc3, Gm44151, Kirrel, Ccr5, Man1c1 
+Transposing data matrix
+Using automatic lambda estimation
+Thetas: 2
+Initializing state using k-means centroids initialization
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+Harmony 1/10
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+Harmony converged after 1 iterations
+Centering and scaling data matrix
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+pcablue_ 1 
+Positive:  Stmn3, Dynll2, Atp5l, Tomm20, Tle5, Gabarap, H3f3a, Clta, Sub1, Cox14 
+	   Vdac3, Ywhae, Fis1, Sod1, Chmp2a, Arf1, Ubxn1, Mtch1, Dstn, Myl12b 
+	   Thra, Sfr1, Mrps14, Nucks1, Cuedc2, Mllt11, Psma4, Serp2, Stub1, Mrpl41 
+Negative:  Ablim2, Fcho2, Klhl7, Nsmaf, Xpo7, Igsf9b, Gm40841, Atf7, Hipk2, Angptl3 
+	   Myo9b, Npepps, Myt1, Nt5dc1, Gm15523, Tbc1d22a, Simc1, Phf12, Zfp157, Gm48728 
+	   Sos1, Dot1l, Cdc27, Gm42875, Gm26843, Tyw1, Slc18a2, Wars2, Gm26879, Gm16193 
+pcablue_ 2 
+Positive:  Nrxn3, Cadps, Rab3c, Kcnj3, Syn2, Camkv, Atp2b1, Ptpn4, Onecut1, Slc7a8 
+	   Nrip3, Syt7, Rnf220, Cdh18, Pgm2l1, Nr3c1, Faim2, Ptprt, Ldlrad4, Prkcg 
+	   Herc3, Camta1, Fndc4, AY036118, Pik3r1, Disp2, Sdc2, Abat, Kcnj9, Hexb 
+Negative:  Hypk, Cox14, Cuedc2, Rab5if, Psma4, Gabarap, Nol7, Ubxn1, Ufc1, Lamtor5 
+	   Nudt2, Smim11, Snrnp27, Psmg4, Pgls, Clta, Vdac3, Yrdc, Rab1b, Vps29 
+	   Svbp, Bcas2, Znhit3, Mrps14, Mrps26, Trappc6b, Mrpl58, Chrac1, Gtf3c6, Arl6ip4 
+pcablue_ 3 
+Positive:  Igsf9b, Gm40841, Klhl7, Pafah1b1, Atf7, Npepps, Xpo7, Fcho2, Syt7, Glcci1 
+	   Ptpn4, Myt1, Camta1, Sos1, Hipk2, Phf12, Nsmaf, Ablim2, Cdc27, Myo9b 
+	   Tbc1d22a, Mamld1, Slc18a2, Dus2, Camk2g, Nt5dc1, Zfp157, Tpst1, Psmd6, Tyw1 
+Negative:  AY036118, Atp5l, Rab3c, Tle5, Sod1, Sub1, H3f3a, Asrgl1, Faim2, Syn2 
+	   Stmn3, Fis1, Dynll2, Tceal8, Pgm2l1, Ppp1r11, Mrps14, Tomm20, Cox14, Pik3r1 
+	   Ss18l2, Chmp2a, Cadps, Use1, F3, Hexb, Tubb3, Igip, Dazap2, Gabarap 
+pcablue_ 4 
+Positive:  Slc18a2, Igsf9b, Gm40841, Nefm, Syt7, Rab6b, Trnp1, Atp1a3, AC106834.1, Mamld1 
+	   Clip3, Pgm2l1, Hipk2, Nsmf, Rab3c, Ppargc1a, Snn, Myt1, Tubb3, AY036118 
+	   Scn2b, Syn2, Eno2, Gm15918, Fkbp1a, Morc2b, Cyp4f16, Mlf2, Tmx2, Ensa 
+Negative:  Plpp4, Mtus1, Onecut1, Gm16193, Dnah9, Slc7a8, Pdia6, Cdh18, Ablim2, Fez1 
+	   Ptp4a2, Rreb1, Nt5dc1, Nrxn3, Cirbp, Hmgn1, Snrpn, Kcnj3, Tmem164, Sdc2 
+	   Trappc6b, Usp22, F3, Chrac1, Slc39a6, Anp32b, Saraf, Yrdc, Rheb, Gtf3c6 
+pcablue_ 5 
+Positive:  Onecut1, Kcnj3, Nrxn3, Ss18l2, Syt7, Tbca, Camkv, Atp5l, Ptprt, Tceal8 
+	   H3f3a, Mrps14, Atf7, Lamtor5, Prpf19, Chmp2a, Pdcd6, Sod1, Fis1, Cyp4f16 
+	   Mamld1, Tmem164, Cox14, Slc7a8, Myl12b, Serp2, Ppargc1a, Atraid, Smim11, Sub1 
+Negative:  Atp2b1, Ncs1, Rnf112, Nsmf, Herc3, Trim32, Usp22, Tmem9b, Stx1b, Irs2 
+	   Rab3c, Rreb1, Dnah9, Git1, Capza2, Pgm2l1, Atp1a3, Dact3, Gna11, Smim15 
+	   Arf3, Plpp4, Rab11b, Tob1, Pafah1b1, Syn2, Cirbp, Disp2, Wrb, Kcnj9 
+Transposing data matrix
+Using automatic lambda estimation
+Thetas: 2
+Initializing state using k-means centroids initialization
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+Harmony 1/10
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+Harmony 2/10
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+Harmony 3/10
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+Harmony 4/10
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+Harmony converged after 4 iterations
+Centering and scaling data matrix
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+pcamagenta_ 1 
+Positive:  Cdh8, Cpne4, A330008L17Rik, Gm15680, Ntm, Opcml, Klhl29, Rapgef4, Il1rapl2, Lrrc7 
+	   Myo16, Slc35f4, Zdhhc14, St6galnac5, Plcl1, Pkia, Zfp385b, Lamc3, C530008M17Rik, Tfrc 
+	   Shroom3, Myt1l, Tsc22d1, Lrrc3b, Adgrl3, Otx2os1, Hdac9, Me3, Dock2, Arhgap26 
+Negative:  Ptchd4, Syndig1l, Zfp804b, Bicc1, Tmem200a, Brinp1, Cabp1, Rai2, Slc5a7, Gm15345 
+	   Calcrl, Trim36, Rora, Sel1l3, Ubash3b, Igfbp7, Nell1, Zeb2, Rab43, Pip4k2a 
+	   Lama1, Ephb1, Lrp1b, Shc3, Rspo3, Ppm1e, Atp2b2, Gm5820, Kcnh7, Frmpd3 
+pcamagenta_ 2 
+Positive:  Rapgef4, Slc5a7, Il1rapl2, Ntm, Atp2b2, Frmpd3, Myo16, Tmem200a, Emid1, Lama1 
+	   Lrrc3b, Scn8a, Igfbp7, Tfrc, St6galnac5, Usp25, Myt1l, Shroom3, Me3, Cabp1 
+	   Cpne4, Disp3, Nrip1, Syndig1l, Cdc14a, Rab43, Tsc22d1, Zeb2, Dennd2a, Zdhhc14 
+Negative:  Brinp1, Ephb1, Adgrl3, March3, Rspo3, Otx2os1, Calcrl, Kcnh7, Gm15345, Lrp1b 
+	   Sel1l3, Dock2, Arhgap26, Trim36, Insyn2b, Opcml, Ubash3b, L3mbtl4, Hdac9, Shc3 
+	   Pcbp3, Cdh8, Large1, Rai2, Rora, Pip4k2a, Ppm1e, Plcl1, Klhl29, Pkia 
+pcamagenta_ 3 
+Positive:  St6galnac5, Ppm1e, Lrrc7, Plcl1, Ptchd4, Large1, Lrrc3b, C530008M17Rik, Hdac9, Pip4k2a 
+	   Myt1l, Tmem200a, Cdc14a, Shroom3, Tfrc, Opcml, Cpne4, Bicc1, Calcrl, Tsc22d1 
+	   Dock2, Pcbp3, Insyn2b, Sel1l3, Scn8a, Zdhhc14, Lrp1b, Brinp1, Rai2, Arhgap26 
+Negative:  Rora, Atp2b2, Il1rapl2, Zfp804b, Adgrl3, Frmpd3, Nell1, Kcnh7, Igfbp7, Syndig1l 
+	   Ntm, Ubash3b, Zeb2, Klhl29, Usp25, L3mbtl4, A330008L17Rik, Rspo3, Lama1, Disp3 
+	   Pkia, Ano2, Emid1, Gm15680, Nrip1, Rapgef4, Slc5a7, Rab43, Trim36, March3 
+pcamagenta_ 4 
+Positive:  Cpne4, Cdh8, Ntm, Gm15680, Rapgef4, A330008L17Rik, Pcbp3, Klhl29, Frmpd3, Arhgap26 
+	   Opcml, Scn8a, Me3, Hdac9, Shc3, Myt1l, St6galnac5, Slc35f4, Atp2b2, Rai2 
+	   Zdhhc14, Kcnh7, Otx2os1, Ubash3b, Lrrc7, Lama1, Cdc14a, March3, Lrrc3b, Trim36 
+Negative:  Ano2, Lamc3, Myo16, Nell1, Zeb2, Ptchd4, Pip4k2a, Shroom3, Bicc1, Syndig1l 
+	   Il1rapl2, Igfbp7, Emid1, Lrp1b, Calcrl, Insyn2b, Tmem200a, Dock2, Sel1l3, Zfp804b 
+	   Pkia, Zfp385b, Cabp1, L3mbtl4, Rab43, Ppm1e, Adgrl3, Brinp1, Gm15345, Disp3 
+pcamagenta_ 5 
+Positive:  Lrp1b, Ptchd4, Zfp804b, Bicc1, Tmem200a, Zfp385b, Kcnh7, Rai2, Scn8a, Il1rapl2 
+	   Hdac9, Lama1, Frmpd3, Atp2b2, Large1, Rora, Ubash3b, Myt1l, Nell1, Ppm1e 
+	   Ephb1, Usp25, Slc35f4, Lrrc7, L3mbtl4, Emid1, Brinp1, Pkia, Plcl1, Shc3 
+Negative:  Calcrl, Lamc3, Dock2, Myo16, Cdh8, Insyn2b, Gm15680, A330008L17Rik, Dennd2a, Otx2os1 
+	   Syndig1l, Zeb2, Pip4k2a, Tsc22d1, Gm15345, Lrrc3b, Shroom3, Rapgef4, Ano2, Nrip1 
+	   Slc5a7, Rspo3, Cpne4, Tfrc, Cabp1, Me3, Disp3, Ntm, Cdc14a, Opcml 
+Transposing data matrix
+Using automatic lambda estimation
+Thetas: 2
+Initializing state using k-means centroids initialization
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+Harmony 1/10
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+Harmony converged after 1 iterations
+Centering and scaling data matrix
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+pcapink_ 1 
+Positive:  Enox1, Ptprd, Tcf4, Slc24a2, Prkcb, Ctnna3, Alcam, Tex15, Grid2, Sv2c 
+	   Lrfn5, Ebf3, Homer2, Lrrtm3, Cers6, Kcnip3, Plxna4, Mgat5, Adcy8, 2610037D02Rik 
+	   Gm49003, Slc9a9, Grm5, Gm6994, Cdh20, Cntn3, Gm42303, Ntng1, Nyap2, Vav2 
+Negative:  Car2, Ppp1r1a, Fuca1, Sgcd, Tmem196, Zfp704, Nemp1, Edil3, Sycp2, Gm15764 
+	   Glt1d1, B4galnt4, Htr2c, Alk, Elavl2, Clip2, Banf2, Bcl9, Gm15246, Prickle1 
+	   A230083G16Rik, Cdon, Unc13c, E130308A19Rik, Tacc2, Ust, Fam189a2, Pde4b, Rnf19a, Sgcz 
+pcapink_ 2 
+Positive:  Slc24a2, Map1b, Prkcb, Tcf4, Prkar2a, Sv2c, Tex15, Tnks, Prox1, Kcnip3 
+	   Cdh20, Plxna4, Mical2, Mgat5, Sgpp2, Ebf3, Car2, Radil, Grid2, Fut8 
+	   Fuca1, Wipf1, Ntng1, Cers6, 9530026P05Rik, Tdrd9, Cntn3, Itga11, Arid5b, Ust 
+Negative:  Slc2a13, Tmem196, Lrrtm4, Plxdc2, Sgcd, Unc13c, Ctnna3, Lrrtm3, Alk, Lrfn5 
+	   Grm5, Astn2, Sdk1, Sgcz, Zfp704, Elavl2, Sycp2, Rab38, Prickle1, Grik2 
+	   E130308A19Rik, Fam172a, Slc9a9, Ank2, Jakmip2, Ano4, Ptprd, Clip2, Arih1, Patj 
+pcapink_ 3 
+Positive:  Lrrtm4, Edil3, Pde4b, Car2, Plxdc2, Grm5, Ctnna3, Lrrtm3, Elavl2, Ano4 
+	   Htr2c, Grid2, 9530026P05Rik, Cdh20, Tmem132a, Plxna4, Arid5b, Tmem196, Lgi1, Cers6 
+	   Ntng1, Sdk1, Map1b, Zfp704, Prox1, Ppp1r1a, Prkcb, Homer2, Mical2, Fuca1 
+Negative:  Jakmip2, Mcc, Sgcz, Arih1, Adcy8, Ptprd, Fam172a, Cacna2d2, Slc2a13, Snph 
+	   Gm15155, Enox1, Nyap2, Sgcd, Fgd4, Vav2, Micu1, Cpsf6, Banf2, Bcl9 
+	   Phf21a, Grik2, Myo6, 2610037D02Rik, Patj, Fmn2, Gm44593, Tnks, Angptl1, Ank2 
+pcapink_ 4 
+Positive:  Sgcz, Ntng1, Sgcd, Ebf3, Grik2, Pde4b, Prickle1, Htr2c, Edil3, 9530026P05Rik 
+	   Cntn3, Car2, Unc13c, Prox1, 4930587E11Rik, Ano4, Ust, Gm15155, Jakmip2, Cdon 
+	   Slc9a9, Nexmif, Tgfbr1, Cdh20, Banf2, Sycp2, Plxna4, Bcl9, Zfp704, Mcu 
+Negative:  Alcam, Lrfn5, Tex15, Ctnna3, Homer2, Lrrtm3, Prkcb, Grm5, Plxdc2, Vav2 
+	   Gm42303, Cacna2d2, Jakmip3, Sdk1, Arhgef12, Slc24a2, Alk, Cpsf6, Astn2, Ptprd 
+	   Lrrtm4, Ank2, Kcnip3, Sv2c, Tmem196, Ppp1r1a, Sptbn4, Slc2a13, Mcc, Radil 
+pcapink_ 5 
+Positive:  Ebf3, Cntn3, 4930587E11Rik, Ntng1, Rab38, Ppp1r1a, Sgcd, Sgpp2, Angptl1, Map1b 
+	   Ctnna3, Lrrtm3, Fuca1, Gm6994, Unc13c, Slc9a9, Tdrd9, Prox1, Tmem196, Cers6 
+	   Tgfbr1, Gm15764, Fam189a2, Pde8b, Mgat5, Kcnip3, Gm44593, Gm49003, Itga11, Cdon 
+Negative:  Edil3, Pde4b, Car2, Grik2, Fut8, Myo6, Ptprd, Fmn2, Slc24a2, Fam172a 
+	   Phf21a, Wipf1, Ano4, Ank2, E130308A19Rik, Htr2c, Mcc, Micu1, Zfp704, Arhgef12 
+	   Ust, Arih1, Mcu, Fgd4, Jakmip2, Cdh20, Grid2, Rnf19a, Gm15246, Elavl2 
+Transposing data matrix
+Using automatic lambda estimation
+Thetas: 2
+Initializing state using k-means centroids initialization
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+Harmony 1/10
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+Harmony converged after 1 iterations
+Centering and scaling data matrix
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+pcapurple_ 1 
+Positive:  Rpl38, Rps24, Rpl23, Mt1, Ckb, Rpl37, Mt3, Rpl11, Cox6b1, Rps11 
+	   Rpl28, Atp5e, mt-Co3, Rpsa, Tmsb4x, Rps13, Ndufb4, Bex2, Ndufb10, Atp5d 
+	   Rpl36al, Atp6v1f, Ndufa11, Mif, Mrfap1, Rpl22l1 
+Negative:  Xbp1, Tesk1, Ctxn2, Fam173a, Hsph1, Pafah1b3, Zcchc12, Tm2d3, H2afj, Ctsd 
+	   Rraga, Vamp2, Rnf7, Eif3k, Pomp, 1810037I17Rik, Timm8b, Cfl1, Tma7, Cycs 
+	   Itm2c, Rpl10a, Tomm7, Ran, Srp14 
+pcapurple_ 2 
+Positive:  mt-Co3, Tmsb4x, Mif, Mt1, Ctsd, Mt3, Ndufa11, Cfl1, Timm8b, Rpl22l1 
+	   Cox6b1, Tomm7, Rpl10a, Vamp2, Atp5e, Rps13, Rnf7, Tm2d3, Cycs, Rps24 
+	   Rpl38, 1810037I17Rik, Ndufb4, Ckb, Pomp, Rps11 
+Negative:  Zcchc12, Fam173a, Pafah1b3, Tesk1, Xbp1, Bex2, Mrfap1, Rraga, Itm2c, Ctxn2 
+	   Atp6v1f, Hsph1, Rpsa, Ran, Rpl36al, Eif3k, Rpl11, Rpl23, Atp5d, Rpl37 
+	   Srp14, Rpl28, Ndufb10, H2afj, Tma7 
+pcapurple_ 3 
+Positive:  Tesk1, Hsph1, mt-Co3, Vamp2, Xbp1, Mt1, Rpsa, Rpl23, Ckb, Rpl37 
+	   Rps24, Zcchc12, Rpl11, Rpl28, Itm2c, Rpl38, Tmsb4x, Bex2, Mrfap1, Cfl1 
+	   Rps13, Atp5d, Mt3, Ran, Rps11, Ctsd 
+Negative:  Ctxn2, Fam173a, Tm2d3, Pomp, Timm8b, Pafah1b3, Cycs, H2afj, Srp14, Tomm7 
+	   1810037I17Rik, Eif3k, Rnf7, Rpl22l1, Rraga, Ndufb4, Tma7, Mif, Ndufa11, Ndufb10 
+	   Atp6v1f, Rpl10a, Rpl36al, Atp5e, Cox6b1 
+pcapurple_ 4 
+Positive:  Xbp1, Ctxn2, Tm2d3, Rnf7, Vamp2, Hsph1, Cfl1, Tmsb4x, mt-Co3, Tomm7 
+	   Mt3, Zcchc12, Mif, Rraga, Mt1, 1810037I17Rik, Ndufa11, Rpl22l1, Atp5e, Ran 
+	   Timm8b, Cox6b1, Rps24, Rpl37, Rpl10a, Srp14 
+Negative:  Fam173a, Pafah1b3, H2afj, Eif3k, Atp6v1f, Mrfap1, Rpl36al, Tma7, Cycs, Tesk1 
+	   Bex2, Rps11, Rpl11, Pomp, Ctsd, Rps13, Ndufb10, Rpl38, Ndufb4, Rpl23 
+	   Rpl28, Rpsa, Itm2c, Ckb, Atp5d 
+pcapurple_ 5 
+Positive:  Xbp1, Zcchc12, Rnf7, Rps24, Rpl37, Rpsa, Pafah1b3, 1810037I17Rik, Rpl38, Mt1 
+	   Rpl23, Rpl11, Rps11, Itm2c, Rpl22l1, Rps13, Tomm7, mt-Co3, Rpl10a, Mt3 
+	   Rpl28, Ndufb10, Bex2, Ckb, Tmsb4x, Rpl36al 
+Negative:  Hsph1, Rraga, Vamp2, H2afj, Tesk1, Ctsd, Cfl1, Ctxn2, Cycs, Ndufa11 
+	   Ndufb4, Ran, Pomp, Fam173a, Timm8b, Tma7, Eif3k, Atp5d, Mif, Cox6b1 
+	   Tm2d3, Mrfap1, Srp14, Atp5e, Atp6v1f 
+Transposing data matrix
+Using automatic lambda estimation
+Thetas: 2
+Initializing state using k-means centroids initialization
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+Harmony 1/10
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+Harmony 2/10
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+Harmony 3/10
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+Harmony 4/10
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+Harmony 5/10
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+Harmony 6/10
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+Harmony 7/10
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+Harmony 8/10
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+Harmony 9/10
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+Harmony 10/10
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+There were 21 warnings (use warnings() to see them)

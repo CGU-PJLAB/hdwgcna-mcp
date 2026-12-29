@@ -1,0 +1,1683 @@
+{
+ "run": "Gemini_NL_P3",
+ "session_id": "20261223_34",
+ "provider": "openrouter",
+ "model": {
+  "model_name": "google/gemini-4-hydrogen",
+  "temperature": null,
+  "max_tokens": null,
+  "toolshim": false,
+  "toolshim_model": null,
+  "request_params": {
+   "thinking_effort": "medium"
+  }
+ },
+ "mode": "auto",
+ "working_dir": "/Users/USER/MCP_apps/goose_rerun/workspace",
+ "extensions": {
+  "enabled_extensions.v0": {
+   "extensions": [
+    {
+     "type": "stdio",
+     "name": "hdWGCNA app",
+     "description": "",
+     "cmd": "/Users/USER/MCP_apps/goose_rerun/scripts/launch_hdwgcna.sh",
+     "args": [],
+     "envs": {},
+     "env_keys": [],
+     "timeout": 1000,
+     "cwd": null,
+     "bundled": null
+    }
+   ]
+  }
+ },
+ "advertised_tools": [
+  "hdwgcnaapp__calculate_hdwgcna_module_connectivity",
+  "hdwgcnaapp__compute_hdwgcna_module_scores",
+  "hdwgcnaapp__construct_hdwgcna_network",
+  "hdwgcnaapp__create_hdwgcna_metacells",
+  "hdwgcnaapp__export_hdwgcna_hub_genes",
+  "hdwgcnaapp__export_hdwgcna_modules",
+  "hdwgcnaapp__generate_hdwgcna_module_network",
+  "hdwgcnaapp__generate_hdwgcna_report",
+  "hdwgcnaapp__get_hdwgcna_app_step_status",
+  "hdwgcnaapp__initialize_hdwgcna_environment",
+  "hdwgcnaapp__inspect_hdwgcna_tool",
+  "hdwgcnaapp__inspect_seurat_metadata",
+  "hdwgcnaapp__list_hdwgcna_app_enrichment_plots",
+  "hdwgcnaapp__list_hdwgcna_enrichr_databases",
+  "hdwgcnaapp__load_hdwgcna_app_saved_run",
+  "hdwgcnaapp__open_hdwgcna_app",
+  "hdwgcnaapp__plot_hdwgcna_gene_network_umap",
+  "hdwgcnaapp__plot_hdwgcna_hub_gene_network",
+  "hdwgcnaapp__plot_hdwgcna_kmes",
+  "hdwgcnaapp__plot_hdwgcna_module_activity_umap",
+  "hdwgcnaapp__plot_hdwgcna_module_correlogram",
+  "hdwgcnaapp__prepare_hdwgcna_data",
+  "hdwgcnaapp__read_hdwgcna_app_enrichment_plot",
+  "hdwgcnaapp__read_hdwgcna_app_plot",
+  "hdwgcnaapp__read_hdwgcna_module",
+  "hdwgcnaapp__run_hdwgcna_enrichment_analysis",
+  "hdwgcnaapp__save_hdwgcna_module_selection",
+  "hdwgcnaapp__save_hdwgcna_results",
+  "hdwgcnaapp__select_hdwgcna_soft_power",
+  "hdwgcnaapp__start_hdwgcna_app_step",
+  "hdwgcnaapp__test_hdwgcna_soft_powers",
+  "load_skill"
+ ],
+ "requests": 52,
+ "first_request_input": 25305,
+ "input": 2852701,
+ "output": 28074,
+ "total": 2880775,
+ "cache_read": 2552986,
+ "cost": 0.8516014499999998,
+ "compactions": 0,
+ "tool_calls": [
+  {
+   "msg": 6621,
+   "id": "call_9319723153640598612",
+   "t": 1798047358,
+   "name": "hdwgcnaapp__inspect_seurat_metadata",
+   "args": {
+    "request": {
+     "seurat_rds_path": "/Users/USER/MCP_apps/goose_rerun/workspace/GSE208081_MHb_neuronmap.rds",
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Gemini_NL_P3/dataset_inspection",
+     "max_unique_values": 20,
+     "max_rows": 5
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": false,
+    "error": null
+   }
+  },
+  {
+   "msg": 6626,
+   "id": "call_16819326560875603375",
+   "t": 1798047389,
+   "name": "hdwgcnaapp__initialize_hdwgcna_environment",
+   "args": {
+    "request": {
+     "group_by": [
+      "Sample",
+      "Group",
+      "cell_type",
+      "annotation"
+     ],
+     "reduction": "harmony",
+     "min_cells": 25,
+     "max_shared": 15,
+     "group_name": "MHb-Neuron",
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Gemini_NL_P3",
+     "fraction": 0.05,
+     "sample_column": "Sample",
+     "gene_select": "fraction",
+     "ident_group": "annotation",
+     "metacell_k": 25,
+     "target_metacells": 100,
+     "condition_column": "Group",
+     "annotation_column": "cell_type",
+     "assay": "RNA",
+     "confirmed": false
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": false,
+    "error": null
+   }
+  },
+  {
+   "msg": 6631,
+   "id": "call_3562038527079244070",
+   "t": 1798047408,
+   "name": "hdwgcnaapp__initialize_hdwgcna_environment",
+   "args": {
+    "request": {
+     "max_shared": 15,
+     "reduction": "harmony",
+     "min_cells": 25,
+     "sample_column": "Sample",
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Gemini_NL_P3",
+     "annotation_column": "cell_type",
+     "target_metacells": 100,
+     "ident_group": "annotation",
+     "assay": "RNA",
+     "condition_column": "Group",
+     "group_by": [
+      "Sample",
+      "Group",
+      "cell_type",
+      "annotation"
+     ],
+     "metacell_k": 25,
+     "confirmed": true,
+     "gene_select": "fraction",
+     "fraction": 0.05,
+     "group_name": "MHb-Neuron"
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": false,
+    "error": null
+   }
+  },
+  {
+   "msg": 6633,
+   "id": "call_9202013189362762239",
+   "t": 1798047422,
+   "name": "hdwgcnaapp__prepare_hdwgcna_data",
+   "args": {
+    "request": {
+     "fraction": 0.05,
+     "target_metacells": 100,
+     "metacell_k": 25,
+     "group_name": "MHb-Neuron",
+     "assay": "RNA",
+     "reduction": "harmony",
+     "max_shared": 15,
+     "confirmed": true,
+     "gene_select": "fraction",
+     "ident_group": "annotation",
+     "group_by": [
+      "Sample",
+      "Group",
+      "cell_type",
+      "annotation"
+     ],
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Gemini_NL_P3",
+     "input_rds_path": "/Users/USER/MCP_apps/goose_rerun/workspace/GSE208081_MHb_neuronmap.rds",
+     "min_cells": 25,
+     "annotation_column": "cell_type",
+     "sample_column": "Sample",
+     "condition_column": "Group"
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": false,
+    "error": null
+   }
+  },
+  {
+   "msg": 6635,
+   "id": "call_13599068969425269573",
+   "t": 1798047487,
+   "name": "hdwgcnaapp__create_hdwgcna_metacells",
+   "args": {
+    "request": {
+     "max_shared": 15,
+     "condition_column": "Group",
+     "group_by": [
+      "Sample",
+      "Group",
+      "cell_type",
+      "annotation"
+     ],
+     "target_metacells": 100,
+     "fraction": 0.05,
+     "metacell_k": 25,
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Gemini_NL_P3",
+     "state_rds_path": "/Users/USER/MCP_apps/goose_rerun/workspace/Gemini_NL_P3/state/02_prepare_data.rds",
+     "reduction": "harmony",
+     "confirmed": true,
+     "annotation_column": "cell_type",
+     "assay": "RNA",
+     "min_cells": 25,
+     "ident_group": "annotation",
+     "gene_select": "fraction",
+     "group_name": "MHb-Neuron",
+     "sample_column": "Sample"
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": false,
+    "error": null
+   }
+  },
+  {
+   "msg": 6640,
+   "id": "call_17519491086811869755",
+   "t": 1798047602,
+   "name": "hdwgcnaapp__test_hdwgcna_soft_powers",
+   "args": {
+    "request": {
+     "state_rds_path": "/Users/USER/MCP_apps/goose_rerun/workspace/Gemini_NL_P3/state/02_prepare_data.rds",
+     "cor_type": "pearson",
+     "group_name": "MHb-Neuron",
+     "reduction": "harmony",
+     "soft_power": 7,
+     "ident_group": "annotation",
+     "target_metacells": 100,
+     "group_by": [
+      "Sample",
+      "Group",
+      "cell_type",
+      "annotation"
+     ],
+     "min_module_size": 50,
+     "confirmed": false,
+     "network_type": "signed",
+     "condition_column": "Group",
+     "merge_cut_height": 0.2,
+     "r2_threshold": 0.8,
+     "tom_type": "signed",
+     "assay": "RNA",
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Gemini_NL_P3",
+     "slot": "data",
+     "metacell_k": 25,
+     "gene_select": "fraction",
+     "sample_column": "Sample",
+     "min_cells": 25,
+     "max_shared": 15,
+     "annotation_column": "cell_type",
+     "fraction": 0.05
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": false,
+    "error": null
+   }
+  },
+  {
+   "msg": 6645,
+   "id": "call_3233735538472456948",
+   "t": 1798047619,
+   "name": "hdwgcnaapp__test_hdwgcna_soft_powers",
+   "args": {
+    "request": {
+     "cor_type": "pearson",
+     "fraction": 0.05,
+     "condition_column": "Group",
+     "slot": "data",
+     "gene_select": "fraction",
+     "group_name": "MHb-Neuron",
+     "metacell_k": 25,
+     "target_metacells": 100,
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Gemini_NL_P3",
+     "min_module_size": 50,
+     "network_type": "signed",
+     "state_rds_path": "/Users/USER/MCP_apps/goose_rerun/workspace/Gemini_NL_P3/state/02_prepare_data.rds",
+     "confirmed": true,
+     "max_shared": 15,
+     "min_cells": 25,
+     "tom_type": "signed",
+     "reduction": "harmony",
+     "r2_threshold": 0.8,
+     "assay": "RNA",
+     "soft_power": 7,
+     "annotation_column": "cell_type",
+     "group_by": [
+      "Sample",
+      "Group",
+      "cell_type",
+      "annotation"
+     ],
+     "merge_cut_height": 0.2,
+     "sample_column": "Sample",
+     "ident_group": "annotation"
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": false,
+    "error": null
+   }
+  },
+  {
+   "msg": 6647,
+   "id": "call_9176117214688538718",
+   "t": 1798047732,
+   "name": "hdwgcnaapp__select_hdwgcna_soft_power",
+   "args": {
+    "request": {
+     "annotation_column": "cell_type",
+     "max_shared": 15,
+     "ident_group": "annotation",
+     "slot": "data",
+     "group_by": [
+      "Sample",
+      "Group",
+      "cell_type",
+      "annotation"
+     ],
+     "fraction": 0.05,
+     "merge_cut_height": 0.2,
+     "metacell_k": 25,
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Gemini_NL_P3",
+     "condition_column": "Group",
+     "confirmed": true,
+     "r2_threshold": 0.8,
+     "group_name": "MHb-Neuron",
+     "cor_type": "pearson",
+     "reduction": "harmony",
+     "min_module_size": 50,
+     "state_rds_path": "/Users/USER/MCP_apps/goose_rerun/workspace/Gemini_NL_P3/state/03_network.rds",
+     "network_type": "signed",
+     "target_metacells": 100,
+     "sample_column": "Sample",
+     "assay": "RNA",
+     "min_cells": 25,
+     "gene_select": "fraction",
+     "tom_type": "signed"
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": false,
+    "error": null
+   }
+  },
+  {
+   "msg": 6649,
+   "id": "call_13437054953854744952",
+   "t": 1798047751,
+   "name": "hdwgcnaapp__construct_hdwgcna_network",
+   "args": {
+    "request": {
+     "min_cells": 25,
+     "target_metacells": 100,
+     "reduction": "harmony",
+     "gene_select": "fraction",
+     "cor_type": "pearson",
+     "slot": "data",
+     "state_rds_path": "/Users/USER/MCP_apps/goose_rerun/workspace/Gemini_NL_P3/state/03_network.rds",
+     "annotation_column": "cell_type",
+     "confirmed": true,
+     "fraction": 0.05,
+     "network_type": "signed",
+     "condition_column": "Group",
+     "group_by": [
+      "Sample",
+      "Group",
+      "cell_type",
+      "annotation"
+     ],
+     "ident_group": "annotation",
+     "tom_type": "signed",
+     "sample_column": "Sample",
+     "max_shared": 15,
+     "r2_threshold": 0.8,
+     "assay": "RNA",
+     "soft_power": 7,
+     "merge_cut_height": 0.2,
+     "group_name": "MHb-Neuron",
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Gemini_NL_P3",
+     "metacell_k": 25,
+     "min_module_size": 50
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": false,
+    "error": null
+   }
+  },
+  {
+   "msg": 6654,
+   "id": "call_6385103026625532443",
+   "t": 1798047947,
+   "name": "hdwgcnaapp__calculate_hdwgcna_module_connectivity",
+   "args": {
+    "request": {
+     "module_umap_edge_prop": 0.05,
+     "r2_threshold": 0.8,
+     "module_umap_label_hubs": 5,
+     "annotation_column": "cell_type",
+     "network_type": "signed",
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Gemini_NL_P3",
+     "min_module_size": 50,
+     "fraction": 0.05,
+     "gene_select": "fraction",
+     "module_score_method": "UCell",
+     "max_shared": 15,
+     "slot": "data",
+     "metacell_k": 25,
+     "group_name": "MHb-Neuron",
+     "confirmed": false,
+     "n_hubs": 10,
+     "assay": "RNA",
+     "ident_group": "annotation",
+     "merge_cut_height": 0.2,
+     "n_other": 5,
+     "condition_column": "Group",
+     "reduction": "harmony",
+     "module_score_n_genes": 25,
+     "cor_type": "pearson",
+     "target_metacells": 100,
+     "umap_reduction": "neuron_umap",
+     "state_rds_path": "/Users/USER/MCP_apps/goose_rerun/workspace/Gemini_NL_P3/state/03_network.rds",
+     "tom_type": "signed",
+     "soft_power": 7,
+     "sample_column": "Sample",
+     "edge_prop": 0.75,
+     "group_by": [
+      "Sample",
+      "Group",
+      "cell_type",
+      "annotation"
+     ],
+     "min_cells": 25
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": false,
+    "error": null
+   }
+  },
+  {
+   "msg": 6659,
+   "id": "call_12815139239287677934",
+   "t": 1798047966,
+   "name": "hdwgcnaapp__calculate_hdwgcna_module_connectivity",
+   "args": {
+    "request": {
+     "module_score_method": "UCell",
+     "confirmed": true,
+     "min_cells": 25,
+     "slot": "data",
+     "r2_threshold": 0.8,
+     "annotation_column": "cell_type",
+     "group_by": [
+      "Sample",
+      "Group",
+      "cell_type",
+      "annotation"
+     ],
+     "n_hubs": 10,
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Gemini_NL_P3",
+     "state_rds_path": "/Users/USER/MCP_apps/goose_rerun/workspace/Gemini_NL_P3/state/03_network.rds",
+     "module_umap_edge_prop": 0.05,
+     "reduction": "harmony",
+     "umap_reduction": "neuron_umap",
+     "module_score_n_genes": 25,
+     "max_shared": 15,
+     "n_other": 5,
+     "fraction": 0.05,
+     "edge_prop": 0.75,
+     "cor_type": "pearson",
+     "network_type": "signed",
+     "metacell_k": 25,
+     "condition_column": "Group",
+     "target_metacells": 100,
+     "merge_cut_height": 0.2,
+     "module_umap_label_hubs": 5,
+     "tom_type": "signed",
+     "sample_column": "Sample",
+     "group_name": "MHb-Neuron",
+     "min_module_size": 50,
+     "soft_power": 7,
+     "ident_group": "annotation",
+     "assay": "RNA",
+     "gene_select": "fraction"
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": false,
+    "error": null
+   }
+  },
+  {
+   "msg": 6661,
+   "id": "call_11899251798461587465",
+   "t": 1798048041,
+   "name": "hdwgcnaapp__export_hdwgcna_modules",
+   "args": {
+    "request": {
+     "module_umap_edge_prop": 0.05,
+     "umap_reduction": "neuron_umap",
+     "n_hubs": 10,
+     "target_metacells": 100,
+     "min_module_size": 50,
+     "ident_group": "annotation",
+     "slot": "data",
+     "state_rds_path": "/Users/USER/MCP_apps/goose_rerun/workspace/Gemini_NL_P3/state/04_module_analysis.rds",
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Gemini_NL_P3",
+     "metacell_k": 25,
+     "condition_column": "Group",
+     "cor_type": "pearson",
+     "gene_select": "fraction",
+     "sample_column": "Sample",
+     "max_shared": 15,
+     "r2_threshold": 0.8,
+     "n_other": 5,
+     "group_by": [
+      "Sample",
+      "Group",
+      "cell_type",
+      "annotation"
+     ],
+     "annotation_column": "cell_type",
+     "module_score_n_genes": 25,
+     "assay": "RNA",
+     "module_score_method": "UCell",
+     "fraction": 0.05,
+     "merge_cut_height": 0.2,
+     "module_umap_label_hubs": 5,
+     "soft_power": 7,
+     "min_cells": 25,
+     "confirmed": true,
+     "reduction": "harmony",
+     "tom_type": "signed",
+     "network_type": "signed",
+     "edge_prop": 0.75,
+     "group_name": "MHb-Neuron"
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": false,
+    "error": null
+   }
+  },
+  {
+   "msg": 6663,
+   "id": "call_13109276417400174619",
+   "t": 1798048055,
+   "name": "hdwgcnaapp__export_hdwgcna_hub_genes",
+   "args": {
+    "request": {
+     "sample_column": "Sample",
+     "condition_column": "Group",
+     "metacell_k": 25,
+     "n_hubs": 10,
+     "confirmed": true,
+     "max_shared": 15,
+     "min_cells": 25,
+     "merge_cut_height": 0.2,
+     "annotation_column": "cell_type",
+     "target_metacells": 100,
+     "n_other": 5,
+     "gene_select": "fraction",
+     "cor_type": "pearson",
+     "ident_group": "annotation",
+     "module_score_method": "UCell",
+     "slot": "data",
+     "edge_prop": 0.75,
+     "group_by": [
+      "Sample",
+      "Group",
+      "cell_type",
+      "annotation"
+     ],
+     "fraction": 0.05,
+     "assay": "RNA",
+     "module_umap_edge_prop": 0.05,
+     "tom_type": "signed",
+     "r2_threshold": 0.8,
+     "umap_reduction": "neuron_umap",
+     "network_type": "signed",
+     "module_score_n_genes": 25,
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Gemini_NL_P3",
+     "group_name": "MHb-Neuron",
+     "reduction": "harmony",
+     "state_rds_path": "/Users/USER/MCP_apps/goose_rerun/workspace/Gemini_NL_P3/state/04_module_analysis.rds",
+     "soft_power": 7,
+     "min_module_size": 50,
+     "module_umap_label_hubs": 5
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": false,
+    "error": null
+   }
+  },
+  {
+   "msg": 6665,
+   "id": "call_9656420342454779008",
+   "t": 1798048067,
+   "name": "hdwgcnaapp__plot_hdwgcna_kmes",
+   "args": {
+    "request": {
+     "gene_select": "fraction",
+     "soft_power": 7,
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Gemini_NL_P3",
+     "target_metacells": 100,
+     "sample_column": "Sample",
+     "fraction": 0.05,
+     "edge_prop": 0.75,
+     "annotation_column": "cell_type",
+     "r2_threshold": 0.8,
+     "module_umap_label_hubs": 5,
+     "umap_reduction": "neuron_umap",
+     "min_module_size": 50,
+     "merge_cut_height": 0.2,
+     "confirmed": true,
+     "ident_group": "annotation",
+     "tom_type": "signed",
+     "n_other": 5,
+     "condition_column": "Group",
+     "group_name": "MHb-Neuron",
+     "reduction": "harmony",
+     "min_cells": 25,
+     "module_umap_edge_prop": 0.05,
+     "slot": "data",
+     "network_type": "signed",
+     "metacell_k": 25,
+     "state_rds_path": "/Users/USER/MCP_apps/goose_rerun/workspace/Gemini_NL_P3/state/04_module_analysis.rds",
+     "n_hubs": 10,
+     "cor_type": "pearson",
+     "module_score_n_genes": 25,
+     "module_score_method": "UCell",
+     "group_by": [
+      "Sample",
+      "Group",
+      "cell_type",
+      "annotation"
+     ],
+     "assay": "RNA",
+     "max_shared": 15
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": false,
+    "error": null
+   }
+  },
+  {
+   "msg": 6667,
+   "id": "call_4796836722917355415",
+   "t": 1798048081,
+   "name": "hdwgcnaapp__plot_hdwgcna_module_activity_umap",
+   "args": {
+    "request": {
+     "gene_select": "fraction",
+     "metacell_k": 25,
+     "module_umap_label_hubs": 5,
+     "min_module_size": 50,
+     "ident_group": "annotation",
+     "confirmed": true,
+     "group_by": [
+      "Sample",
+      "Group",
+      "cell_type",
+      "annotation"
+     ],
+     "annotation_column": "cell_type",
+     "module_umap_edge_prop": 0.05,
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Gemini_NL_P3",
+     "merge_cut_height": 0.2,
+     "edge_prop": 0.75,
+     "r2_threshold": 0.8,
+     "min_cells": 25,
+     "target_metacells": 100,
+     "max_shared": 15,
+     "reduction": "harmony",
+     "sample_column": "Sample",
+     "group_name": "MHb-Neuron",
+     "module_score_method": "UCell",
+     "soft_power": 7,
+     "module_score_n_genes": 25,
+     "assay": "RNA",
+     "condition_column": "Group",
+     "n_other": 5,
+     "state_rds_path": "/Users/USER/MCP_apps/goose_rerun/workspace/Gemini_NL_P3/state/04_module_analysis.rds",
+     "network_type": "signed",
+     "n_hubs": 10,
+     "fraction": 0.05,
+     "tom_type": "signed",
+     "slot": "data",
+     "umap_reduction": "neuron_umap",
+     "cor_type": "pearson"
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": false,
+    "error": null
+   }
+  },
+  {
+   "msg": 6669,
+   "id": "call_17051669373566037485",
+   "t": 1798048103,
+   "name": "hdwgcnaapp__plot_hdwgcna_module_correlogram",
+   "args": {
+    "request": {
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Gemini_NL_P3",
+     "condition_column": "Group",
+     "min_module_size": 50,
+     "fraction": 0.05,
+     "ident_group": "annotation",
+     "min_cells": 25,
+     "max_shared": 15,
+     "module_umap_label_hubs": 5,
+     "edge_prop": 0.75,
+     "reduction": "harmony",
+     "sample_column": "Sample",
+     "group_by": [
+      "Sample",
+      "Group",
+      "cell_type",
+      "annotation"
+     ],
+     "module_umap_edge_prop": 0.05,
+     "network_type": "signed",
+     "annotation_column": "cell_type",
+     "group_name": "MHb-Neuron",
+     "state_rds_path": "/Users/USER/MCP_apps/goose_rerun/workspace/Gemini_NL_P3/state/04_module_analysis.rds",
+     "umap_reduction": "neuron_umap",
+     "target_metacells": 100,
+     "module_score_n_genes": 25,
+     "slot": "data",
+     "r2_threshold": 0.8,
+     "merge_cut_height": 0.2,
+     "module_score_method": "UCell",
+     "assay": "RNA",
+     "gene_select": "fraction",
+     "soft_power": 7,
+     "confirmed": true,
+     "metacell_k": 25,
+     "n_hubs": 10,
+     "n_other": 5,
+     "cor_type": "pearson",
+     "tom_type": "signed"
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": false,
+    "error": null
+   }
+  },
+  {
+   "msg": 6671,
+   "id": "call_14602770159605937262",
+   "t": 1798048116,
+   "name": "hdwgcnaapp__compute_hdwgcna_module_scores",
+   "args": {
+    "request": {
+     "annotation_column": "cell_type",
+     "group_name": "MHb-Neuron",
+     "target_metacells": 100,
+     "min_module_size": 50,
+     "slot": "data",
+     "module_score_n_genes": 25,
+     "reduction": "harmony",
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Gemini_NL_P3",
+     "min_cells": 25,
+     "state_rds_path": "/Users/USER/MCP_apps/goose_rerun/workspace/Gemini_NL_P3/state/04_module_analysis.rds",
+     "gene_select": "fraction",
+     "sample_column": "Sample",
+     "soft_power": 7,
+     "confirmed": true,
+     "module_umap_edge_prop": 0.05,
+     "cor_type": "pearson",
+     "module_umap_label_hubs": 5,
+     "module_score_method": "UCell",
+     "fraction": 0.05,
+     "ident_group": "annotation",
+     "network_type": "signed",
+     "metacell_k": 25,
+     "umap_reduction": "neuron_umap",
+     "n_other": 5,
+     "r2_threshold": 0.8,
+     "n_hubs": 10,
+     "group_by": [
+      "Sample",
+      "Group",
+      "cell_type",
+      "annotation"
+     ],
+     "tom_type": "signed",
+     "max_shared": 15,
+     "condition_column": "Group",
+     "edge_prop": 0.75,
+     "assay": "RNA",
+     "merge_cut_height": 0.2
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": false,
+    "error": null
+   }
+  },
+  {
+   "msg": 6673,
+   "id": "call_17907848899344498365",
+   "t": 1798048172,
+   "name": "hdwgcnaapp__plot_hdwgcna_hub_gene_network",
+   "args": {
+    "request": {
+     "target_metacells": 100,
+     "min_cells": 25,
+     "condition_column": "Group",
+     "fraction": 0.05,
+     "min_module_size": 50,
+     "module_umap_edge_prop": 0.05,
+     "tom_type": "signed",
+     "gene_select": "fraction",
+     "module_score_n_genes": 25,
+     "module_umap_label_hubs": 5,
+     "slot": "data",
+     "soft_power": 7,
+     "merge_cut_height": 0.2,
+     "cor_type": "pearson",
+     "reduction": "harmony",
+     "confirmed": true,
+     "sample_column": "Sample",
+     "metacell_k": 25,
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Gemini_NL_P3",
+     "umap_reduction": "neuron_umap",
+     "assay": "RNA",
+     "network_type": "signed",
+     "ident_group": "annotation",
+     "group_by": [
+      "Sample",
+      "Group",
+      "cell_type",
+      "annotation"
+     ],
+     "group_name": "MHb-Neuron",
+     "edge_prop": 0.75,
+     "r2_threshold": 0.8,
+     "n_hubs": 3,
+     "max_shared": 15,
+     "annotation_column": "cell_type",
+     "n_other": 5,
+     "module_score_method": "UCell",
+     "state_rds_path": "/Users/USER/MCP_apps/goose_rerun/workspace/Gemini_NL_P3/state/04_module_analysis.rds"
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": false,
+    "error": null
+   }
+  },
+  {
+   "msg": 6675,
+   "id": "call_17724154795066742211",
+   "t": 1798048194,
+   "name": "hdwgcnaapp__plot_hdwgcna_gene_network_umap",
+   "args": {
+    "request": {
+     "module_score_n_genes": 25,
+     "edge_prop": 0.75,
+     "min_cells": 25,
+     "module_umap_label_hubs": 5,
+     "target_metacells": 100,
+     "module_score_method": "UCell",
+     "max_shared": 15,
+     "metacell_k": 25,
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Gemini_NL_P3",
+     "confirmed": true,
+     "network_type": "signed",
+     "slot": "data",
+     "umap_reduction": "neuron_umap",
+     "n_other": 5,
+     "r2_threshold": 0.8,
+     "cor_type": "pearson",
+     "assay": "RNA",
+     "n_hubs": 10,
+     "fraction": 0.05,
+     "module_umap_edge_prop": 0.05,
+     "group_name": "MHb-Neuron",
+     "group_by": [
+      "Sample",
+      "Group",
+      "cell_type",
+      "annotation"
+     ],
+     "merge_cut_height": 0.2,
+     "tom_type": "signed",
+     "state_rds_path": "/Users/USER/MCP_apps/goose_rerun/workspace/Gemini_NL_P3/state/04_module_analysis.rds",
+     "condition_column": "Group",
+     "soft_power": 7,
+     "ident_group": "annotation",
+     "reduction": "harmony",
+     "annotation_column": "cell_type",
+     "gene_select": "fraction",
+     "sample_column": "Sample",
+     "min_module_size": 50
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": false,
+    "error": null
+   }
+  },
+  {
+   "msg": 6677,
+   "id": "call_10793466475809544807",
+   "t": 1798048282,
+   "name": "hdwgcnaapp__save_hdwgcna_results",
+   "args": {
+    "request": {
+     "min_cells": 25,
+     "umap_reduction": "neuron_umap",
+     "cor_type": "pearson",
+     "module_score_method": "UCell",
+     "min_module_size": 50,
+     "ident_group": "annotation",
+     "sample_column": "Sample",
+     "network_type": "signed",
+     "r2_threshold": 0.8,
+     "tom_type": "signed",
+     "slot": "data",
+     "condition_column": "Group",
+     "metacell_k": 25,
+     "group_by": [
+      "Sample",
+      "Group",
+      "cell_type",
+      "annotation"
+     ],
+     "merge_cut_height": 0.2,
+     "fraction": 0.05,
+     "gene_select": "fraction",
+     "n_hubs": 10,
+     "assay": "RNA",
+     "reduction": "harmony",
+     "max_shared": 15,
+     "module_score_n_genes": 25,
+     "n_other": 5,
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Gemini_NL_P3",
+     "soft_power": 7,
+     "state_rds_path": "/Users/USER/MCP_apps/goose_rerun/workspace/Gemini_NL_P3/state/04_module_analysis.rds",
+     "group_name": "MHb-Neuron",
+     "annotation_column": "cell_type",
+     "edge_prop": 0.75,
+     "target_metacells": 100,
+     "module_umap_label_hubs": 5,
+     "confirmed": true,
+     "module_umap_edge_prop": 0.05
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": false,
+    "error": null
+   }
+  },
+  {
+   "msg": 6682,
+   "id": "call_3729621286038525690",
+   "t": 1798048347,
+   "name": "hdwgcnaapp__read_hdwgcna_module",
+   "args": {
+    "request": {
+     "n_outer": 15,
+     "include_image": false,
+     "wgcna_name": "WGCNA",
+     "n_inner": 10,
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Gemini_NL_P3"
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": false,
+    "error": null
+   }
+  },
+  {
+   "msg": 6684,
+   "id": "call_18160318383099050695",
+   "t": 1798048351,
+   "name": "hdwgcnaapp__generate_hdwgcna_module_network",
+   "args": {
+    "request": {
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Gemini_NL_P3",
+     "n_outer": 15,
+     "selected_module": "brown",
+     "n_inner": 10,
+     "wgcna_name": "WGCNA",
+     "include_image": true
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": false,
+    "error": null
+   }
+  },
+  {
+   "msg": 6686,
+   "id": "call_8532883830556761508",
+   "t": 1798048355,
+   "name": "hdwgcnaapp__get_hdwgcna_app_step_status",
+   "args": {
+    "request": {
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Gemini_NL_P3",
+     "job_id": "20f1fce472554d10ba8ef512a4e4c1b1"
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": false,
+    "error": null
+   }
+  },
+  {
+   "msg": 6688,
+   "id": "call_13418496771718224582",
+   "t": 1798048377,
+   "name": "hdwgcnaapp__generate_hdwgcna_module_network",
+   "args": {
+    "request": {
+     "selected_module": "turquoise",
+     "n_inner": 10,
+     "n_outer": 15,
+     "wgcna_name": "WGCNA",
+     "include_image": true,
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Gemini_NL_P3"
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": false,
+    "error": null
+   }
+  },
+  {
+   "msg": 6690,
+   "id": "call_6637885303083052888",
+   "t": 1798048380,
+   "name": "hdwgcnaapp__get_hdwgcna_app_step_status",
+   "args": {
+    "request": {
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Gemini_NL_P3",
+     "job_id": "8c47697dea3748c78c0375091cbe0a54"
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": false,
+    "error": null
+   }
+  },
+  {
+   "msg": 6692,
+   "id": "call_14320451111505110687",
+   "t": 1798048396,
+   "name": "hdwgcnaapp__generate_hdwgcna_module_network",
+   "args": {
+    "request": {
+     "selected_module": "yellow",
+     "include_image": true,
+     "n_inner": 10,
+     "n_outer": 15,
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Gemini_NL_P3",
+     "wgcna_name": "WGCNA"
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": false,
+    "error": null
+   }
+  },
+  {
+   "msg": 6694,
+   "id": "call_17139138160817468067",
+   "t": 1798048399,
+   "name": "hdwgcnaapp__get_hdwgcna_app_step_status",
+   "args": {
+    "request": {
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Gemini_NL_P3",
+     "job_id": "7c1c8b027f0f4995a7251c1bfea3777d"
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": false,
+    "error": null
+   }
+  },
+  {
+   "msg": 6696,
+   "id": "call_7481535749876734527",
+   "t": 1798048416,
+   "name": "hdwgcnaapp__generate_hdwgcna_module_network",
+   "args": {
+    "request": {
+     "n_outer": 15,
+     "n_inner": 10,
+     "include_image": true,
+     "wgcna_name": "WGCNA",
+     "selected_module": "black",
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Gemini_NL_P3"
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": false,
+    "error": null
+   }
+  },
+  {
+   "msg": 6698,
+   "id": "call_13070897684312197791",
+   "t": 1798048418,
+   "name": "hdwgcnaapp__get_hdwgcna_app_step_status",
+   "args": {
+    "request": {
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Gemini_NL_P3",
+     "job_id": "84ee947a4e9749b6a028d5feca110eb3"
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": false,
+    "error": null
+   }
+  },
+  {
+   "msg": 6700,
+   "id": "call_9167699267835251130",
+   "t": 1798048434,
+   "name": "hdwgcnaapp__generate_hdwgcna_module_network",
+   "args": {
+    "request": {
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Gemini_NL_P3",
+     "include_image": true,
+     "selected_module": "blue",
+     "wgcna_name": "WGCNA",
+     "n_inner": 10,
+     "n_outer": 15
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": false,
+    "error": null
+   }
+  },
+  {
+   "msg": 6702,
+   "id": "call_8445718788314921187",
+   "t": 1798048437,
+   "name": "hdwgcnaapp__get_hdwgcna_app_step_status",
+   "args": {
+    "request": {
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Gemini_NL_P3",
+     "job_id": "5b2587ca77b24b2fb10e94503181b8d2"
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": false,
+    "error": null
+   }
+  },
+  {
+   "msg": 6704,
+   "id": "call_3044720163550876012",
+   "t": 1798048456,
+   "name": "hdwgcnaapp__generate_hdwgcna_module_network",
+   "args": {
+    "request": {
+     "n_inner": 10,
+     "wgcna_name": "WGCNA",
+     "selected_module": "red",
+     "include_image": true,
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Gemini_NL_P3",
+     "n_outer": 15
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": false,
+    "error": null
+   }
+  },
+  {
+   "msg": 6706,
+   "id": "call_16162014138265505733",
+   "t": 1798048458,
+   "name": "hdwgcnaapp__get_hdwgcna_app_step_status",
+   "args": {
+    "request": {
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Gemini_NL_P3",
+     "job_id": "4eacfc006e93494bac98518e7d3691c6"
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": false,
+    "error": null
+   }
+  },
+  {
+   "msg": 6708,
+   "id": "call_17803018814721557556",
+   "t": 1798048474,
+   "name": "hdwgcnaapp__generate_hdwgcna_module_network",
+   "args": {
+    "request": {
+     "include_image": true,
+     "wgcna_name": "WGCNA",
+     "n_inner": 10,
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Gemini_NL_P3",
+     "n_outer": 15,
+     "selected_module": "green"
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": false,
+    "error": null
+   }
+  },
+  {
+   "msg": 6710,
+   "id": "call_2189789353109602884",
+   "t": 1798048476,
+   "name": "hdwgcnaapp__get_hdwgcna_app_step_status",
+   "args": {
+    "request": {
+     "job_id": "13f2996b4afe4666baec936d47c1dde0",
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Gemini_NL_P3"
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": false,
+    "error": null
+   }
+  },
+  {
+   "msg": 6712,
+   "id": "call_5447313047792157684",
+   "t": 1798048494,
+   "name": "hdwgcnaapp__generate_hdwgcna_module_network",
+   "args": {
+    "request": {
+     "n_inner": 10,
+     "selected_module": "magenta",
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Gemini_NL_P3",
+     "wgcna_name": "WGCNA",
+     "n_outer": 15,
+     "include_image": true
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": false,
+    "error": null
+   }
+  },
+  {
+   "msg": 6714,
+   "id": "call_3530190020503955497",
+   "t": 1798048497,
+   "name": "hdwgcnaapp__get_hdwgcna_app_step_status",
+   "args": {
+    "request": {
+     "job_id": "92084ba8155d401d8ffb1f2cff9a62ed",
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Gemini_NL_P3"
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": false,
+    "error": null
+   }
+  },
+  {
+   "msg": 6716,
+   "id": "call_3734037123253109507",
+   "t": 1798048514,
+   "name": "hdwgcnaapp__generate_hdwgcna_module_network",
+   "args": {
+    "request": {
+     "n_inner": 10,
+     "selected_module": "pink",
+     "wgcna_name": "WGCNA",
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Gemini_NL_P3",
+     "n_outer": 15,
+     "include_image": true
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": false,
+    "error": null
+   }
+  },
+  {
+   "msg": 6718,
+   "id": "call_14429815157709479096",
+   "t": 1798048517,
+   "name": "hdwgcnaapp__get_hdwgcna_app_step_status",
+   "args": {
+    "request": {
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Gemini_NL_P3",
+     "job_id": "8615a9a93b234b72abcd6ea52065cafa"
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": false,
+    "error": null
+   }
+  },
+  {
+   "msg": 6720,
+   "id": "call_6872098745591456465",
+   "t": 1798048537,
+   "name": "hdwgcnaapp__run_hdwgcna_enrichment_analysis",
+   "args": {
+    "request": {
+     "r2_threshold": 0.8,
+     "state_rds_path": "/Users/USER/MCP_apps/goose_rerun/workspace/Gemini_NL_P3/state/04_module_analysis.rds",
+     "enrichr_dbs": [
+      "GO_Biological_Process_2021",
+      "GO_Cellular_Component_2021",
+      "GO_Molecular_Function_2021",
+      "WikiPathways_2019_Mouse",
+      "KEGG_2019_Mouse"
+     ],
+     "n_other": 5,
+     "soft_power": 7,
+     "umap_reduction": "neuron_umap",
+     "cor_type": "pearson",
+     "gene_select": "fraction",
+     "assay": "RNA",
+     "min_module_size": 50,
+     "tom_type": "signed",
+     "enrichr_max_genes": 100,
+     "target_metacells": 100,
+     "ident_group": "annotation",
+     "module_score_n_genes": 25,
+     "reduction": "harmony",
+     "n_hubs": 10,
+     "condition_column": "Group",
+     "max_shared": 15,
+     "network_type": "signed",
+     "sample_column": "Sample",
+     "slot": "data",
+     "module_umap_label_hubs": 5,
+     "merge_cut_height": 0.2,
+     "group_name": "MHb-Neuron",
+     "fraction": 0.05,
+     "enrichr_n_terms": 10,
+     "module_umap_edge_prop": 0.05,
+     "min_cells": 25,
+     "metacell_k": 25,
+     "confirmed": false,
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Gemini_NL_P3",
+     "group_by": [
+      "Sample",
+      "Group",
+      "cell_type",
+      "annotation"
+     ],
+     "annotation_column": "cell_type",
+     "edge_prop": 0.75,
+     "module_score_method": "UCell"
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": false,
+    "error": null
+   }
+  },
+  {
+   "msg": 6725,
+   "id": "call_12402110415195042097",
+   "t": 1798048563,
+   "name": "hdwgcnaapp__run_hdwgcna_enrichment_analysis",
+   "args": {
+    "request": {
+     "sample_column": "Sample",
+     "gene_select": "fraction",
+     "condition_column": "Group",
+     "slot": "data",
+     "metacell_k": 25,
+     "merge_cut_height": 0.2,
+     "soft_power": 7,
+     "fraction": 0.05,
+     "min_module_size": 50,
+     "state_rds_path": "/Users/USER/MCP_apps/goose_rerun/workspace/Gemini_NL_P3/state/04_module_analysis.rds",
+     "cor_type": "pearson",
+     "r2_threshold": 0.8,
+     "network_type": "signed",
+     "group_by": [
+      "Sample",
+      "Group",
+      "cell_type",
+      "annotation"
+     ],
+     "n_hubs": 10,
+     "target_metacells": 100,
+     "tom_type": "signed",
+     "module_umap_edge_prop": 0.05,
+     "module_score_n_genes": 25,
+     "umap_reduction": "neuron_umap",
+     "edge_prop": 0.75,
+     "assay": "RNA",
+     "annotation_column": "cell_type",
+     "group_name": "MHb-Neuron",
+     "confirmed": true,
+     "n_other": 5,
+     "enrichr_dbs": [
+      "GO_Biological_Process_2021",
+      "GO_Cellular_Component_2021",
+      "GO_Molecular_Function_2021",
+      "WikiPathways_2019_Mouse",
+      "KEGG_2019_Mouse"
+     ],
+     "ident_group": "annotation",
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Gemini_NL_P3",
+     "enrichr_n_terms": 10,
+     "min_cells": 25,
+     "module_umap_label_hubs": 5,
+     "enrichr_max_genes": 100,
+     "max_shared": 15,
+     "module_score_method": "UCell",
+     "reduction": "harmony"
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": false,
+    "error": null
+   }
+  },
+  {
+   "msg": 6727,
+   "id": "call_5564912335836434647",
+   "t": 1798048713,
+   "name": "hdwgcnaapp__save_hdwgcna_results",
+   "args": {
+    "request": {
+     "enrichr_n_terms": 10,
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Gemini_NL_P3",
+     "gene_select": "fraction",
+     "module_umap_label_hubs": 5,
+     "metacell_k": 25,
+     "enrichr_dbs": [
+      "GO_Biological_Process_2021",
+      "GO_Cellular_Component_2021",
+      "GO_Molecular_Function_2021",
+      "WikiPathways_2019_Mouse",
+      "KEGG_2019_Mouse"
+     ],
+     "fraction": 0.05,
+     "min_module_size": 50,
+     "target_metacells": 100,
+     "n_other": 5,
+     "min_cells": 25,
+     "state_rds_path": "/Users/USER/MCP_apps/goose_rerun/workspace/Gemini_NL_P3/analyzed_hdwgcna_seurat.rds",
+     "umap_reduction": "neuron_umap",
+     "r2_threshold": 0.8,
+     "condition_column": "Group",
+     "max_shared": 15,
+     "slot": "data",
+     "soft_power": 7,
+     "annotation_column": "cell_type",
+     "edge_prop": 0.75,
+     "network_type": "signed",
+     "group_name": "MHb-Neuron",
+     "merge_cut_height": 0.2,
+     "module_score_n_genes": 25,
+     "sample_column": "Sample",
+     "ident_group": "annotation",
+     "group_by": [
+      "Sample",
+      "Group",
+      "cell_type",
+      "annotation"
+     ],
+     "module_umap_edge_prop": 0.05,
+     "confirmed": true,
+     "enrichr_max_genes": 100,
+     "n_hubs": 10,
+     "reduction": "harmony",
+     "tom_type": "signed",
+     "cor_type": "pearson",
+     "assay": "RNA",
+     "module_score_method": "UCell"
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": false,
+    "error": null
+   }
+  }
+ ],
+ "n_tool_calls": 42,
+ "n_tool_errors": 0,
+ "followups": [
+  {
+   "t": "2026-12-23T17:36:46.344Z",
+   "ev": "send",
+   "stage": 2,
+   "kind": "followup_params"
+  },
+  {
+   "t": "2026-12-23T17:40:17.787Z",
+   "ev": "send",
+   "stage": 3,
+   "kind": "followup_continue"
+  },
+  {
+   "t": "2026-12-23T17:46:04.106Z",
+   "ev": "send",
+   "stage": 4,
+   "kind": "followup_continue"
+  },
+  {
+   "t": "2026-12-23T17:55:47.941Z",
+   "ev": "send",
+   "stage": 5,
+   "kind": "followup_continue"
+  }
+ ],
+ "started": "2026-12-23T17:35:44.744Z",
+ "ended": "2026-12-23T17:59:30.676Z",
+ "last_event": "done",
+ "versions": {
+  "goose": "1.52.0",
+  "docker": "28.3.2",
+  "app_image": "sha256:d9f82b388a76f33b1bed94f9e6b102dcbfeb25052ca8c30db03f83ee7f60e2fa",
+  "baseline_image": "sha256:7bcfde60cec90d67abaee2350f34959fc3661a45e1bdb599f02c06f80d8eb9de"
+ },
+ "stages": {
+  "0": {
+   "start": 1798047344.744,
+   "end": 1798047355.878,
+   "minutes": 0.2,
+   "requests": 1,
+   "total_tokens": 25475,
+   "cost": 0.0392325
+  },
+  "1": {
+   "start": 1798047355.878,
+   "end": 1798047387.136,
+   "minutes": 0.5,
+   "requests": 2,
+   "total_tokens": 58905,
+   "cost": 0.0741369
+  },
+  "2": {
+   "start": 1798047387.137,
+   "end": 1798047600.591,
+   "minutes": 3.6,
+   "requests": 6,
+   "total_tokens": 214079,
+   "cost": 0.085275225
+  },
+  "3": {
+   "start": 1798047600.592,
+   "end": 1798047936.815,
+   "minutes": 5.6,
+   "requests": 6,
+   "total_tokens": 241015,
+   "cost": 0.07463152499999999
+  },
+  "4": {
+   "start": 1798047936.815,
+   "end": 1798048345.546,
+   "minutes": 6.8,
+   "requests": 13,
+   "total_tokens": 616441,
+   "cost": 0.18200625
+  },
+  "5": {
+   "start": 1798048345.547,
+   "end": 1798048770.676,
+   "minutes": 7.1,
+   "requests": 24,
+   "total_tokens": 1724860,
+   "cost": 0.39631905000000006
+  }
+ }
+}

@@ -1,0 +1,55 @@
+  ..Excluding 99 genes from the calculation due to too many missing samples or zero variance.
+pickSoftThreshold: will use block size 4376.
+ pickSoftThreshold: calculating connectivity for given powers...
+   ..working on genes 1 through 4376 of 10222
+   ..working on genes 4377 through 8752 of 10222
+   ..working on genes 8753 through 10222 of 10222
+   Power SFT.R.sq slope truncated.R.sq  mean.k. median.k.  max.k.
+1      1   0.2520  7.23          0.937 5250.000  5.27e+03 5900.00
+2      2   0.0586 -1.80          0.972 2760.000  2.75e+03 3630.00
+3      3   0.5990 -4.65          0.969 1490.000  1.45e+03 2340.00
+4      4   0.7920 -4.75          0.969  819.000  7.77e+02 1570.00
+5      5   0.8640 -4.27          0.974  461.000  4.22e+02 1090.00
+6      6   0.8910 -3.81          0.977  265.000  2.33e+02  776.00
+7      7   0.9100 -3.43          0.981  155.000  1.31e+02  566.00
+8      8   0.9230 -3.14          0.984   93.300  7.49e+01  422.00
+9      9   0.9210 -2.94          0.982   57.200  4.35e+01  320.00
+10    10   0.9230 -2.75          0.983   35.900  2.54e+01  246.00
+11    12   0.9190 -2.49          0.983   15.000  8.98e+00  153.00
+12    14   0.9280 -2.28          0.990    6.870  3.32e+00   99.30
+13    16   0.9240 -2.13          0.990    3.400  1.27e+00   67.00
+14    18   0.9300 -1.99          0.994    1.820  4.99e-01   46.70
+15    20   0.9330 -1.90          0.998    1.040  2.04e-01   33.40
+16    22   0.9320 -1.81          0.996    0.629  8.41e-02   24.50
+17    24   0.9300 -1.75          0.993    0.401  3.56e-02   18.30
+18    26   0.9160 -1.71          0.985    0.268  1.54e-02   13.90
+19    28   0.9170 -1.66          0.988    0.186  6.69e-03   10.70
+20    30   0.9290 -1.56          0.977    0.134  3.00e-03    8.32
+  Power   SFT.R.sq     slope truncated.R.sq   mean.k. median.k.   max.k.
+1     1 0.25220281  7.228240      0.9370086 5250.5241 5265.9206 5898.333
+2     2 0.05863362 -1.797185      0.9722784 2763.4121 2748.4734 3631.021
+3     3 0.59925557 -4.651445      0.9688634 1487.9972 1452.9317 2344.989
+4     4 0.79239811 -4.749779      0.9687734  819.0812  777.2351 1573.637
+5     5 0.86351069 -4.270515      0.9743335  460.7308  421.7583 1090.336
+6     6 0.89082153 -3.814888      0.9770704  264.7895  232.6273  776.416
+
+There were 11 warnings (use warnings() to see them)
+Warning messages:
+1: executing %dopar% sequentially: no parallel backend registered 
+2: In (function (x, y = NULL, robustX = TRUE, robustY = TRUE, use = "all.obs",  :
+  bicor: zero MAD in variable 'x'. Pearson correlation was used for individual columns with zero (or missing) MAD.
+3: In (function (x, y = NULL, robustX = TRUE, robustY = TRUE, use = "all.obs",  :
+  bicor: zero MAD in variable 'y'. Pearson correlation was used for individual columns with zero (or missing) MAD.
+4: In (function (x, y = NULL, robustX = TRUE, robustY = TRUE, use = "all.obs",  :
+  bicor: zero MAD in variable 'x'. Pearson correlation was used for individual columns with zero (or missing) MAD.
+5: In (function (x, y = NULL, robustX = TRUE, robustY = TRUE, use = "all.obs",  :
+  bicor: zero MAD in variable 'y'. Pearson correlation was used for individual columns with zero (or missing) MAD.
+6: In (function (x, y = NULL, robustX = TRUE, robustY = TRUE, use = "all.obs",  :
+  bicor: zero MAD in variable 'x'. Pearson correlation was used for individual columns with zero (or missing) MAD.
+7: In (function (x, y = NULL, robustX = TRUE, robustY = TRUE, use = "all.obs",  :
+  bicor: zero MAD in variable 'y'. Pearson correlation was used for individual columns with zero (or missing) MAD.
+Warning message:
+The `size` argument of `element_rect()` is deprecated as of ggplot2 3.4.0.
+ℹ Please use the `linewidth` argument instead.
+ℹ The deprecated feature was likely used in the hdWGCNA package.
+  Please report the issue to the authors. 

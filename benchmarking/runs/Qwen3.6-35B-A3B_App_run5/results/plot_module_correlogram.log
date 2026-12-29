@@ -1,0 +1,7 @@
+null device 
+          1 
+
+There were 11 warnings (use warnings() to see them)
+Warning message:
+In pNew > sig.level :
+  longer object length is not a multiple of shorter object length

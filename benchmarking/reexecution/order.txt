@@ -1,0 +1,17 @@
+setup_environment
+prepare_data
+setup_metacells
+test_soft_powers
+select_soft_power
+construct_network
+module_connectivity
+export_modules
+export_hub_genes
+plot_kmes
+plot_module_activity_umap
+plot_module_correlogram
+compute_module_scores
+plot_hub_gene_network
+plot_gene_network_umap
+enrichment_analysis
+save_results

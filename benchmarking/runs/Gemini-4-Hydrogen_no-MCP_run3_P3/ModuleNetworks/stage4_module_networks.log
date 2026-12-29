@@ -1,0 +1,40 @@
+There were 11 warnings (use warnings() to see them)
+Non-grey modules to plot sequentially: brown, turquoise, yellow, black, blue, red, green, magenta, pink 
+
+[2026-12-23 23:02:23.797605] Starting ModuleNetworkPlot for module: brown...
+Writing output files to /output/ModuleNetworks[1] "brown"
+[2026-12-23 23:02:31.788022] Completed module brown -> PDF (/output/ModuleNetworks/brown.pdf) & PNG (/output/ModuleNetworks/brown.png)
+
+[2026-12-23 23:02:31.788211] Starting ModuleNetworkPlot for module: turquoise...
+Writing output files to /output/ModuleNetworks[1] "turquoise"
+[2026-12-23 23:02:38.530267] Completed module turquoise -> PDF (/output/ModuleNetworks/turquoise.pdf) & PNG (/output/ModuleNetworks/turquoise.png)
+
+[2026-12-23 23:02:38.530491] Starting ModuleNetworkPlot for module: yellow...
+Writing output files to /output/ModuleNetworks[1] "yellow"
+[2026-12-23 23:02:45.19715] Completed module yellow -> PDF (/output/ModuleNetworks/yellow.pdf) & PNG (/output/ModuleNetworks/yellow.png)
+
+[2026-12-23 23:02:45.197327] Starting ModuleNetworkPlot for module: black...
+Writing output files to /output/ModuleNetworks[1] "black"
+[2026-12-23 23:02:52.558338] Completed module black -> PDF (/output/ModuleNetworks/black.pdf) & PNG (/output/ModuleNetworks/black.png)
+
+[2026-12-23 23:02:52.558515] Starting ModuleNetworkPlot for module: blue...
+Writing output files to /output/ModuleNetworks[1] "blue"
+[2026-12-23 23:03:00.279697] Completed module blue -> PDF (/output/ModuleNetworks/blue.pdf) & PNG (/output/ModuleNetworks/blue.png)
+
+[2026-12-23 23:03:00.280681] Starting ModuleNetworkPlot for module: red...
+Writing output files to /output/ModuleNetworks[1] "red"
+[2026-12-23 23:03:08.160047] Completed module red -> PDF (/output/ModuleNetworks/red.pdf) & PNG (/output/ModuleNetworks/red.png)
+
+[2026-12-23 23:03:08.160963] Starting ModuleNetworkPlot for module: green...
+Writing output files to /output/ModuleNetworks[1] "green"
+[2026-12-23 23:03:15.795513] Completed module green -> PDF (/output/ModuleNetworks/green.pdf) & PNG (/output/ModuleNetworks/green.png)
+
+[2026-12-23 23:03:15.795688] Starting ModuleNetworkPlot for module: magenta...
+Writing output files to /output/ModuleNetworks[1] "magenta"
+[2026-12-23 23:03:23.674615] Completed module magenta -> PDF (/output/ModuleNetworks/magenta.pdf) & PNG (/output/ModuleNetworks/magenta.png)
+
+[2026-12-23 23:03:23.675431] Starting ModuleNetworkPlot for module: pink...
+Writing output files to /output/ModuleNetworks[1] "pink"
+[2026-12-23 23:03:31.44611] Completed module pink -> PDF (/output/ModuleNetworks/pink.pdf) & PNG (/output/ModuleNetworks/pink.png)
+
+All module network plots completed.

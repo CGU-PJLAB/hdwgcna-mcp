@@ -1,0 +1,21 @@
+Expression: LogNormalized RNA, all 1506 MHb-Neuron metacells pooled across samples and annotations.
+Genes: 10321 retained of 10321 after WGCNA goodGenes QC.
+Soft-power test: signed adjacency, Pearson correlation; tested 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30 
+Recommended power (lowest tested R² >= 0.8): 4 
+Recommended power R²: 0.8030808 
+Construction power: 7  | scale-free fit R²: 0.829169 
+Network: signed, Pearson, signed TOM, minimum module size 50, merge cut height 0.2.
+Modules: 9  | unassigned genes: 4535 
+    module n_genes assigned
+ turquoise    3635     TRUE
+      blue     589     TRUE
+     brown     404     TRUE
+    yellow     347     TRUE
+     green     254     TRUE
+       red     226     TRUE
+     black     118     TRUE
+      pink     109     TRUE
+   magenta     104     TRUE
+      grey    4535    FALSE
+Checkpoint references the external TOM under its container path. The standalone network RDS records the TOM path relative to this stage directory.
+Stopped after network construction; no downstream module analysis was performed.

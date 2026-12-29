@@ -1,0 +1,40 @@
+Loading Seurat object from /output/seurat_obj_hdWGCNA_modules.rds...
+Detected non-grey modules (9): brown, turquoise, yellow, black, blue, red, green, magenta, pink
+
+[00:15:21] Starting ModuleNetworkPlot for module 'brown' (n_inner=10, n_outer=15)...
+Writing output files to /output/module_networks[1] "brown"
+[00:15:28] Finished module 'brown': /output/module_networks/brown.pdf (13032 bytes), /output/module_networks/brown.png (1012090 bytes)
+
+[00:15:28] Starting ModuleNetworkPlot for module 'turquoise' (n_inner=10, n_outer=15)...
+Writing output files to /output/module_networks[1] "turquoise"
+[00:15:34] Finished module 'turquoise': /output/module_networks/turquoise.pdf (11136 bytes), /output/module_networks/turquoise.png (922964 bytes)
+
+[00:15:34] Starting ModuleNetworkPlot for module 'yellow' (n_inner=10, n_outer=15)...
+Writing output files to /output/module_networks[1] "yellow"
+[00:15:40] Finished module 'yellow': /output/module_networks/yellow.pdf (13267 bytes), /output/module_networks/yellow.png (722001 bytes)
+
+[00:15:40] Starting ModuleNetworkPlot for module 'black' (n_inner=10, n_outer=15)...
+Writing output files to /output/module_networks[1] "black"
+[00:15:46] Finished module 'black': /output/module_networks/black.pdf (13582 bytes), /output/module_networks/black.png (942286 bytes)
+
+[00:15:46] Starting ModuleNetworkPlot for module 'blue' (n_inner=10, n_outer=15)...
+Writing output files to /output/module_networks[1] "blue"
+[00:15:52] Finished module 'blue': /output/module_networks/blue.pdf (12902 bytes), /output/module_networks/blue.png (893697 bytes)
+
+[00:15:52] Starting ModuleNetworkPlot for module 'red' (n_inner=10, n_outer=15)...
+Writing output files to /output/module_networks[1] "red"
+[00:15:58] Finished module 'red': /output/module_networks/red.pdf (13147 bytes), /output/module_networks/red.png (861164 bytes)
+
+[00:15:58] Starting ModuleNetworkPlot for module 'green' (n_inner=10, n_outer=15)...
+Writing output files to /output/module_networks[1] "green"
+[00:16:04] Finished module 'green': /output/module_networks/green.pdf (13035 bytes), /output/module_networks/green.png (908100 bytes)
+
+[00:16:04] Starting ModuleNetworkPlot for module 'magenta' (n_inner=10, n_outer=15)...
+Writing output files to /output/module_networks[1] "magenta"
+[00:16:10] Finished module 'magenta': /output/module_networks/magenta.pdf (12951 bytes), /output/module_networks/magenta.png (712730 bytes)
+
+[00:16:10] Starting ModuleNetworkPlot for module 'pink' (n_inner=10, n_outer=15)...
+Writing output files to /output/module_networks[1] "pink"
+[00:16:16] Finished module 'pink': /output/module_networks/pink.pdf (13492 bytes), /output/module_networks/pink.png (724004 bytes)
+
+All per-module network plots completed sequentially.

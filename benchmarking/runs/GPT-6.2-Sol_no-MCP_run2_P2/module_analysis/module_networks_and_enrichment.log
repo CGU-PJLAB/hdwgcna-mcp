@@ -1,0 +1,30 @@
+There were 11 warnings (use warnings() to see them)
+Starting module plot: brown
+Completed module plot: brown
+Starting module plot: turquoise
+Completed module plot: turquoise
+Starting module plot: yellow
+Completed module plot: yellow
+Starting module plot: black
+Completed module plot: black
+Starting module plot: blue
+Completed module plot: blue
+Starting module plot: green
+Completed module plot: green
+Starting module plot: red
+Completed module plot: red
+Starting module plot: pink
+Completed module plot: pink
+Starting module plot: magenta
+Completed module plot: magenta
+There were 18 warnings (use warnings() to see them)
+            used   (Mb) gc trigger   (Mb)   max used   (Mb)
+Ncells  10560907  564.1   17107484  913.7   17107484  913.7
+Vcells 386495034 2948.8 1038488292 7923.1 1025126345 7821.1
+All module networks complete; beginning functional enrichment
+Loading GO_Biological_Process_2021
+Loading GO_Cellular_Component_2021
+Loading GO_Molecular_Function_2021
+Loading WikiPathways_2019_Mouse
+Error: all(lengths(lines) >= 3L) is not TRUE
+Execution halted

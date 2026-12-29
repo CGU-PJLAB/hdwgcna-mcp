@@ -1,0 +1,8 @@
+Cells: 7498 MHb-Neuron cells from 11 samples.
+Modules: 9; grey genes retain their original unassigned status.
+Eigengenes: RNA data, first module PC; Harmony adjusted by Sample. Original Harmony and neuron_umap cell reductions retained.
+Connectivity: Pearson kME to sample-adjusted eigengenes, no reassignment. Within-module degree: sum of non-self signed TOM weights.
+UCell: top 25 genes per module by kME, maxRank 1500.
+Hub-gene network: 72 nodes, 1917 of 2556 unique positive-weight edges shown.
+Gene-network UMAP: 5786 nodes, 90 hubs, 45 labels and 25832 of 516645 eligible unique positive-weight edges shown.
+Finished after these calculations and visualizations.

@@ -1,0 +1,2 @@
+"assay","n_genes_features","n_cells","layers_or_slots"
+"RNA",32285,7498,"counts, data, scale.data"

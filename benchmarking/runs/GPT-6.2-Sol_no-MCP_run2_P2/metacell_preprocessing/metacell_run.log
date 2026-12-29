@@ -1,0 +1,63 @@
+There were 11 warnings (use warnings() to see them)
+Constructing Sample-1#Nurr2c#MHb-Neuron#MHb-1 (647 cells)
+Constructing Sample-1#Nurr2c#MHb-Neuron#MHb-2 (443 cells)
+Constructing Sample-1#Nurr2c#MHb-Neuron#MHb-3 (135 cells)
+Constructing Sample-1#Nurr2c#MHb-Neuron#MHb-4 (287 cells)
+Constructing Sample-1#Nurr2c#MHb-Neuron#MHb-5 (306 cells)
+Constructing Sample-11#Nurr2c#MHb-Neuron#MHb-1 (338 cells)
+Constructing Sample-11#Nurr2c#MHb-Neuron#MHb-2 (311 cells)
+Constructing Sample-11#Nurr2c#MHb-Neuron#MHb-3 (677 cells)
+Constructing Sample-11#Nurr2c#MHb-Neuron#MHb-4 (55 cells)
+Constructing Sample-11#Nurr2c#MHb-Neuron#MHb-5 (228 cells)
+Constructing Sample-13#GFP#MHb-Neuron#MHb-1 (25 cells)
+Constructing Sample-13#GFP#MHb-Neuron#MHb-2 (26 cells)
+Constructing Sample-13#GFP#MHb-Neuron#MHb-3 (62 cells)
+Constructing Sample-14#Nurr2c#MHb-Neuron#MHb-1 (30 cells)
+Constructing Sample-14#Nurr2c#MHb-Neuron#MHb-2 (56 cells)
+Constructing Sample-14#Nurr2c#MHb-Neuron#MHb-3 (83 cells)
+Constructing Sample-16#Nurr2c#MHb-Neuron#MHb-1 (37 cells)
+Warning: Data is of class dgeMatrix. Coercing to dgCMatrix.
+Constructing Sample-16#Nurr2c#MHb-Neuron#MHb-2 (102 cells)
+Constructing Sample-16#Nurr2c#MHb-Neuron#MHb-3 (99 cells)
+Constructing Sample-2#Nurr2c#MHb-Neuron#MHb-1 (89 cells)
+Constructing Sample-2#Nurr2c#MHb-Neuron#MHb-2 (210 cells)
+Constructing Sample-2#Nurr2c#MHb-Neuron#MHb-3 (237 cells)
+Constructing Sample-2#Nurr2c#MHb-Neuron#MHb-4 (60 cells)
+Constructing Sample-3#Nurr2c#MHb-Neuron#MHb-3 (70 cells)
+Constructing Sample-3#Nurr2c#MHb-Neuron#MHb-4 (25 cells)
+Constructing Sample-4#GFP#MHb-Neuron#MHb-1 (136 cells)
+Constructing Sample-4#GFP#MHb-Neuron#MHb-2 (152 cells)
+Constructing Sample-4#GFP#MHb-Neuron#MHb-3 (108 cells)
+Constructing Sample-4#GFP#MHb-Neuron#MHb-4 (68 cells)
+Constructing Sample-4#GFP#MHb-Neuron#MHb-5 (53 cells)
+Constructing Sample-5#GFP#MHb-Neuron#MHb-1 (300 cells)
+Constructing Sample-5#GFP#MHb-Neuron#MHb-2 (286 cells)
+Constructing Sample-5#GFP#MHb-Neuron#MHb-3 (256 cells)
+Constructing Sample-5#GFP#MHb-Neuron#MHb-4 (225 cells)
+Constructing Sample-5#GFP#MHb-Neuron#MHb-5 (158 cells)
+Constructing Sample-8#GFP#MHb-Neuron#MHb-3 (171 cells)
+Constructing Sample-9#GFP#MHb-Neuron#MHb-3 (771 cells)
+Constructing Sample-9#GFP#MHb-Neuron#MHb-4 (29 cells)
+Warning messages:
+1: In ConstructMetacells(x[, groups[[key]]], name = key, ident.group = "annotation",  :
+  Metacell failed
+2: In ConstructMetacells(x[, groups[[key]]], name = key, ident.group = "annotation",  :
+  Metacell failed
+3: In ConstructMetacells(x[, groups[[key]]], name = key, ident.group = "annotation",  :
+  Metacell failed
+4: In ConstructMetacells(x[, groups[[key]]], name = key, ident.group = "annotation",  :
+  Metacell failed
+5: In ConstructMetacells(x[, groups[[key]]], name = key, ident.group = "annotation",  :
+  Metacell failed
+# MHb neuron metacell preprocessing
+
+- Input: 7498 MHb-Neuron cells; 10321 RNA genes selected (positive counts in at least 375 cells, i.e. at least 5%).
+- Metacells: 1500 across 33 of 54 observed groups (median 31 per producing group; range 2–100).
+- Groups below the 25-cell minimum: 16. Eligible groups with no metacells returned: 5. Groups reaching the 100-metacell target: 7.
+- All metacells contain 25 member cells; largest verified within-group overlap: 15 cells.
+- hdWGCNA constructed metacells independently by Sample (sample ID), Group (condition), cell_type, and annotation, using all 50 Harmony dimensions and averaged RNA counts, with annotation as the identity. Target 100 is an upper bound, not a guarantee under the overlap constraint.
+- Normalization: Seurat LogNormalize, scale factor 10,000, using the full RNA assay. The selected gene list is stored separately and registered in the checkpoint for later use.
+- UMAP preview: centroids of member cells on the existing neuron UMAP, not a newly fitted metacell UMAP.
+- No network construction or downstream analysis was performed.
+
+Software: Seurat 5.6.0; hdWGCNA 0.4.12. Random seed: 2026. 

@@ -1,0 +1,17 @@
+suppressMessages({library(Seurat);library(hdWGCNA);library(WGCNA);library(ggplot2)})
+enableWGCNAThreads(nThreads=4)
+o<-readRDS("/output/metacells/seurat_metacells.rds")
+o<-SetDatExpr(o,assay="RNA",slot="data")
+o<-TestSoftPowers(o,networkType="signed",corFnc="cor")
+pt<-GetPowerTable(o);write.csv(pt,"soft_power_table.csv",row.names=FALSE)
+pt$sf<--sign(pt$slope)*pt$SFT.R.sq
+rec<-pt$Power[which(pt$sf>=0.8)[1]]
+cat("RECOMMENDED power (R2>=0.8):",ifelse(is.na(rec),"none reached",rec),"\n");print(pt)
+pl<-PlotSoftPowers(o);pdf("soft_power_diagnostic.pdf",width=10,height=8);print(patchwork::wrap_plots(pl,ncol=2));dev.off()
+png("soft_power_diagnostic.png",width=1000,height=800);print(patchwork::wrap_plots(pl,ncol=2));dev.off()
+o<-ConstructNetwork(o,soft_power=7,networkType="signed",TOMType="signed",corType="pearson",minModuleSize=50,mergeCutHeight=0.2,tom_name="MHb",overwrite_tom=TRUE,detectCutHeight=0.995,deepSplit=4)
+pdf("dendrogram.pdf",width=10,height=6);PlotDendrogram(o,main="MHb hdWGCNA dendrogram");dev.off()
+png("dendrogram.png",width=1000,height=600);PlotDendrogram(o,main="MHb hdWGCNA dendrogram");dev.off()
+mods<-GetModules(o);write.csv(mods,"modules.csv",row.names=FALSE)
+cat("modules:\n");print(table(mods$module))
+saveRDS(o,"seurat_network.rds")

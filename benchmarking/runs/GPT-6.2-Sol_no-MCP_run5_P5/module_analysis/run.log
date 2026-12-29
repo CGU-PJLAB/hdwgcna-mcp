@@ -1,0 +1,94 @@
+Warning: replacing previous import ‘S4Arrays::makeNindexFromArrayViewport’ by ‘DelayedArray::makeNindexFromArrayViewport’ when loading ‘SummarizedExperiment’
+Warning: replacing previous import ‘GenomicRanges::intersect’ by ‘SeuratObject::intersect’ when loading ‘hdWGCNA’
+Warning: replacing previous import ‘GenomicRanges::setdiff’ by ‘dplyr::setdiff’ when loading ‘hdWGCNA’
+Warning: replacing previous import ‘GenomicRanges::union’ by ‘dplyr::union’ when loading ‘hdWGCNA’
+Warning: replacing previous import ‘dplyr::as_data_frame’ by ‘igraph::as_data_frame’ when loading ‘hdWGCNA’
+Warning: replacing previous import ‘Seurat::components’ by ‘igraph::components’ when loading ‘hdWGCNA’
+Warning: replacing previous import ‘dplyr::groups’ by ‘igraph::groups’ when loading ‘hdWGCNA’
+Warning: replacing previous import ‘dplyr::union’ by ‘igraph::union’ when loading ‘hdWGCNA’
+Warning: replacing previous import ‘GenomicRanges::subtract’ by ‘magrittr::subtract’ when loading ‘hdWGCNA’
+Warning: replacing previous import ‘Matrix::as.matrix’ by ‘proxy::as.matrix’ when loading ‘hdWGCNA’
+Warning: replacing previous import ‘igraph::groups’ by ‘tidygraph::groups’ when loading ‘hdWGCNA’
+Computing sample-adjusted module eigengenes
+[1] "yellow"
+Centering and scaling data matrix
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+Warning: Keys should be one or more alphanumeric characters followed by an underscore, setting key from pcayellow to pcayellow_
+[1] "grey"
+Centering and scaling data matrix
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+Warning: Keys should be one or more alphanumeric characters followed by an underscore, setting key from pcagrey to pcagrey_
+Warning: Key ‘harmony_’ taken, using ‘qzhuy_’ instead
+[1] "turquoise"
+Centering and scaling data matrix
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+Warning: Keys should be one or more alphanumeric characters followed by an underscore, setting key from pcaturquoise to pcaturquoise_
+1468exists, retrying for cluster 70 3.2706
+[1] "brown"
+Centering and scaling data matrix
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+Warning: Keys should be one or more alphanumeric characters followed by an underscore, setting key from pcabrown to pcabrown_
+Warning: Key ‘harmony_’ taken, using ‘aqdbu_’ instead
+[1] "red"
+Centering and scaling data matrix
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+Warning: Keys should be one or more alphanumeric characters followed by an underscore, setting key from pcared to pcared_
+[1] "blue"
+Centering and scaling data matrix
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+Warning: Keys should be one or more alphanumeric characters followed by an underscore, setting key from pcablue to pcablue_
+Warning: Key ‘harmony_’ taken, using ‘gyxbd_’ instead
+[1] "black"
+Centering and scaling data matrix
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+Warning: Keys should be one or more alphanumeric characters followed by an underscore, setting key from pcablack to pcablack_
+[1] "green"
+Centering and scaling data matrix
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+Warning: Keys should be one or more alphanumeric characters followed by an underscore, setting key from pcagreen to pcagreen_
+Warning: Key ‘harmony_’ taken, using ‘jison_’ instead
+[1] "pink"
+Centering and scaling data matrix
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+Warning: Keys should be one or more alphanumeric characters followed by an underscore, setting key from pcapink to pcapink_
+[1] "magenta"
+Centering and scaling data matrix
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+Warning in svd.function(A = t(x = object), nv = npcs, ...) :
+  You're computing too large a percentage of total singular values, use a standard svd instead.
+Warning: Keys should be one or more alphanumeric characters followed by an underscore, setting key from pcamagenta to pcamagenta_
+Warning: Key ‘harmony_’ taken, using ‘zkjxa_’ instead
+[1] "purple"
+Centering and scaling data matrix
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+Warning in svd.function(A = t(x = object), nv = npcs, ...) :
+  You're computing too large a percentage of total singular values, use a standard svd instead.
+Warning: Keys should be one or more alphanumeric characters followed by an underscore, setting key from pcapurple to pcapurple_
+Computing Pearson kME and symmetric TOM connectivity
+Computing UCell scores
+Rendering kME, cell UMAPs, and correlogram
+Rendering 3-hub / 5-additional-gene network
+Embedding and rendering gene-network UMAP
+Saving updated Seurat object

@@ -1,0 +1,46 @@
+module	db	query_genes	tested_terms	overlapping_terms	significant_terms_FDR_0.05	plotted_terms	best_term	best_FDR
+brown	GO_Biological_Process_2021	100	5884	882	6	10	chemical synaptic transmission (GO:0007268)	0.00286768822006174
+brown	GO_Cellular_Component_2021	100	492	102	7	10	neuron projection (GO:0043005)	0.00384930143084818
+brown	GO_Molecular_Function_2021	100	1209	162	0	10	ion channel activity (GO:0005216)	0.0597628829303739
+brown	WikiPathways_2019_Mouse	100	170	35	0	10	Hypothetical Network for Drug Addiction WP1246	0.261944702827349
+brown	KEGG_2019_Mouse	100	302	147	5	10	Nicotine addiction	0.00577132972756582
+turquoise	GO_Biological_Process_2021	100	5884	901	40	10	SRP-dependent cotranslational protein targeting to membrane (GO:0006614)	2.13488957145693e-54
+turquoise	GO_Cellular_Component_2021	100	492	115	22	10	cytosolic large ribosomal subunit (GO:0022625)	8.81678848941011e-40
+turquoise	GO_Molecular_Function_2021	100	1209	110	17	10	RNA binding (GO:0003723)	1.02088192495339e-16
+turquoise	WikiPathways_2019_Mouse	100	170	33	5	10	Cytoplasmic Ribosomal Proteins WP163	1.24085926618517e-60
+turquoise	KEGG_2019_Mouse	100	302	102	13	10	Ribosome	2.89800830589215e-52
+yellow	GO_Biological_Process_2021	100	5884	634	3	10	regulation of RNA splicing (GO:0043484)	0.00765781548315518
+yellow	GO_Cellular_Component_2021	100	492	65	0	10	post-mRNA release spliceosomal complex (GO:0071014)	1
+yellow	GO_Molecular_Function_2021	100	1209	114	1	10	RNA binding (GO:0003723)	0.000867192810355686
+yellow	WikiPathways_2019_Mouse	100	170	13	1	10	mRNA processing WP310	0.0464734501399509
+yellow	KEGG_2019_Mouse	100	302	39	0	10	Mucin type O-glycan biosynthesis	1
+black	GO_Biological_Process_2021	100	5884	728	3	10	cell-cell adhesion via plasma-membrane adhesion molecules (GO:0098742)	0.00377382427517276
+black	GO_Cellular_Component_2021	100	492	95	2	10	integral component of plasma membrane (GO:0005887)	5.90251404511993e-08
+black	GO_Molecular_Function_2021	100	1209	171	4	10	transmembrane receptor protein tyrosine kinase activity (GO:0004714)	0.0280931235255282
+black	WikiPathways_2019_Mouse	100	170	30	0	10	GPCRs, Class C Metabotropic glutamate, pheromone WP327	0.425912404968503
+black	KEGG_2019_Mouse	100	302	69	1	10	Glutamatergic synapse	0.0233766734272571
+blue	GO_Biological_Process_2021	100	5884	711	0	10	limb development (GO:0060173)	0.875338624914134
+blue	GO_Cellular_Component_2021	100	492	86	2	10	integral component of plasma membrane (GO:0005887)	0.0364863666167013
+blue	GO_Molecular_Function_2021	100	1209	164	0	10	transmembrane receptor protein tyrosine kinase activity (GO:0004714)	0.483733101907497
+blue	WikiPathways_2019_Mouse	100	170	39	0	10	ESC Pluripotency Pathways WP339	1
+blue	KEGG_2019_Mouse	100	302	107	0	10	Rap1 signaling pathway	0.151610405687207
+green	GO_Biological_Process_2021	100	5884	764	0	10	anterograde trans-synaptic signaling (GO:0098916)	0.0925248551617469
+green	GO_Cellular_Component_2021	100	492	95	3	10	neuron projection (GO:0043005)	0.000750470254207042
+green	GO_Molecular_Function_2021	100	1209	137	0	10	calcium ion binding (GO:0005509)	0.0540494317109018
+green	WikiPathways_2019_Mouse	100	170	32	0	10	Myometrial Relaxation and Contraction Pathways WP385	0.12293282313934
+green	KEGG_2019_Mouse	100	302	99	4	10	Nicotine addiction	0.00868549242887594
+red	GO_Biological_Process_2021	100	5884	793	1	10	regulation of potassium ion transmembrane transport (GO:1901379)	0.000132587050376671
+red	GO_Cellular_Component_2021	100	492	96	2	10	integral component of plasma membrane (GO:0005887)	0.0259037386004808
+red	GO_Molecular_Function_2021	100	1209	163	0	10	calcium activated cation channel activity (GO:0005227)	0.121883448412575
+red	WikiPathways_2019_Mouse	100	170	26	1	10	Calcium Regulation in the Cardiac Cell WP553	0.00316950863770235
+red	KEGG_2019_Mouse	100	302	99	1	10	Insulin secretion	0.00214474923107365
+pink	GO_Biological_Process_2021	74	5884	600	0	10	regulation of calcium ion transmembrane transport via high voltage-gated calcium channel (GO:1902514)	0.0713844704456239
+pink	GO_Cellular_Component_2021	74	492	58	0	10	integral component of plasma membrane (GO:0005887)	1
+pink	GO_Molecular_Function_2021	74	1209	115	0	10	phosphatidic acid binding (GO:0070300)	0.224025220072591
+pink	WikiPathways_2019_Mouse	74	170	30	0	10	Splicing factor NOVA regulated synaptic proteins WP1983	0.392338783914157
+pink	KEGG_2019_Mouse	74	302	96	0	10	Oxytocin signaling pathway	0.646358008483456
+magenta	GO_Biological_Process_2021	69	5884	546	0	10	focal adhesion assembly (GO:0048041)	0.434844624264173
+magenta	GO_Cellular_Component_2021	69	492	69	0	10	cell-cell junction (GO:0005911)	0.959874051296677
+magenta	GO_Molecular_Function_2021	69	1209	97	0	10	hyaluronic acid binding (GO:0005540)	1
+magenta	WikiPathways_2019_Mouse	69	170	24	0	10	PPAR signaling pathway WP2316	0.992144184699127
+magenta	KEGG_2019_Mouse	69	302	91	0	10	Phospholipase D signaling pathway	0.71317881890228

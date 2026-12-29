@@ -1,0 +1,40 @@
+There were 11 warnings (use warnings() to see them)
+Selecting by kME_brown
+Selecting by kME_turquoise
+Selecting by kME_yellow
+Selecting by kME_black
+Selecting by kME_blue
+Selecting by kME_red
+Selecting by kME_green
+Selecting by kME_magenta
+Selecting by kME_pink
+[1] "hub labels"
+ [1] "Cntnap2"       "Erc2"          "Nrg3"          "Robo1"        
+ [5] "Trpm3"         "Chchd2"        "Cox4i1"        "Ppia"         
+ [9] "Ubb"           "Cox8a"         "Zranb2"        "Gsdme"        
+[13] "Arglu1"        "Rbm4b"         "AC149090.1"    "Vav3"         
+[17] "Slc35f3"       "Nkain2"        "Anks1b"        "Scube1"       
+[21] "Thsd7b"        "Gm26871"       "Col25a1"       "Slc8a1"       
+[25] "Prkg1"         "4930555F03Rik" "Gm45321"       "Gm45323"      
+[29] "Gm2516"        "C130073E24Rik" "Rapgef4"       "Rapgef4os1"   
+[33] "Slc24a2"       "Clec18a"       "Synpr"         "Kcnd2"        
+[37] "Fat3"          "Rgs6"          "Kcnma1"        "Lsamp"        
+[41] "Olfm3"         "Cdh8"          "Klhl29"        "Cadm2"        
+[45] "Dcc"          
+NULL
+ [1] "Cntnap2"       "Erc2"          "Nrg3"          "Robo1"        
+ [5] "Trpm3"         "Chchd2"        "Cox4i1"        "Ppia"         
+ [9] "Ubb"           "Cox8a"         "Zranb2"        "Gsdme"        
+[13] "Arglu1"        "Rbm4b"         "AC149090.1"    "Vav3"         
+[17] "Slc35f3"       "Nkain2"        "Anks1b"        "Scube1"       
+[21] "Thsd7b"        "Gm26871"       "Col25a1"       "Slc8a1"       
+[25] "Prkg1"         "4930555F03Rik" "Gm45321"       "Gm45323"      
+[29] "Gm2516"        "C130073E24Rik" "Rapgef4"       "Rapgef4os1"   
+[33] "Slc24a2"       "Clec18a"       "Synpr"         "Kcnd2"        
+[37] "Fat3"          "Rgs6"          "Kcnma1"        "Lsamp"        
+[41] "Olfm3"         "Cdh8"          "Klhl29"        "Cadm2"        
+[45] "Dcc"          
+[1] 520740      3
+[1] 2892    4
+null device 
+          1 

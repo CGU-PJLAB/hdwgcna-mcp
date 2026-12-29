@@ -1,0 +1,26 @@
+suppressMessages({library(Seurat);library(hdWGCNA);library(WGCNA);library(ggplot2)})
+o<-readRDS("/data/GSE208081_MHb_neuronmap.rds")
+o<-subset(o,subset=cell_type=="MHb-Neuron")
+cat("cells after subset:",ncol(o),"\n")
+o<-SetupForWGCNA(o,gene_select="fraction",fraction=0.05,wgcna_name="MHb")
+cat("genes selected:",length(GetWGCNAGenes(o)),"\n")
+o<-MetacellsByGroups(o,group.by=c("Sample","Group","cell_type","annotation"),ident.group="annotation",reduction="harmony",assay="RNA",k=25,max_shared=15,min_cells=25,target_metacells=100)
+o<-NormalizeMetacells(o)
+mo<-GetMetacellObject(o)
+cat("metacells:",ncol(mo),"genes:",nrow(mo),"\n")
+tab<-as.data.frame(table(mo$Sample,mo$Group,mo$cell_type,mo$annotation));tab<-tab[tab$Freq>0,]
+colnames(tab)<-c("Sample","Group","cell_type","annotation","n_metacells")
+write.csv(tab,"metacell_count_table.csv",row.names=FALSE);print(tab)
+print(table(mo$annotation))
+mo<-NormalizeData(mo)
+pdf("metacell_preview_plots.pdf",width=8,height=6)
+for(r in c("umap","harmony")) NULL
+p<-tryCatch({
+ m<-ScaleMetacells(o,features=GetWGCNAGenes(o));m<-RunPCAMetacells(m,features=GetWGCNAGenes(m));m<-RunHarmonyMetacells(m,group.by.vars="Sample");m<-RunUMAPMetacells(m,reduction="harmony",dims=1:15)
+ print(DimPlotMetacells(m,group.by="annotation")+ggtitle("Metacells by annotation"))
+ print(DimPlotMetacells(m,group.by="Group")+ggtitle("Metacells by Group"))
+ print(DimPlotMetacells(m,group.by="Sample")+ggtitle("Metacells by Sample"))
+ m},error=function(e){cat("plot error:",conditionMessage(e),"\n");NULL})
+dev.off()
+if(!is.null(p)){for(n in c("annotation","Group","Sample")) ggsave(paste0("metacell_umap_",n,".png"),DimPlotMetacells(p,group.by=n),width=7,height=6)}
+saveRDS(o,"seurat_metacells.rds")

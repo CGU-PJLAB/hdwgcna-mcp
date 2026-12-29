@@ -1,0 +1,8 @@
+Completed modules (9): black, blue, brown, green, magenta, pink, red, turquoise, yellow
+Grey excluded.
+Network panels: 9 PDFs and 9 PNGs (10 inner and 15 outer genes per module).
+Enrichment: 45 module-library comparisons, 72513 tested term rows, 118 rows with BH FDR < 0.05.
+One-sided hypergeometric overrepresentation using the exact Enrichr GMT libraries. The background for each library was the intersection of network genes and library genes (case-insensitive symbol matching); BH correction per module and library across all testable terms.
+Up to 100 genes per module ranked by own-module kME. Plots show up to 10 overlapping terms ranked by BH-adjusted p-value (including nonsignificant terms if needed).
+Enrichment figures: 9 module PDFs with five database pages each, plus 45 individual PNGs.
+Final Seurat object contains the enrichment table, coverage, input genes and module network plot data. Stopped after the requested outputs.

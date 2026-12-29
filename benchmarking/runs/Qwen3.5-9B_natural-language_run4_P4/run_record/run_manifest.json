@@ -1,0 +1,2563 @@
+{
+ "run": "Qwen9B_NL_P4",
+ "session_id": "20261223_23",
+ "provider": "custom_mac_studio_128g",
+ "model": {
+  "model_name": "Qwen3.5-9B-MLX-8bit",
+  "temperature": null,
+  "max_tokens": null,
+  "toolshim": false,
+  "toolshim_model": null,
+  "request_params": {
+   "thinking_effort": "medium"
+  }
+ },
+ "mode": "auto",
+ "working_dir": "/Users/USER/MCP_apps/goose_rerun/workspace",
+ "extensions": {
+  "enabled_extensions.v0": {
+   "extensions": [
+    {
+     "type": "stdio",
+     "name": "hdWGCNA app",
+     "description": "",
+     "cmd": "/Users/USER/MCP_apps/goose_rerun/scripts/launch_hdwgcna.sh",
+     "args": [],
+     "envs": {},
+     "env_keys": [],
+     "timeout": 1000,
+     "cwd": null,
+     "bundled": null
+    }
+   ]
+  }
+ },
+ "advertised_tools": [
+  "hdwgcnaapp__calculate_hdwgcna_module_connectivity",
+  "hdwgcnaapp__compute_hdwgcna_module_scores",
+  "hdwgcnaapp__construct_hdwgcna_network",
+  "hdwgcnaapp__create_hdwgcna_metacells",
+  "hdwgcnaapp__export_hdwgcna_hub_genes",
+  "hdwgcnaapp__export_hdwgcna_modules",
+  "hdwgcnaapp__generate_hdwgcna_module_network",
+  "hdwgcnaapp__generate_hdwgcna_report",
+  "hdwgcnaapp__get_hdwgcna_app_step_status",
+  "hdwgcnaapp__initialize_hdwgcna_environment",
+  "hdwgcnaapp__inspect_hdwgcna_tool",
+  "hdwgcnaapp__inspect_seurat_metadata",
+  "hdwgcnaapp__list_hdwgcna_app_enrichment_plots",
+  "hdwgcnaapp__list_hdwgcna_enrichr_databases",
+  "hdwgcnaapp__load_hdwgcna_app_saved_run",
+  "hdwgcnaapp__open_hdwgcna_app",
+  "hdwgcnaapp__plot_hdwgcna_gene_network_umap",
+  "hdwgcnaapp__plot_hdwgcna_hub_gene_network",
+  "hdwgcnaapp__plot_hdwgcna_kmes",
+  "hdwgcnaapp__plot_hdwgcna_module_activity_umap",
+  "hdwgcnaapp__plot_hdwgcna_module_correlogram",
+  "hdwgcnaapp__prepare_hdwgcna_data",
+  "hdwgcnaapp__read_hdwgcna_app_enrichment_plot",
+  "hdwgcnaapp__read_hdwgcna_app_plot",
+  "hdwgcnaapp__read_hdwgcna_module",
+  "hdwgcnaapp__run_hdwgcna_enrichment_analysis",
+  "hdwgcnaapp__save_hdwgcna_module_selection",
+  "hdwgcnaapp__save_hdwgcna_results",
+  "hdwgcnaapp__select_hdwgcna_soft_power",
+  "hdwgcnaapp__start_hdwgcna_app_step",
+  "hdwgcnaapp__test_hdwgcna_soft_powers",
+  "load_skill"
+ ],
+ "requests": 67,
+ "first_request_input": 29474,
+ "input": 4855150,
+ "output": 28387,
+ "total": 4883537,
+ "cache_read": 4699035,
+ "cost": 0,
+ "compactions": 0,
+ "tool_calls": [
+  {
+   "msg": 5502,
+   "id": "call_47046f16",
+   "t": 1798030296,
+   "name": "hdwgcnaapp__inspect_hdwgcna_tool",
+   "args": {},
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": false,
+    "error": null
+   }
+  },
+  {
+   "msg": 5502,
+   "id": "call_24ba0942",
+   "t": 1798030296,
+   "name": "hdwgcnaapp__list_hdwgcna_enrichr_databases",
+   "args": {},
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": false,
+    "error": null
+   }
+  },
+  {
+   "msg": 5507,
+   "id": "call_8086cf37",
+   "t": 1798030338,
+   "name": "hdwgcnaapp__inspect_seurat_metadata",
+   "args": {
+    "max_rows": "5",
+    "max_unique_values": "20",
+    "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Qwen9B_NL_P4/dataset_inspection",
+    "seurat_rds_path": "/Users/USER/MCP_apps/goose_rerun/workspace/GSE208081_MHb_neuronmap.rds"
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": true,
+    "error": null
+   }
+  },
+  {
+   "msg": 5509,
+   "id": "call_86768fc7",
+   "t": 1798030343,
+   "name": "hdwgcnaapp__inspect_seurat_metadata",
+   "args": {
+    "max_rows": "5",
+    "max_unique_values": "20",
+    "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Qwen9B_NL_P4/dataset_inspection",
+    "seurat_rds_path": "/Users/USER/MCP_apps/goose_rerun/workspace/GSE208081_MHb_neuronmap.rds",
+    "request": {
+     "max_rows": 5,
+     "max_unique_values": 20,
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Qwen9B_NL_P4/dataset_inspection"
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": true,
+    "error": null
+   }
+  },
+  {
+   "msg": 5511,
+   "id": "call_125ab9fb",
+   "t": 1798030349,
+   "name": "hdwgcnaapp__inspect_seurat_metadata",
+   "args": {
+    "request": {
+     "seurat_rds_path": "/Users/USER/MCP_apps/goose_rerun/workspace/GSE208081_MHb_neuronmap.rds",
+     "max_rows": 5,
+     "max_unique_values": 20,
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Qwen9B_NL_P4/dataset_inspection"
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": false,
+    "error": null
+   }
+  },
+  {
+   "msg": 5516,
+   "id": "call_5e4868b1",
+   "t": 1798030409,
+   "name": "hdwgcnaapp__create_hdwgcna_metacells",
+   "args": {
+    "annotation_column": "cell_type",
+    "assay": "RNA",
+    "confirmed": "True",
+    "fraction": "0.05",
+    "group_name": "MHb-Neuron",
+    "group_by": "[\"Sample\", \"Group\", \"cell_type\", \"annotation\"]",
+    "ident_group": "annotation",
+    "max_shared": "15",
+    "min_cells": "25",
+    "metacell_k": "25",
+    "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Qwen9B_NL_P4",
+    "reduction": "harmony",
+    "request": {}
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": true,
+    "error": null
+   }
+  },
+  {
+   "msg": 5518,
+   "id": "call_0c64f9f1",
+   "t": 1798030433,
+   "name": "hdwgcnaapp__create_hdwgcna_metacells",
+   "args": {
+    "request": {
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Qwen9B_NL_P4",
+     "group_name": "MHb-Neuron",
+     "assay": "RNA",
+     "reduction": "harmony",
+     "gene_select": "fraction",
+     "fraction": 0.05,
+     "metacell_k": 25,
+     "max_shared": 15,
+     "min_cells": 25,
+     "target_metacells": 100,
+     "group_by": [
+      "Sample",
+      "Group",
+      "cell_type",
+      "annotation"
+     ],
+     "ident_group": "annotation",
+     "annotation_column": "cell_type",
+     "n_threads": 10,
+     "wgcna_name": "WGCNA",
+     "plots_dir": "plots",
+     "sample_column": "orig.ident",
+     "condition_column": "condition",
+     "umap_reduction": "umap.cca",
+     "slot": "data",
+     "network_type": "signed",
+     "tom_type": "signed",
+     "cor_type": "pearson",
+     "soft_power": null,
+     "r2_threshold": 0.8,
+     "merge_cut_height": 0.25,
+     "n_hubs": 10,
+     "n_other": 5,
+     "edge_prop": 0.75,
+     "module_umap_edge_prop": 0.05,
+     "module_umap_label_hubs": 5,
+     "module_score_n_genes": 25,
+     "module_score_method": "UCell",
+     "enrichr_dbs": null,
+     "enrichr_max_genes": 100,
+     "enrichr_n_terms": 10,
+     "confirmed": true,
+     "state_rds_path": null
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": false,
+    "error": null
+   }
+  },
+  {
+   "msg": 5520,
+   "id": "call_8c59ef1a",
+   "t": 1798030443,
+   "name": "hdwgcnaapp__initialize_hdwgcna_environment",
+   "args": {
+    "request": {
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Qwen9B_NL_P4",
+     "group_name": "MHb-Neuron",
+     "n_threads": 10,
+     "wgcna_name": "WGCNA",
+     "plots_dir": "plots",
+     "sample_column": "orig.ident",
+     "annotation_column": "cell_type",
+     "condition_column": "condition",
+     "reduction": "harmony",
+     "umap_reduction": "umap.cca",
+     "assay": "RNA",
+     "slot": "data",
+     "gene_select": "fraction",
+     "fraction": 0.05,
+     "metacell_k": 25,
+     "max_shared": 15,
+     "min_cells": 25,
+     "target_metacells": 100,
+     "network_type": "signed",
+     "tom_type": "signed",
+     "cor_type": "pearson",
+     "soft_power": null,
+     "r2_threshold": 0.8,
+     "min_module_size": 30,
+     "merge_cut_height": 0.25,
+     "n_hubs": 10,
+     "n_other": 5,
+     "edge_prop": 0.75,
+     "module_umap_edge_prop": 0.05,
+     "module_umap_label_hubs": 5,
+     "module_score_n_genes": 25,
+     "module_score_method": "UCell",
+     "enrichr_dbs": null,
+     "enrichr_max_genes": 100,
+     "enrichr_n_terms": 10,
+     "confirmed": false
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": false,
+    "error": null
+   }
+  },
+  {
+   "msg": 5522,
+   "id": "call_2ce06be8",
+   "t": 1798030456,
+   "name": "hdwgcnaapp__initialize_hdwgcna_environment",
+   "args": {
+    "confirmed": "True",
+    "enrichr_dbs": "[]",
+    "fraction": "0.05",
+    "group_by": "[\"Sample\", \"Group\", \"cell_type\", \"annotation\"]",
+    "ident_group": "annotation",
+    "min_module_size": "30",
+    "n_threads": "10",
+    "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Qwen9B_NL_P4",
+    "plots_dir": "plots",
+    "r2_threshold": "0.8",
+    "sample_column": "orig.ident",
+    "soft_power": "None",
+    "state_rds_path": null,
+    "target_metacells": "100",
+    "wgcna_name": "WGCNA"
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": true,
+    "error": null
+   }
+  },
+  {
+   "msg": 5524,
+   "id": "call_aea160e0",
+   "t": 1798030468,
+   "name": "hdwgcnaapp__initialize_hdwgcna_environment",
+   "args": {
+    "request": {
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Qwen9B_NL_P4",
+     "group_name": "MHb-Neuron",
+     "n_threads": 10,
+     "wgcna_name": "WGCNA",
+     "plots_dir": "plots",
+     "sample_column": "orig.ident",
+     "annotation_column": "cell_type",
+     "condition_column": "condition",
+     "reduction": "harmony",
+     "umap_reduction": "umap.cca",
+     "assay": "RNA",
+     "slot": "data",
+     "gene_select": "fraction",
+     "fraction": 0.05,
+     "metacell_k": 25,
+     "max_shared": 15,
+     "min_cells": 25,
+     "target_metacells": 100,
+     "network_type": "signed",
+     "tom_type": "signed",
+     "cor_type": "pearson",
+     "soft_power": null,
+     "r2_threshold": 0.8,
+     "min_module_size": 30,
+     "merge_cut_height": 0.25,
+     "n_hubs": 10,
+     "n_other": 5,
+     "edge_prop": 0.75,
+     "module_umap_edge_prop": 0.05,
+     "module_umap_label_hubs": 5,
+     "module_score_n_genes": 25,
+     "module_score_method": "UCell",
+     "enrichr_dbs": [],
+     "enrichr_max_genes": 100,
+     "enrichr_n_terms": 10,
+     "confirmed": false,
+     "group_by": [
+      "Sample",
+      "Group",
+      "cell_type",
+      "annotation"
+     ],
+     "ident_group": "annotation"
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": false,
+    "error": null
+   }
+  },
+  {
+   "msg": 5526,
+   "id": "call_3111d383",
+   "t": 1798030479,
+   "name": "hdwgcnaapp__initialize_hdwgcna_environment",
+   "args": {
+    "request": {
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Qwen9B_NL_P4",
+     "group_name": "MHb-Neuron",
+     "n_threads": 10,
+     "wgcna_name": "WGCNA",
+     "plots_dir": "plots",
+     "sample_column": "orig.ident",
+     "annotation_column": "cell_type",
+     "condition_column": "condition",
+     "reduction": "harmony",
+     "umap_reduction": "umap.cca",
+     "assay": "RNA",
+     "slot": "data",
+     "gene_select": "fraction",
+     "fraction": 0.05,
+     "metacell_k": 25,
+     "max_shared": 15,
+     "min_cells": 25,
+     "target_metacells": 100,
+     "network_type": "signed",
+     "tom_type": "signed",
+     "cor_type": "pearson",
+     "soft_power": null,
+     "r2_threshold": 0.8,
+     "min_module_size": 30,
+     "merge_cut_height": 0.25,
+     "n_hubs": 10,
+     "n_other": 5,
+     "edge_prop": 0.75,
+     "module_umap_edge_prop": 0.05,
+     "module_umap_label_hubs": 5,
+     "module_score_n_genes": 25,
+     "module_score_method": "UCell",
+     "enrichr_dbs": [
+      "GO_Biological_Process_2021",
+      "GO_Cellular_Component_2021",
+      "GO_Molecular_Function_2021",
+      "WikiPathways_2019_Mouse",
+      "KEGG_2019_Mouse"
+     ],
+     "enrichr_max_genes": 100,
+     "enrichr_n_terms": 10,
+     "confirmed": true,
+     "group_by": [
+      "Sample",
+      "Group",
+      "cell_type",
+      "annotation"
+     ],
+     "ident_group": "annotation"
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": false,
+    "error": null
+   }
+  },
+  {
+   "msg": 5528,
+   "id": "call_d609c3c7",
+   "t": 1798030497,
+   "name": "hdwgcnaapp__prepare_hdwgcna_data",
+   "args": {
+    "request": {
+     "input_rds_path": "/Users/USER/MCP_apps/goose_rerun/workspace/GSE208081_MHb_neuronmap.rds",
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Qwen9B_NL_P4",
+     "group_name": "MHb-Neuron",
+     "n_threads": 10,
+     "wgcna_name": "WGCNA",
+     "plots_dir": "plots",
+     "sample_column": "orig.ident",
+     "annotation_column": "cell_type",
+     "condition_column": "condition",
+     "reduction": "harmony",
+     "umap_reduction": "umap.cca",
+     "assay": "RNA",
+     "slot": "data",
+     "gene_select": "fraction",
+     "fraction": 0.05,
+     "metacell_k": 25,
+     "max_shared": 15,
+     "min_cells": 25,
+     "target_metacells": 100,
+     "network_type": "signed",
+     "tom_type": "signed",
+     "cor_type": "pearson",
+     "soft_power": null,
+     "r2_threshold": 0.8,
+     "min_module_size": 30,
+     "merge_cut_height": 0.25,
+     "n_hubs": 10,
+     "n_other": 5,
+     "edge_prop": 0.75,
+     "module_umap_edge_prop": 0.05,
+     "module_umap_label_hubs": 5,
+     "module_score_n_genes": 25,
+     "module_score_method": "UCell",
+     "enrichr_dbs": [
+      "GO_Biological_Process_2021",
+      "GO_Cellular_Component_2021",
+      "GO_Molecular_Function_2021",
+      "WikiPathways_2019_Mouse",
+      "KEGG_2019_Mouse"
+     ],
+     "enrichr_max_genes": 100,
+     "enrichr_n_terms": 10,
+     "confirmed": false,
+     "group_by": [
+      "Sample",
+      "Group",
+      "cell_type",
+      "annotation"
+     ],
+     "ident_group": "annotation"
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": false,
+    "error": null
+   }
+  },
+  {
+   "msg": 5530,
+   "id": "call_53420333",
+   "t": 1798030510,
+   "name": "hdwgcnaapp__prepare_hdwgcna_data",
+   "args": {
+    "request": {
+     "input_rds_path": "/Users/USER/MCP_apps/goose_rerun/workspace/GSE208081_MHb_neuronmap.rds",
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Qwen9B_NL_P4",
+     "group_name": "MHb-Neuron",
+     "n_threads": 10,
+     "wgcna_name": "WGCNA",
+     "plots_dir": "plots",
+     "sample_column": "orig.ident",
+     "annotation_column": "cell_type",
+     "condition_column": "condition",
+     "reduction": "harmony",
+     "umap_reduction": "umap.cca",
+     "assay": "RNA",
+     "slot": "data",
+     "gene_select": "fraction",
+     "fraction": 0.05,
+     "metacell_k": 25,
+     "max_shared": 15,
+     "min_cells": 25,
+     "target_metacells": 100,
+     "network_type": "signed",
+     "tom_type": "signed",
+     "cor_type": "pearson",
+     "soft_power": null,
+     "r2_threshold": 0.8,
+     "min_module_size": 30,
+     "merge_cut_height": 0.25,
+     "n_hubs": 10,
+     "n_other": 5,
+     "edge_prop": 0.75,
+     "module_umap_edge_prop": 0.05,
+     "module_umap_label_hubs": 5,
+     "module_score_n_genes": 25,
+     "module_score_method": "UCell",
+     "enrichr_dbs": [
+      "GO_Biological_Process_2021",
+      "GO_Cellular_Component_2021",
+      "GO_Molecular_Function_2021",
+      "WikiPathways_2019_Mouse",
+      "KEGG_2019_Mouse"
+     ],
+     "enrichr_max_genes": 100,
+     "enrichr_n_terms": 10,
+     "confirmed": true,
+     "group_by": [
+      "Sample",
+      "Group",
+      "cell_type",
+      "annotation"
+     ],
+     "ident_group": "annotation"
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": false,
+    "error": null
+   }
+  },
+  {
+   "msg": 5532,
+   "id": "call_29e4f790",
+   "t": 1798030583,
+   "name": "hdwgcnaapp__create_hdwgcna_metacells",
+   "args": {
+    "request": {
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Qwen9B_NL_P4",
+     "group_name": "MHb-Neuron",
+     "n_threads": 10,
+     "wgcna_name": "WGCNA",
+     "plots_dir": "plots",
+     "sample_column": "orig.ident",
+     "annotation_column": "cell_type",
+     "condition_column": "condition",
+     "reduction": "harmony",
+     "umap_reduction": "umap.cca",
+     "assay": "RNA",
+     "slot": "data",
+     "gene_select": "fraction",
+     "fraction": 0.05,
+     "metacell_k": 25,
+     "max_shared": 15,
+     "min_cells": 25,
+     "target_metacells": 100,
+     "network_type": "signed",
+     "tom_type": "signed",
+     "cor_type": "pearson",
+     "soft_power": null,
+     "r2_threshold": 0.8,
+     "min_module_size": 30,
+     "merge_cut_height": 0.25,
+     "n_hubs": 10,
+     "n_other": 5,
+     "edge_prop": 0.75,
+     "module_umap_edge_prop": 0.05,
+     "module_umap_label_hubs": 5,
+     "module_score_n_genes": 25,
+     "module_score_method": "UCell",
+     "enrichr_dbs": [
+      "GO_Biological_Process_2021",
+      "GO_Cellular_Component_2021",
+      "GO_Molecular_Function_2021",
+      "WikiPathways_2019_Mouse",
+      "KEGG_2019_Mouse"
+     ],
+     "enrichr_max_genes": 100,
+     "enrichr_n_terms": 10,
+     "confirmed": false,
+     "group_by": [
+      "Sample",
+      "Group",
+      "cell_type",
+      "annotation"
+     ],
+     "ident_group": "annotation",
+     "state_rds_path": "/Users/USER/MCP_apps/goose_rerun/workspace/Qwen9B_NL_P4/state/02_prepare_data.rds"
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": false,
+    "error": null
+   }
+  },
+  {
+   "msg": 5534,
+   "id": "call_ad41ff0a",
+   "t": 1798030594,
+   "name": "hdwgcnaapp__create_hdwgcna_metacells",
+   "args": {
+    "confirmed": "True",
+    "enrichr_dbs": "[\"GO_Biological_Process_2021\", \"GO_Cellular_Component_2021\", \"GO_Molecular_Function_2021\", \"WikiPathways_2019_Mouse\", \"KEGG_2019_Mouse\"]",
+    "fraction": "0.05",
+    "group_by": "[\"Sample\", \"Group\", \"cell_type\", \"annotation\"]",
+    "ident_group": "annotation",
+    "min_module_size": "30",
+    "n_threads": "10",
+    "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Qwen9B_NL_P4",
+    "plots_dir": "plots",
+    "r2_threshold": "0.8",
+    "state_rds_path": "/Users/USER/MCP_apps/goose_rerun/workspace/Qwen9B_NL_P4/state/02_prepare_data.rds",
+    "target_metacells": "100",
+    "wgcna_name": "WGCNA"
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": true,
+    "error": null
+   }
+  },
+  {
+   "msg": 5536,
+   "id": "call_53fb21a9",
+   "t": 1798030602,
+   "name": "hdwgcnaapp__create_hdwgcna_metacells",
+   "args": {
+    "request": {
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Qwen9B_NL_P4",
+     "group_name": "MHb-Neuron",
+     "n_threads": 10,
+     "wgcna_name": "WGCNA",
+     "plots_dir": "plots",
+     "sample_column": "orig.ident",
+     "annotation_column": "cell_type",
+     "condition_column": "condition",
+     "reduction": "harmony",
+     "umap_reduction": "umap.cca",
+     "assay": "RNA",
+     "slot": "data",
+     "gene_select": "fraction",
+     "fraction": 0.05,
+     "metacell_k": 25,
+     "max_shared": 15,
+     "min_cells": 25,
+     "target_metacells": 100,
+     "network_type": "signed",
+     "tom_type": "signed",
+     "cor_type": "pearson",
+     "soft_power": null,
+     "r2_threshold": 0.8,
+     "min_module_size": 30,
+     "merge_cut_height": 0.25,
+     "n_hubs": 10,
+     "n_other": 5,
+     "edge_prop": 0.75,
+     "module_umap_edge_prop": 0.05,
+     "module_umap_label_hubs": 5,
+     "module_score_n_genes": 25,
+     "module_score_method": "UCell",
+     "enrichr_dbs": [
+      "GO_Biological_Process_2021",
+      "GO_Cellular_Component_2021",
+      "GO_Molecular_Function_2021",
+      "WikiPathways_2019_Mouse",
+      "KEGG_2019_Mouse"
+     ],
+     "enrichr_max_genes": 100,
+     "enrichr_n_terms": 10,
+     "confirmed": true,
+     "state_rds_path": "/Users/USER/MCP_apps/goose_rerun/workspace/Qwen9B_NL_P4/state/02_prepare_data.rds",
+     "group_by": [
+      "Sample",
+      "Group",
+      "cell_type",
+      "annotation"
+     ],
+     "ident_group": "annotation"
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": false,
+    "error": null
+   }
+  },
+  {
+   "msg": 5541,
+   "id": "call_fc26bdf7",
+   "t": 1798030748,
+   "name": "hdwgcnaapp__test_hdwgcna_soft_powers",
+   "args": {
+    "assay": "RNA",
+    "cor_type": "pearson",
+    "confirmed": "True",
+    "condition_column": "condition",
+    "enrichr_dbs": "[\"GO_Biological_Process_2021\", \"GO_Cellular_Component_2021\", \"GO_Molecular_Function_2021\", \"WikiPathways_2019_Mouse\", \"KEGG_2019_Mouse\"]",
+    "enrichr_max_genes": "100",
+    "enrichr_n_terms": "10",
+    "edge_prop": "0.75",
+    "fraction": "0.05",
+    "group_by": "[\"Sample\", \"Group\", \"cell_type\", \"annotation\"]",
+    "group_name": "MHb-Neuron",
+    "groupby": "[\"Sample\", \"Group\", \"cell_type\", \"annotation\"]",
+    "ident_group": "annotation",
+    "max_shared": "15",
+    "min_cells": "25",
+    "min_module_size": "50",
+    "merge_cut_height": "0.2",
+    "module_score_method": "UCell",
+    "module_score_n_genes": "25",
+    "module_umap_edge_prop": "0.05",
+    "module_umap_label_hubs": "5",
+    "n_hubs": "10",
+    "n_other": "5",
+    "n_threads": "10",
+    "network_type": "signed",
+    "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Qwen9B_NL_P4",
+    "plots_dir": "plots",
+    "reduction": "harmony",
+    "r2_threshold": "0.8",
+    "request": {},
+    "sample_column": "orig.ident",
+    "slot": "data",
+    "soft_power": null,
+    "target_metacells": "100",
+    "tom_type": "signed",
+    "umap_reduction": "umap.cca",
+    "wgcna_name": "WGCNA"
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": true,
+    "error": null
+   }
+  },
+  {
+   "msg": 5543,
+   "id": "call_54ef33e5",
+   "t": 1798030766,
+   "name": "hdwgcnaapp__test_hdwgcna_soft_powers",
+   "args": {
+    "assay": "RNA",
+    "cor_type": "pearson",
+    "confirmed": "True",
+    "condition_column": "condition",
+    "enrichr_dbs": "[\"GO_Biological_Process_2021\", \"GO_Cellular_Component_2021\", \"GO_Molecular_Function_2021\", \"WikiPathways_2019_Mouse\", \"KEGG_2019_Mouse\"]",
+    "enrichr_max_genes": "100",
+    "enrichr_n_terms": "10",
+    "edge_prop": "0.75",
+    "fraction": "0.05",
+    "group_by": "[\"Sample\", \"Group\", \"cell_type\", \"annotation\"]",
+    "group_name": "MHb-Neuron",
+    "groupby": "[\"Sample\", \"Group\", \"cell_type\", \"annotation\"]",
+    "ident_group": "annotation",
+    "max_shared": "15",
+    "min_cells": "25",
+    "min_module_size": "50",
+    "merge_cut_height": "0.2",
+    "module_score_method": "UCell",
+    "module_score_n_genes": "25",
+    "module_umap_edge_prop": "0.05",
+    "module_umap_label_hubs": "5",
+    "n_hubs": "10",
+    "n_other": "5",
+    "n_threads": "10",
+    "network_type": "signed",
+    "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Qwen9B_NL_P4",
+    "plots_dir": "plots",
+    "reduction": "harmony",
+    "r2_threshold": "0.8",
+    "sample_column": "orig.ident",
+    "slot": "data",
+    "soft_power": "None",
+    "state_rds_path": "/Users/USER/MCP_apps/goose_rerun/workspace/Qwen9B_NL_P4/state/02_prepare_data.rds",
+    "target_metacells": "100",
+    "tom_type": "signed",
+    "umap_reduction": "umap.cca",
+    "wgcna_name": "WGCNA"
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": true,
+    "error": null
+   }
+  },
+  {
+   "msg": 5545,
+   "id": "call_359700de",
+   "t": 1798030782,
+   "name": "hdwgcnaapp__test_hdwgcna_soft_powers",
+   "args": {
+    "request": {
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Qwen9B_NL_P4",
+     "group_name": "MHb-Neuron",
+     "n_threads": 10,
+     "wgcna_name": "WGCNA",
+     "plots_dir": "plots",
+     "sample_column": "orig.ident",
+     "annotation_column": "cell_type",
+     "condition_column": "condition",
+     "reduction": "harmony",
+     "umap_reduction": "umap.cca",
+     "assay": "RNA",
+     "slot": "data",
+     "gene_select": "fraction",
+     "fraction": 0.05,
+     "metacell_k": 25,
+     "max_shared": 15,
+     "min_cells": 25,
+     "target_metacells": 100,
+     "network_type": "signed",
+     "tom_type": "signed",
+     "cor_type": "pearson",
+     "soft_power": null,
+     "r2_threshold": 0.8,
+     "min_module_size": 50,
+     "merge_cut_height": 0.2,
+     "n_hubs": 10,
+     "n_other": 5,
+     "edge_prop": 0.75,
+     "module_umap_edge_prop": 0.05,
+     "module_umap_label_hubs": 5,
+     "module_score_n_genes": 25,
+     "module_score_method": "UCell",
+     "enrichr_dbs": [
+      "GO_Biological_Process_2021",
+      "GO_Cellular_Component_2021",
+      "GO_Molecular_Function_2021",
+      "WikiPathways_2019_Mouse",
+      "KEGG_2019_Mouse"
+     ],
+     "enrichr_max_genes": 100,
+     "enrichr_n_terms": 10,
+     "confirmed": true,
+     "state_rds_path": "/Users/USER/MCP_apps/goose_rerun/workspace/Qwen9B_NL_P4/state/02_prepare_data.rds",
+     "group_by": [
+      "Sample",
+      "Group",
+      "cell_type",
+      "annotation"
+     ],
+     "ident_group": "annotation"
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": false,
+    "error": null
+   }
+  },
+  {
+   "msg": 5547,
+   "id": "call_bec8f9f2",
+   "t": 1798030900,
+   "name": "hdwgcnaapp__select_hdwgcna_soft_power",
+   "args": {
+    "assay": "RNA",
+    "cor_type": "pearson",
+    "confirmed": "True",
+    "condition_column": "condition",
+    "enrichr_dbs": "[\"GO_Biological_Process_2021\", \"GO_Cellular_Component_2021\", \"GO_Molecular_Function_2021\", \"WikiPathways_2019_Mouse\", \"KEGG_2019_Mouse\"]",
+    "enrichr_max_genes": "100",
+    "enrichr_n_terms": "10",
+    "edge_prop": "0.75",
+    "fraction": "0.05",
+    "group_by": "[\"Sample\", \"Group\", \"cell_type\", \"annotation\"]",
+    "group_name": "MHb-Neuron",
+    "groupby": "[\"Sample\", \"Group\", \"cell_type\", \"annotation\"]",
+    "ident_group": "annotation",
+    "max_shared": "15",
+    "min_cells": "25",
+    "min_module_size": "50",
+    "merge_cut_height": "0.2",
+    "module_score_method": "UCell",
+    "module_score_n_genes": "25",
+    "module_umap_edge_prop": "0.05",
+    "module_umap_label_hubs": "5",
+    "n_hubs": "10",
+    "n_other": "5",
+    "n_threads": "10",
+    "network_type": "signed",
+    "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Qwen9B_NL_P4",
+    "plots_dir": "plots",
+    "reduction": "harmony",
+    "r2_threshold": "0.8",
+    "request": {},
+    "sample_column": "orig.ident",
+    "slot": "data",
+    "soft_power": "7",
+    "state_rds_path": "/Users/USER/MCP_apps/goose_rerun/workspace/Qwen9B_NL_P4/state/03_network.rds",
+    "target_metacells": "100",
+    "tom_type": "signed",
+    "umap_reduction": "umap.cca",
+    "wgcna_name": "WGCNA"
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": true,
+    "error": null
+   }
+  },
+  {
+   "msg": 5549,
+   "id": "call_a85b1308",
+   "t": 1798030918,
+   "name": "hdwgcnaapp__select_hdwgcna_soft_power",
+   "args": {
+    "request": {
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Qwen9B_NL_P4",
+     "group_name": "MHb-Neuron",
+     "n_threads": 10,
+     "wgcna_name": "WGCNA",
+     "plots_dir": "plots",
+     "sample_column": "orig.ident",
+     "annotation_column": "cell_type",
+     "condition_column": "condition",
+     "reduction": "harmony",
+     "umap_reduction": "umap.cca",
+     "assay": "RNA",
+     "slot": "data",
+     "gene_select": "fraction",
+     "fraction": 0.05,
+     "metacell_k": 25,
+     "max_shared": 15,
+     "min_cells": 25,
+     "target_metacells": 100,
+     "network_type": "signed",
+     "tom_type": "signed",
+     "cor_type": "pearson",
+     "soft_power": 7,
+     "r2_threshold": 0.8,
+     "min_module_size": 50,
+     "merge_cut_height": 0.2,
+     "n_hubs": 10,
+     "n_other": 5,
+     "edge_prop": 0.75,
+     "module_umap_edge_prop": 0.05,
+     "module_umap_label_hubs": 5,
+     "module_score_n_genes": 25,
+     "module_score_method": "UCell",
+     "enrichr_dbs": [
+      "GO_Biological_Process_2021",
+      "GO_Cellular_Component_2021",
+      "GO_Molecular_Function_2021",
+      "WikiPathways_2019_Mouse",
+      "KEGG_2019_Mouse"
+     ],
+     "enrichr_max_genes": 100,
+     "enrichr_n_terms": 10,
+     "confirmed": true,
+     "state_rds_path": "/Users/USER/MCP_apps/goose_rerun/workspace/Qwen9B_NL_P4/state/03_network.rds",
+     "group_by": [
+      "Sample",
+      "Group",
+      "cell_type",
+      "annotation"
+     ],
+     "ident_group": "annotation"
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": false,
+    "error": null
+   }
+  },
+  {
+   "msg": 5551,
+   "id": "call_f1c4b0a9",
+   "t": 1798030944,
+   "name": "hdwgcnaapp__construct_hdwgcna_network",
+   "args": {
+    "assay": "RNA",
+    "cor_type": "pearson",
+    "confirmed": "True",
+    "condition_column": "condition",
+    "enrichr_dbs": "[\"GO_Biological_Process_2021\", \"GO_Cellular_Component_2021\", \"GO_Molecular_Function_2021\", \"WikiPathways_2019_Mouse\", \"KEGG_2019_Mouse\"]",
+    "enrichr_max_genes": "100",
+    "enrichr_n_terms": "10",
+    "edge_prop": "0.75",
+    "fraction": "0.05",
+    "group_by": "[\"Sample\", \"Group\", \"cell_type\", \"annotation\"]",
+    "group_name": "MHb-Neuron",
+    "groupby": "[\"Sample\", \"Group\", \"cell_type\", \"annotation\"]",
+    "ident_group": "annotation",
+    "max_shared": "15",
+    "min_cells": "25",
+    "min_module_size": "50",
+    "merge_cut_height": "0.2",
+    "module_score_method": "UCell",
+    "module_score_n_genes": "25",
+    "module_umap_edge_prop": "0.05",
+    "module_umap_label_hubs": "5",
+    "n_hubs": "10",
+    "n_other": "5",
+    "n_threads": "10",
+    "network_type": "signed",
+    "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Qwen9B_NL_P4",
+    "plots_dir": "plots",
+    "reduction": "harmony",
+    "r2_threshold": "0.8",
+    "sample_column": "orig.ident",
+    "slot": "data",
+    "soft_power": "7",
+    "state_rds_path": "/Users/USER/MCP_apps/goose_rerun/workspace/Qwen9B_NL_P4/state/03_network.rds",
+    "target_metacells": "100",
+    "tom_type": "signed",
+    "umap_reduction": "umap.cca",
+    "wgcna_name": "WGCNA"
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": true,
+    "error": null
+   }
+  },
+  {
+   "msg": 5553,
+   "id": "call_a27deeb3",
+   "t": 1798030964,
+   "name": "hdwgcnaapp__construct_hdwgcna_network",
+   "args": {
+    "request": {
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Qwen9B_NL_P4",
+     "group_name": "MHb-Neuron",
+     "n_threads": 10,
+     "wgcna_name": "WGCNA",
+     "plots_dir": "plots",
+     "sample_column": "orig.ident",
+     "annotation_column": "cell_type",
+     "condition_column": "condition",
+     "reduction": "harmony",
+     "umap_reduction": "umap.cca",
+     "assay": "RNA",
+     "slot": "data",
+     "gene_select": "fraction",
+     "fraction": 0.05,
+     "metacell_k": 25,
+     "max_shared": 15,
+     "min_cells": 25,
+     "target_metacells": 100,
+     "network_type": "signed",
+     "tom_type": "signed",
+     "cor_type": "pearson",
+     "soft_power": 7,
+     "r2_threshold": 0.8,
+     "min_module_size": 50,
+     "merge_cut_height": 0.2,
+     "n_hubs": 10,
+     "n_other": 5,
+     "edge_prop": 0.75,
+     "module_umap_edge_prop": 0.05,
+     "module_umap_label_hubs": 5,
+     "module_score_n_genes": 25,
+     "module_score_method": "UCell",
+     "enrichr_dbs": [
+      "GO_Biological_Process_2021",
+      "GO_Cellular_Component_2021",
+      "GO_Molecular_Function_2021",
+      "WikiPathways_2019_Mouse",
+      "KEGG_2019_Mouse"
+     ],
+     "enrichr_max_genes": 100,
+     "enrichr_n_terms": 10,
+     "confirmed": true,
+     "state_rds_path": "/Users/USER/MCP_apps/goose_rerun/workspace/Qwen9B_NL_P4/state/03_network.rds",
+     "group_by": [
+      "Sample",
+      "Group",
+      "cell_type",
+      "annotation"
+     ],
+     "ident_group": "annotation"
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": false,
+    "error": null
+   }
+  },
+  {
+   "msg": 5558,
+   "id": "call_859b344d",
+   "t": 1798031182,
+   "name": "hdwgcnaapp__calculate_hdwgcna_module_connectivity",
+   "args": {
+    "assay": "RNA",
+    "cor_type": "pearson",
+    "confirmed": "True",
+    "condition_column": "condition",
+    "enrichr_dbs": "[\"GO_Biological_Process_2021\", \"GO_Cellular_Component_2021\", \"GO_Molecular_Function_2021\", \"WikiPathways_2019_Mouse\", \"KEGG_2019_Mouse\"]",
+    "enrichr_max_genes": "100",
+    "enrichr_n_terms": "10",
+    "edge_prop": "0.75",
+    "fraction": "0.05",
+    "group_by": "[\"Sample\", \"Group\", \"cell_type\", \"annotation\"]",
+    "group_name": "MHb-Neuron",
+    "groupby": "[\"Sample\", \"Group\", \"cell_type\", \"annotation\"]",
+    "ident_group": "annotation",
+    "max_shared": "15",
+    "min_cells": "25",
+    "min_module_size": "50",
+    "merge_cut_height": "0.2",
+    "module_score_method": "UCell",
+    "module_score_n_genes": "25",
+    "module_umap_edge_prop": "0.05",
+    "module_umap_label_hubs": "5",
+    "n_hubs": "10",
+    "n_other": "5",
+    "n_threads": "10",
+    "network_type": "signed",
+    "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Qwen9B_NL_P4",
+    "plots_dir": "plots",
+    "reduction": "harmony",
+    "r2_threshold": "0.8",
+    "sample_column": "orig.ident",
+    "slot": "data",
+    "soft_power": "7",
+    "state_rds_path": "/Users/USER/MCP_apps/goose_rerun/workspace/Qwen9B_NL_P4/state/03_network.rds",
+    "target_metacells": "100",
+    "tom_type": "signed",
+    "umap_reduction": "neuron_umap",
+    "wgcna_name": "WGCNA"
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": true,
+    "error": null
+   }
+  },
+  {
+   "msg": 5560,
+   "id": "call_8dbc9ac3",
+   "t": 1798031202,
+   "name": "hdwgcnaapp__calculate_hdwgcna_module_connectivity",
+   "args": {
+    "annotation_column": "cell_type",
+    "assay": "RNA",
+    "cor_type": "pearson",
+    "confirmed": "True",
+    "condition_column": "condition",
+    "enrichr_dbs": "[\"GO_Biological_Process_2021\", \"GO_Cellular_Component_2021\", \"GO_Molecular_Function_2021\", \"WikiPathways_2019_Mouse\", \"KEGG_2019_Mouse\"]",
+    "enrichr_max_genes": "100",
+    "enrichr_n_terms": "10",
+    "edge_prop": "0.75",
+    "fraction": "0.05",
+    "group_by": "[\"Sample\", \"Group\", \"cell_type\", \"annotation\"]",
+    "group_name": "MHb-Neuron",
+    "ident_group": "annotation",
+    "max_shared": "15",
+    "min_cells": "25",
+    "min_module_size": "50",
+    "merge_cut_height": "0.2",
+    "module_score_n_genes": "25",
+    "module_score_method": "UCell",
+    "module_umap_edge_prop": "0.05",
+    "module_umap_label_hubs": "5",
+    "n_hubs": "10",
+    "n_other": "5",
+    "n_threads": "10",
+    "network_type": "signed",
+    "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Qwen9B_NL_P4",
+    "plots_dir": "plots",
+    "reduction": "harmony",
+    "r2_threshold": "0.8",
+    "sample_column": "orig.ident",
+    "slot": "data",
+    "soft_power": "7",
+    "state_rds_path": "/Users/USER/MCP_apps/goose_rerun/workspace/Qwen9B_NL_P4/state/03_network.rds",
+    "target_metacells": "100",
+    "tom_type": "signed",
+    "umap_reduction": "umap.cca",
+    "wgcna_name": "WGCNA"
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": true,
+    "error": null
+   }
+  },
+  {
+   "msg": 5562,
+   "id": "call_b3827836",
+   "t": 1798031220,
+   "name": "hdwgcnaapp__calculate_hdwgcna_module_connectivity",
+   "args": {
+    "request": {
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Qwen9B_NL_P4",
+     "group_name": "MHb-Neuron",
+     "n_threads": 10,
+     "wgcna_name": "WGCNA",
+     "plots_dir": "plots",
+     "sample_column": "orig.ident",
+     "annotation_column": "cell_type",
+     "condition_column": "condition",
+     "reduction": "harmony",
+     "umap_reduction": "umap.cca",
+     "assay": "RNA",
+     "slot": "data",
+     "gene_select": "fraction",
+     "fraction": 0.05,
+     "metacell_k": 25,
+     "max_shared": 15,
+     "min_cells": 25,
+     "target_metacells": 100,
+     "network_type": "signed",
+     "tom_type": "signed",
+     "cor_type": "pearson",
+     "soft_power": 7,
+     "r2_threshold": 0.8,
+     "min_module_size": 50,
+     "merge_cut_height": 0.2,
+     "n_hubs": 10,
+     "n_other": 5,
+     "edge_prop": 0.75,
+     "module_umap_edge_prop": 0.05,
+     "module_umap_label_hubs": 5,
+     "module_score_n_genes": 25,
+     "module_score_method": "UCell",
+     "enrichr_dbs": [
+      "GO_Biological_Process_2021",
+      "GO_Cellular_Component_2021",
+      "GO_Molecular_Function_2021",
+      "WikiPathways_2019_Mouse",
+      "KEGG_2019_Mouse"
+     ],
+     "enrichr_max_genes": 100,
+     "enrichr_n_terms": 10,
+     "confirmed": true,
+     "state_rds_path": "/Users/USER/MCP_apps/goose_rerun/workspace/Qwen9B_NL_P4/state/03_network.rds",
+     "group_by": [
+      "Sample",
+      "Group",
+      "cell_type",
+      "annotation"
+     ],
+     "ident_group": "annotation"
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": true,
+    "error": null
+   }
+  },
+  {
+   "msg": 5564,
+   "id": "call_91191bce",
+   "t": 1798031249,
+   "name": "hdwgcnaapp__calculate_hdwgcna_module_connectivity",
+   "args": {
+    "request": {
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Qwen9B_NL_P4",
+     "group_name": "MHb-Neuron",
+     "n_threads": 10,
+     "wgcna_name": "WGCNA",
+     "plots_dir": "plots",
+     "sample_column": "Sample",
+     "annotation_column": "cell_type",
+     "condition_column": "condition",
+     "reduction": "harmony",
+     "umap_reduction": "umap.cca",
+     "assay": "RNA",
+     "slot": "data",
+     "gene_select": "fraction",
+     "fraction": 0.05,
+     "metacell_k": 25,
+     "max_shared": 15,
+     "min_cells": 25,
+     "target_metacells": 100,
+     "network_type": "signed",
+     "tom_type": "signed",
+     "cor_type": "pearson",
+     "soft_power": 7,
+     "r2_threshold": 0.8,
+     "min_module_size": 50,
+     "merge_cut_height": 0.2,
+     "n_hubs": 10,
+     "n_other": 5,
+     "edge_prop": 0.75,
+     "module_umap_edge_prop": 0.05,
+     "module_umap_label_hubs": 5,
+     "module_score_n_genes": 25,
+     "module_score_method": "UCell",
+     "enrichr_dbs": [
+      "GO_Biological_Process_2021",
+      "GO_Cellular_Component_2021",
+      "GO_Molecular_Function_2021",
+      "WikiPathways_2019_Mouse",
+      "KEGG_2019_Mouse"
+     ],
+     "enrichr_max_genes": 100,
+     "enrichr_n_terms": 10,
+     "confirmed": true,
+     "state_rds_path": "/Users/USER/MCP_apps/goose_rerun/workspace/Qwen9B_NL_P4/state/03_network.rds",
+     "group_by": [
+      "Sample",
+      "Group",
+      "cell_type",
+      "annotation"
+     ],
+     "ident_group": "annotation"
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": false,
+    "error": null
+   }
+  },
+  {
+   "msg": 5566,
+   "id": "call_9fb9faff",
+   "t": 1798031332,
+   "name": "hdwgcnaapp__export_hdwgcna_modules",
+   "args": {
+    "request": {
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Qwen9B_NL_P4",
+     "group_name": "MHb-Neuron",
+     "n_threads": 10,
+     "wgcna_name": "WGCNA",
+     "plots_dir": "plots",
+     "sample_column": "Sample",
+     "annotation_column": "cell_type",
+     "condition_column": "condition",
+     "reduction": "harmony",
+     "umap_reduction": "umap.cca",
+     "assay": "RNA",
+     "slot": "data",
+     "gene_select": "fraction",
+     "fraction": 0.05,
+     "metacell_k": 25,
+     "max_shared": 15,
+     "min_cells": 25,
+     "target_metacells": 100,
+     "network_type": "signed",
+     "tom_type": "signed",
+     "cor_type": "pearson",
+     "soft_power": 7,
+     "r2_threshold": 0.8,
+     "min_module_size": 50,
+     "merge_cut_height": 0.2,
+     "n_hubs": 10,
+     "n_other": 5,
+     "edge_prop": 0.75,
+     "module_umap_edge_prop": 0.05,
+     "module_umap_label_hubs": 5,
+     "module_score_n_genes": 25,
+     "module_score_method": "UCell",
+     "enrichr_dbs": [
+      "GO_Biological_Process_2021",
+      "GO_Cellular_Component_2021",
+      "GO_Molecular_Function_2021",
+      "WikiPathways_2019_Mouse",
+      "KEGG_2019_Mouse"
+     ],
+     "enrichr_max_genes": 100,
+     "enrichr_n_terms": 10,
+     "confirmed": true,
+     "state_rds_path": "/Users/USER/MCP_apps/goose_rerun/workspace/Qwen9B_NL_P4/state/04_module_analysis.rds",
+     "group_by": [
+      "Sample",
+      "Group",
+      "cell_type",
+      "annotation"
+     ],
+     "ident_group": "annotation"
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": false,
+    "error": null
+   }
+  },
+  {
+   "msg": 5568,
+   "id": "call_54094fde",
+   "t": 1798031355,
+   "name": "hdwgcnaapp__export_hdwgcna_hub_genes",
+   "args": {
+    "request": {
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Qwen9B_NL_P4",
+     "group_name": "MHb-Neuron",
+     "n_threads": 10,
+     "wgcna_name": "WGCNA",
+     "plots_dir": "plots",
+     "sample_column": "Sample",
+     "annotation_column": "cell_type",
+     "condition_column": "condition",
+     "reduction": "harmony",
+     "umap_reduction": "umap.cca",
+     "assay": "RNA",
+     "slot": "data",
+     "gene_select": "fraction",
+     "fraction": 0.05,
+     "metacell_k": 25,
+     "max_shared": 15,
+     "min_cells": 25,
+     "target_metacells": 100,
+     "network_type": "signed",
+     "tom_type": "signed",
+     "cor_type": "pearson",
+     "soft_power": 7,
+     "r2_threshold": 0.8,
+     "min_module_size": 50,
+     "merge_cut_height": 0.2,
+     "n_hubs": 10,
+     "n_other": 5,
+     "edge_prop": 0.75,
+     "module_umap_edge_prop": 0.05,
+     "module_umap_label_hubs": 5,
+     "module_score_n_genes": 25,
+     "module_score_method": "UCell",
+     "enrichr_dbs": [
+      "GO_Biological_Process_2021",
+      "GO_Cellular_Component_2021",
+      "GO_Molecular_Function_2021",
+      "WikiPathways_2019_Mouse",
+      "KEGG_2019_Mouse"
+     ],
+     "enrichr_max_genes": 100,
+     "enrichr_n_terms": 10,
+     "confirmed": true,
+     "state_rds_path": "/Users/USER/MCP_apps/goose_rerun/workspace/Qwen9B_NL_P4/state/04_module_analysis.rds",
+     "group_by": [
+      "Sample",
+      "Group",
+      "cell_type",
+      "annotation"
+     ],
+     "ident_group": "annotation"
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": false,
+    "error": null
+   }
+  },
+  {
+   "msg": 5570,
+   "id": "call_c7874388",
+   "t": 1798031376,
+   "name": "hdwgcnaapp__plot_hdwgcna_kmes",
+   "args": {
+    "request": {
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Qwen9B_NL_P4",
+     "group_name": "MHb-Neuron",
+     "n_threads": 10,
+     "wgcna_name": "WGCNA",
+     "plots_dir": "plots",
+     "sample_column": "Sample",
+     "annotation_column": "cell_type",
+     "condition_column": "condition",
+     "reduction": "harmony",
+     "umap_reduction": "umap.cca",
+     "assay": "RNA",
+     "slot": "data",
+     "gene_select": "fraction",
+     "fraction": 0.05,
+     "metacell_k": 25,
+     "max_shared": 15,
+     "min_cells": 25,
+     "target_metacells": 100,
+     "network_type": "signed",
+     "tom_type": "signed",
+     "cor_type": "pearson",
+     "soft_power": 7,
+     "r2_threshold": 0.8,
+     "min_module_size": 50,
+     "merge_cut_height": 0.2,
+     "n_hubs": 10,
+     "n_other": 5,
+     "edge_prop": 0.75,
+     "module_umap_edge_prop": 0.05,
+     "module_umap_label_hubs": 5,
+     "module_score_n_genes": 25,
+     "module_score_method": "UCell",
+     "enrichr_dbs": [
+      "GO_Biological_Process_2021",
+      "GO_Cellular_Component_2021",
+      "GO_Molecular_Function_2021",
+      "WikiPathways_2019_Mouse",
+      "KEGG_2019_Mouse"
+     ],
+     "enrichr_max_genes": 100,
+     "enrichr_n_terms": 10,
+     "confirmed": true,
+     "state_rds_path": "/Users/USER/MCP_apps/goose_rerun/workspace/Qwen9B_NL_P4/state/04_module_analysis.rds",
+     "group_by": [
+      "Sample",
+      "Group",
+      "cell_type",
+      "annotation"
+     ],
+     "ident_group": "annotation"
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": false,
+    "error": null
+   }
+  },
+  {
+   "msg": 5572,
+   "id": "call_77685bb3",
+   "t": 1798031400,
+   "name": "hdwgcnaapp__plot_hdwgcna_module_activity_umap",
+   "args": {
+    "request": {
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Qwen9B_NL_P4",
+     "group_name": "MHb-Neuron",
+     "n_threads": 10,
+     "wgcna_name": "WGCNA",
+     "plots_dir": "plots",
+     "sample_column": "Sample",
+     "annotation_column": "cell_type",
+     "condition_column": "condition",
+     "reduction": "harmony",
+     "umap_reduction": "neuron_umap",
+     "assay": "RNA",
+     "slot": "data",
+     "gene_select": "fraction",
+     "fraction": 0.05,
+     "metacell_k": 25,
+     "max_shared": 15,
+     "min_cells": 25,
+     "target_metacells": 100,
+     "network_type": "signed",
+     "tom_type": "signed",
+     "cor_type": "pearson",
+     "soft_power": 7,
+     "r2_threshold": 0.8,
+     "min_module_size": 50,
+     "merge_cut_height": 0.2,
+     "n_hubs": 10,
+     "n_other": 5,
+     "edge_prop": 0.75,
+     "module_umap_edge_prop": 0.05,
+     "module_umap_label_hubs": 5,
+     "module_score_n_genes": 25,
+     "module_score_method": "UCell",
+     "enrichr_dbs": [
+      "GO_Biological_Process_2021",
+      "GO_Cellular_Component_2021",
+      "GO_Molecular_Function_2021",
+      "WikiPathways_2019_Mouse",
+      "KEGG_2019_Mouse"
+     ],
+     "enrichr_max_genes": 100,
+     "enrichr_n_terms": 10,
+     "confirmed": true,
+     "state_rds_path": "/Users/USER/MCP_apps/goose_rerun/workspace/Qwen9B_NL_P4/state/04_module_analysis.rds",
+     "group_by": [
+      "Sample",
+      "Group",
+      "cell_type",
+      "annotation"
+     ],
+     "ident_group": "annotation"
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": false,
+    "error": null
+   }
+  },
+  {
+   "msg": 5574,
+   "id": "call_984d81dc",
+   "t": 1798031422,
+   "name": "hdwgcnaapp__plot_hdwgcna_module_correlogram",
+   "args": {
+    "request": {
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Qwen9B_NL_P4",
+     "group_name": "MHb-Neuron",
+     "n_threads": 10,
+     "wgcna_name": "WGCNA",
+     "plots_dir": "plots",
+     "sample_column": "Sample",
+     "annotation_column": "cell_type",
+     "condition_column": "condition",
+     "reduction": "harmony",
+     "umap_reduction": "neuron_umap",
+     "assay": "RNA",
+     "slot": "data",
+     "gene_select": "fraction",
+     "fraction": 0.05,
+     "metacell_k": 25,
+     "max_shared": 15,
+     "min_cells": 25,
+     "target_metacells": 100,
+     "network_type": "signed",
+     "tom_type": "signed",
+     "cor_type": "pearson",
+     "soft_power": 7,
+     "r2_threshold": 0.8,
+     "min_module_size": 50,
+     "merge_cut_height": 0.2,
+     "n_hubs": 10,
+     "n_other": 5,
+     "edge_prop": 0.75,
+     "module_umap_edge_prop": 0.05,
+     "module_umap_label_hubs": 5,
+     "module_score_n_genes": 25,
+     "module_score_method": "UCell",
+     "enrichr_dbs": [
+      "GO_Biological_Process_2021",
+      "GO_Cellular_Component_2021",
+      "GO_Molecular_Function_2021",
+      "WikiPathways_2019_Mouse",
+      "KEGG_2019_Mouse"
+     ],
+     "enrichr_max_genes": 100,
+     "enrichr_n_terms": 10,
+     "confirmed": true,
+     "state_rds_path": "/Users/USER/MCP_apps/goose_rerun/workspace/Qwen9B_NL_P4/state/04_module_analysis.rds",
+     "group_by": [
+      "Sample",
+      "Group",
+      "cell_type",
+      "annotation"
+     ],
+     "ident_group": "annotation"
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": false,
+    "error": null
+   }
+  },
+  {
+   "msg": 5576,
+   "id": "call_ef19bb93",
+   "t": 1798031444,
+   "name": "hdwgcnaapp__compute_hdwgcna_module_scores",
+   "args": {
+    "request": {
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Qwen9B_NL_P4",
+     "group_name": "MHb-Neuron",
+     "n_threads": 10,
+     "wgcna_name": "WGCNA",
+     "plots_dir": "plots",
+     "sample_column": "Sample",
+     "annotation_column": "cell_type",
+     "condition_column": "condition",
+     "reduction": "harmony",
+     "umap_reduction": "neuron_umap",
+     "assay": "RNA",
+     "slot": "data",
+     "gene_select": "fraction",
+     "fraction": 0.05,
+     "metacell_k": 25,
+     "max_shared": 15,
+     "min_cells": 25,
+     "target_metacells": 100,
+     "network_type": "signed",
+     "tom_type": "signed",
+     "cor_type": "pearson",
+     "soft_power": 7,
+     "r2_threshold": 0.8,
+     "min_module_size": 50,
+     "merge_cut_height": 0.2,
+     "n_hubs": 10,
+     "n_other": 5,
+     "edge_prop": 0.75,
+     "module_umap_edge_prop": 0.05,
+     "module_umap_label_hubs": 5,
+     "module_score_n_genes": 25,
+     "module_score_method": "UCell",
+     "enrichr_dbs": [
+      "GO_Biological_Process_2021",
+      "GO_Cellular_Component_2021",
+      "GO_Molecular_Function_2021",
+      "WikiPathways_2019_Mouse",
+      "KEGG_2019_Mouse"
+     ],
+     "enrichr_max_genes": 100,
+     "enrichr_n_terms": 10,
+     "confirmed": true,
+     "state_rds_path": "/Users/USER/MCP_apps/goose_rerun/workspace/Qwen9B_NL_P4/state/04_module_analysis.rds",
+     "group_by": [
+      "Sample",
+      "Group",
+      "cell_type",
+      "annotation"
+     ],
+     "ident_group": "annotation"
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": false,
+    "error": null
+   }
+  },
+  {
+   "msg": 5578,
+   "id": "call_928e69e0",
+   "t": 1798031508,
+   "name": "hdwgcnaapp__plot_hdwgcna_hub_gene_network",
+   "args": {
+    "module_umap_edge_prop": "0.05",
+    "module_umap_label_hubs": "5",
+    "n_hubs": "10",
+    "n_other": "5",
+    "edge_prop": "0.75",
+    "request": {
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Qwen9B_NL_P4",
+     "group_name": "MHb-Neuron",
+     "n_threads": 10,
+     "wgcna_name": "WGCNA",
+     "plots_dir": "plots",
+     "sample_column": "Sample",
+     "annotation_column": "cell_type",
+     "condition_column": "condition",
+     "reduction": "harmony",
+     "umap_reduction": "neuron_umap",
+     "assay": "RNA",
+     "slot": "data",
+     "gene_select": "fraction",
+     "fraction": 0.05,
+     "metacell_k": 25,
+     "max_shared": 15,
+     "min_cells": 25,
+     "target_metacells": 100,
+     "network_type": "signed",
+     "tom_type": "signed",
+     "cor_type": "pearson",
+     "soft_power": 7,
+     "r2_threshold": 0.8,
+     "min_module_size": 50,
+     "merge_cut_height": 0.2,
+     "module_score_n_genes": 25,
+     "module_score_method": "UCell",
+     "enrichr_dbs": [
+      "GO_Biological_Process_2021",
+      "GO_Cellular_Component_2021",
+      "GO_Molecular_Function_2021",
+      "WikiPathways_2019_Mouse",
+      "KEGG_2019_Mouse"
+     ],
+     "enrichr_max_genes": 100,
+     "enrichr_n_terms": 10,
+     "confirmed": true,
+     "state_rds_path": "/Users/USER/MCP_apps/goose_rerun/workspace/Qwen9B_NL_P4/state/04_module_analysis.rds",
+     "group_by": [
+      "Sample",
+      "Group",
+      "cell_type",
+      "annotation"
+     ],
+     "ident_group": "annotation"
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": true,
+    "error": null
+   }
+  },
+  {
+   "msg": 5580,
+   "id": "call_d243dc10",
+   "t": 1798031522,
+   "name": "hdwgcnaapp__plot_hdwgcna_hub_gene_network",
+   "args": {
+    "annotation_column": "cell_type",
+    "assay": "RNA",
+    "cor_type": "pearson",
+    "confirmed": "True",
+    "condition_column": "condition",
+    "edge_prop": "0.75",
+    "fraction": "0.05",
+    "group_by": "[\"Sample\", \"Group\", \"cell_type\", \"annotation\"]",
+    "group_name": "MHb-Neuron",
+    "ident_group": "annotation",
+    "max_shared": "15",
+    "min_cells": "25",
+    "min_module_size": "50",
+    "merge_cut_height": "0.2",
+    "module_score_n_genes": "25",
+    "module_score_method": "UCell",
+    "module_umap_edge_prop": "0.05",
+    "module_umap_label_hubs": "5",
+    "n_hubs": "10",
+    "n_other": "5",
+    "n_threads": "10",
+    "network_type": "signed",
+    "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Qwen9B_NL_P4",
+    "plots_dir": "plots",
+    "reduction": "harmony",
+    "r2_threshold": "0.8",
+    "sample_column": "Sample",
+    "slot": "data",
+    "soft_power": "7",
+    "state_rds_path": "/Users/USER/MCP_apps/goose_rerun/workspace/Qwen9B_NL_P4/state/04_module_analysis.rds",
+    "target_metacells": "100",
+    "tom_type": "signed",
+    "umap_reduction": "neuron_umap",
+    "wgcna_name": "WGCNA"
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": true,
+    "error": null
+   }
+  },
+  {
+   "msg": 5582,
+   "id": "call_fb73e527",
+   "t": 1798031539,
+   "name": "hdwgcnaapp__plot_hdwgcna_hub_gene_network",
+   "args": {
+    "request": {
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Qwen9B_NL_P4",
+     "group_name": "MHb-Neuron",
+     "n_hubs": 3,
+     "n_other": 5,
+     "edge_prop": 0.75,
+     "state_rds_path": "/Users/USER/MCP_apps/goose_rerun/workspace/Qwen9B_NL_P4/state/04_module_analysis.rds"
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": false,
+    "error": null
+   }
+  },
+  {
+   "msg": 5584,
+   "id": "call_2b15a83f",
+   "t": 1798031545,
+   "name": "hdwgcnaapp__plot_hdwgcna_hub_gene_network",
+   "args": {
+    "request": {
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Qwen9B_NL_P4",
+     "group_name": "MHb-Neuron",
+     "n_hubs": 3,
+     "n_other": 5,
+     "edge_prop": 0.75,
+     "state_rds_path": "/Users/USER/MCP_apps/goose_rerun/workspace/Qwen9B_NL_P4/state/04_module_analysis.rds",
+     "confirmed": true
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": false,
+    "error": null
+   }
+  },
+  {
+   "msg": 5586,
+   "id": "call_b29db98c",
+   "t": 1798031567,
+   "name": "hdwgcnaapp__plot_hdwgcna_gene_network_umap",
+   "args": {
+    "request": {
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Qwen9B_NL_P4",
+     "group_name": "MHb-Neuron",
+     "module_score_n_genes": 25,
+     "module_score_method": "UCell",
+     "enrichr_dbs": [
+      "GO_Biological_Process_2021",
+      "GO_Cellular_Component_2021",
+      "GO_Molecular_Function_2021",
+      "WikiPathways_2019_Mouse",
+      "KEGG_2019_Mouse"
+     ],
+     "enrichr_max_genes": 100,
+     "enrichr_n_terms": 10,
+     "n_hubs": 10,
+     "module_umap_edge_prop": 0.05,
+     "module_umap_label_hubs": 5,
+     "state_rds_path": "/Users/USER/MCP_apps/goose_rerun/workspace/Qwen9B_NL_P4/state/04_module_analysis.rds",
+     "confirmed": true
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": false,
+    "error": null
+   }
+  },
+  {
+   "msg": 5588,
+   "id": "call_b2f743ff",
+   "t": 1798031660,
+   "name": "hdwgcnaapp__save_hdwgcna_results",
+   "args": {
+    "request": {
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Qwen9B_NL_P4",
+     "group_name": "MHb-Neuron",
+     "n_hubs": 10,
+     "module_umap_edge_prop": 0.05,
+     "module_umap_label_hubs": 5,
+     "state_rds_path": "/Users/USER/MCP_apps/goose_rerun/workspace/Qwen9B_NL_P4/state/04_module_analysis.rds",
+     "confirmed": true
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": false,
+    "error": null
+   }
+  },
+  {
+   "msg": 5593,
+   "id": "call_09767616",
+   "t": 1798031756,
+   "name": "hdwgcnaapp__generate_hdwgcna_module_network",
+   "args": {
+    "include_image": "True",
+    "n_inner": "10",
+    "n_outer": "15",
+    "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Qwen9B_NL_P4",
+    "request": {
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Qwen9B_NL_P4",
+     "selected_module": "module1",
+     "n_inner": 10,
+     "n_outer": 15,
+     "wgcna_name": "WGCNA",
+     "include_image": true
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": true,
+    "error": null
+   }
+  },
+  {
+   "msg": 5595,
+   "id": "call_560026b6",
+   "t": 1798031764,
+   "name": "hdwgcnaapp__generate_hdwgcna_module_network",
+   "args": {
+    "request": {
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Qwen9B_NL_P4",
+     "selected_module": "module1",
+     "n_inner": 10,
+     "n_outer": 15,
+     "wgcna_name": "WGCNA",
+     "include_image": true
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": true,
+    "error": null
+   }
+  },
+  {
+   "msg": 5597,
+   "id": "call_8a0b22f0",
+   "t": 1798031768,
+   "name": "hdwgcnaapp__read_hdwgcna_module",
+   "args": {
+    "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Qwen9B_NL_P4"
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": true,
+    "error": null
+   }
+  },
+  {
+   "msg": 5599,
+   "id": "call_673d31e7",
+   "t": 1798031771,
+   "name": "hdwgcnaapp__read_hdwgcna_module",
+   "args": {
+    "request": {
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Qwen9B_NL_P4"
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": false,
+    "error": null
+   }
+  },
+  {
+   "msg": 5601,
+   "id": "call_a6b96eec",
+   "t": 1798031794,
+   "name": "hdwgcnaapp__generate_hdwgcna_module_network",
+   "args": {
+    "request": {
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Qwen9B_NL_P4",
+     "selected_module": "brown",
+     "n_inner": 10,
+     "n_outer": 15,
+     "wgcna_name": "WGCNA",
+     "include_image": true
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": false,
+    "error": null
+   }
+  },
+  {
+   "msg": 5603,
+   "id": "call_7919293d",
+   "t": 1798031800,
+   "name": "hdwgcnaapp__get_hdwgcna_app_step_status",
+   "args": {
+    "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Qwen9B_NL_P4",
+    "job_id": "17dcc03dedab4b90bb2846c96da825c4"
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": true,
+    "error": null
+   }
+  },
+  {
+   "msg": 5605,
+   "id": "call_209000aa",
+   "t": 1798031804,
+   "name": "hdwgcnaapp__get_hdwgcna_app_step_status",
+   "args": {
+    "request": {
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Qwen9B_NL_P4",
+     "job_id": "17dcc03dedab4b90bb2846c96da825c4"
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": false,
+    "error": null
+   }
+  },
+  {
+   "msg": 5607,
+   "id": "call_9491ff80",
+   "t": 1798031817,
+   "name": "hdwgcnaapp__generate_hdwgcna_module_network",
+   "args": {
+    "request": {
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Qwen9B_NL_P4",
+     "selected_module": "turquoise",
+     "n_inner": 10,
+     "n_outer": 15,
+     "wgcna_name": "WGCNA",
+     "include_image": true
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": false,
+    "error": null
+   }
+  },
+  {
+   "msg": 5609,
+   "id": "call_c8c81418",
+   "t": 1798031822,
+   "name": "hdwgcnaapp__generate_hdwgcna_module_network",
+   "args": {
+    "request": {
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Qwen9B_NL_P4",
+     "selected_module": "yellow",
+     "n_inner": 10,
+     "n_outer": 15,
+     "wgcna_name": "WGCNA",
+     "include_image": true
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": false,
+    "error": null
+   }
+  },
+  {
+   "msg": 5611,
+   "id": "call_6a49957f",
+   "t": 1798031827,
+   "name": "hdwgcnaapp__generate_hdwgcna_module_network",
+   "args": {
+    "request": {
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Qwen9B_NL_P4",
+     "selected_module": "black",
+     "n_inner": 10,
+     "n_outer": 15,
+     "wgcna_name": "WGCNA",
+     "include_image": true
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": false,
+    "error": null
+   }
+  },
+  {
+   "msg": 5613,
+   "id": "call_0d69b2d1",
+   "t": 1798031831,
+   "name": "hdwgcnaapp__generate_hdwgcna_module_network",
+   "args": {
+    "request": {
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Qwen9B_NL_P4",
+     "selected_module": "blue",
+     "n_inner": 10,
+     "n_outer": 15,
+     "wgcna_name": "WGCNA",
+     "include_image": true
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": false,
+    "error": null
+   }
+  },
+  {
+   "msg": 5615,
+   "id": "call_08580f74",
+   "t": 1798031835,
+   "name": "hdwgcnaapp__generate_hdwgcna_module_network",
+   "args": {
+    "request": {
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Qwen9B_NL_P4",
+     "selected_module": "red",
+     "n_inner": 10,
+     "n_outer": 15,
+     "wgcna_name": "WGCNA",
+     "include_image": true
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": false,
+    "error": null
+   }
+  },
+  {
+   "msg": 5617,
+   "id": "call_6d07d8bc",
+   "t": 1798031840,
+   "name": "hdwgcnaapp__generate_hdwgcna_module_network",
+   "args": {
+    "request": {
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Qwen9B_NL_P4",
+     "selected_module": "green",
+     "n_inner": 10,
+     "n_outer": 15,
+     "wgcna_name": "WGCNA",
+     "include_image": true
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": false,
+    "error": null
+   }
+  },
+  {
+   "msg": 5619,
+   "id": "call_b4c33f01",
+   "t": 1798031844,
+   "name": "hdwgcnaapp__generate_hdwgcna_module_network",
+   "args": {
+    "request": {
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Qwen9B_NL_P4",
+     "selected_module": "magenta",
+     "n_inner": 10,
+     "n_outer": 15,
+     "wgcna_name": "WGCNA",
+     "include_image": true
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": false,
+    "error": null
+   }
+  },
+  {
+   "msg": 5621,
+   "id": "call_dc8cbc05",
+   "t": 1798031848,
+   "name": "hdwgcnaapp__generate_hdwgcna_module_network",
+   "args": {
+    "request": {
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Qwen9B_NL_P4",
+     "selected_module": "pink",
+     "n_inner": 10,
+     "n_outer": 15,
+     "wgcna_name": "WGCNA",
+     "include_image": true
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": false,
+    "error": null
+   }
+  },
+  {
+   "msg": 5623,
+   "id": "call_36f08006",
+   "t": 1798031853,
+   "name": "hdwgcnaapp__get_hdwgcna_app_step_status",
+   "args": {
+    "request": {
+     "job_id": "f8474db001804168b1d3438797735a96",
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Qwen9B_NL_P4"
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": false,
+    "error": null
+   }
+  },
+  {
+   "msg": 5625,
+   "id": "call_fda36147",
+   "t": 1798031858,
+   "name": "hdwgcnaapp__get_hdwgcna_app_step_status",
+   "args": {
+    "request": {
+     "job_id": "43257b69ec1e4962ab0a17eb41f30971",
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Qwen9B_NL_P4"
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": false,
+    "error": null
+   }
+  },
+  {
+   "msg": 5627,
+   "id": "call_33545adf",
+   "t": 1798031863,
+   "name": "hdwgcnaapp__get_hdwgcna_app_step_status",
+   "args": {
+    "request": {
+     "job_id": "0354879d6fc84f0593687414299ef44a",
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Qwen9B_NL_P4"
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": false,
+    "error": null
+   }
+  },
+  {
+   "msg": 5630,
+   "id": "call_ce22b45e",
+   "t": 1798031901,
+   "name": "hdwgcnaapp__get_hdwgcna_app_step_status",
+   "args": {
+    "request": {
+     "job_id": "3a384bb6f76b440daebb2c7d6249067a",
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Qwen9B_NL_P4"
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": false,
+    "error": null
+   }
+  },
+  {
+   "msg": 5632,
+   "id": "call_e72953f2",
+   "t": 1798031906,
+   "name": "hdwgcnaapp__get_hdwgcna_app_step_status",
+   "args": {
+    "request": {
+     "job_id": "0b2dba67c2164a42a59047053856b864",
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Qwen9B_NL_P4"
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": false,
+    "error": null
+   }
+  },
+  {
+   "msg": 5635,
+   "id": "call_3efb53d7",
+   "t": 1798031912,
+   "name": "hdwgcnaapp__get_hdwgcna_app_step_status",
+   "args": {
+    "request": {
+     "job_id": "0778ec2cd67a4bca9ba3531e39af2d9f",
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Qwen9B_NL_P4"
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": false,
+    "error": null
+   }
+  },
+  {
+   "msg": 5638,
+   "id": "call_e1bfa6f9",
+   "t": 1798031917,
+   "name": "hdwgcnaapp__get_hdwgcna_app_step_status",
+   "args": {
+    "request": {
+     "job_id": "b807e3c0e86b487f8ea02f64a0f22eaa",
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Qwen9B_NL_P4"
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": false,
+    "error": null
+   }
+  },
+  {
+   "msg": 5641,
+   "id": "call_b04c5dab",
+   "t": 1798031923,
+   "name": "hdwgcnaapp__run_hdwgcna_enrichment_analysis",
+   "args": {
+    "request": {
+     "output_dir": "/Users/USER/MCP_apps/goose_rerun/workspace/Qwen9B_NL_P4",
+     "group_name": "MHb-Neuron",
+     "n_threads": 10,
+     "wgcna_name": "WGCNA",
+     "plots_dir": "plots",
+     "sample_column": "Sample",
+     "annotation_column": "cell_type",
+     "condition_column": "condition",
+     "reduction": "harmony",
+     "umap_reduction": "umap.cca",
+     "assay": "RNA",
+     "slot": "data",
+     "gene_select": "fraction",
+     "fraction": 0.05,
+     "metacell_k": 25,
+     "max_shared": 15,
+     "min_cells": 25,
+     "target_metacells": 100,
+     "network_type": "signed",
+     "tom_type": "signed",
+     "cor_type": "pearson",
+     "soft_power": 7,
+     "r2_threshold": 0.8,
+     "min_module_size": 50,
+     "merge_cut_height": 0.2,
+     "n_hubs": 10,
+     "n_other": 5,
+     "edge_prop": 0.75,
+     "module_umap_edge_prop": 0.05,
+     "module_umap_label_hubs": 5,
+     "module_score_n_genes": 25,
+     "module_score_method": "UCell",
+     "enrichr_dbs": [
+      "GO_Biological_Process_2021",
+      "GO_Cellular_Component_2021",
+      "GO_Molecular_Function_2021",
+      "WikiPathways_2019_Mouse",
+      "KEGG_2019_Mouse"
+     ],
+     "enrichr_max_genes": 100,
+     "enrichr_n_terms": 10,
+     "confirmed": true,
+     "state_rds_path": "/Users/USER/MCP_apps/goose_rerun/workspace/Qwen9B_NL_P4/state/04_module_analysis.rds",
+     "group_by": [
+      "Sample",
+      "Group",
+      "cell_type",
+      "annotation"
+     ],
+     "ident_group": "annotation"
+    }
+   },
+   "status": "success",
+   "result": {
+    "status": "success",
+    "isError": false,
+    "error": null
+   }
+  }
+ ],
+ "n_tool_calls": 62,
+ "n_tool_errors": 18,
+ "followups": [],
+ "started": "2026-12-23T12:51:34.335Z",
+ "ended": "2026-12-23T13:24:53.808Z",
+ "last_event": "done",
+ "versions": {
+  "goose": "1.52.0",
+  "docker": "28.3.2",
+  "app_image": "sha256:d9f82b388a76f33b1bed94f9e6b102dcbfeb25052ca8c30db03f83ee7f60e2fa",
+  "baseline_image": "sha256:7bcfde60cec90d67abaee2350f34959fc3661a45e1bdb599f02c06f80d8eb9de"
+ },
+ "stages": {
+  "0": {
+   "start": 1798030294.335,
+   "end": 1798030330.675,
+   "minutes": 0.6,
+   "requests": 2,
+   "total_tokens": 63870,
+   "cost": 0
+  },
+  "1": {
+   "start": 1798030330.675,
+   "end": 1798030398.228,
+   "minutes": 1.1,
+   "requests": 4,
+   "total_tokens": 145006,
+   "cost": 0
+  },
+  "2": {
+   "start": 1798030398.229,
+   "end": 1798030733.562,
+   "minutes": 5.6,
+   "requests": 12,
+   "total_tokens": 554524,
+   "cost": 0
+  },
+  "3": {
+   "start": 1798030733.563,
+   "end": 1798031161.433,
+   "minutes": 7.1,
+   "requests": 8,
+   "total_tokens": 469075,
+   "cost": 0
+  },
+  "4": {
+   "start": 1798031161.434,
+   "end": 1798031726.327,
+   "minutes": 9.4,
+   "requests": 17,
+   "total_tokens": 1293991,
+   "cost": 0
+  },
+  "5": {
+   "start": 1798031726.327,
+   "end": 1798032293.807,
+   "minutes": 9.5,
+   "requests": 24,
+   "total_tokens": 2357071,
+   "cost": 0
+  }
+ }
+}

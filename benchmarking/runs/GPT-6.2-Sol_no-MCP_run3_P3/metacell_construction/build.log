@@ -1,0 +1,48 @@
+There were 11 warnings (use warnings() to see them)
+Input cells: 7498  features selected: 10321 
+Warning: Data is of class dgeMatrix. Coercing to dgCMatrix.
+Warning messages:
+1: In MetacellsByGroups(x, group.by = keys, ident.group = "annotation",  :
+  Removing the following groups that did not meet min_cells: Sample-13#GFP#MHb-Neuron#MHb-4, Sample-13#GFP#MHb-Neuron#MHb-5, Sample-14#Nurr2c#MHb-Neuron#MHb-4, Sample-14#Nurr2c#MHb-Neuron#MHb-5, Sample-16#Nurr2c#MHb-Neuron#MHb-4, Sample-16#Nurr2c#MHb-Neuron#MHb-5, Sample-2#Nurr2c#MHb-Neuron#MHb-5, Sample-3#Nurr2c#MHb-Neuron#MHb-1, Sample-3#Nurr2c#MHb-Neuron#MHb-2, Sample-3#Nurr2c#MHb-Neuron#MHb-5, Sample-8#GFP#MHb-Neuron#MHb-1, Sample-8#GFP#MHb-Neuron#MHb-2, Sample-8#GFP#MHb-Neuron#MHb-4, Sample-8#GFP#MHb-Neuron#MHb-5, Sample-9#GFP#MHb-Neuron#MHb-1, Sample-9#GFP#MHb-Neuron#MHb-2
+2: In (function (seurat_obj, name = "agg", ident.group = "seurat_clusters",  :
+  Metacell failed
+3: In (function (seurat_obj, name = "agg", ident.group = "seurat_clusters",  :
+  Metacell failed
+4: In (function (seurat_obj, name = "agg", ident.group = "seurat_clusters",  :
+  Metacell failed
+5: In (function (seurat_obj, name = "agg", ident.group = "seurat_clusters",  :
+  Metacell failed
+6: In (function (seurat_obj, name = "agg", ident.group = "seurat_clusters",  :
+  Metacell failed
+Metacells: 1506 
+Metacell construction and normalization only
+Input: /data/GSE208081_MHb_neuronmap.rds 
+Input cells: 7498 
+Selected genes: 10321 (nonzero RNA counts in at least 375 cells)
+Grouping: Sample, Group, cell_type, annotation  | Identity: annotation
+Construction: RNA counts averaged, all 50 Harmony dimensions, k=25, max_shared=15, min_cells=25, target_metacells=100
+Normalization: LogNormalize, scale factor 10000
+Preview: 30 RNA PCs and UMAP on normalized metacells; seed 208081
+Metacells: 1506 
+Unique input cells represented: 6995 
+Maximum observed overlap: 15 
+
+                 below_min_cells         constructed_below_target 
+                              16                               26 
+no_metacells_returned_by_hdWGCNA                   target_reached 
+                               5                                7 
+
+Counts by condition and annotation:
+  Group annotation n_input_cells n_metacells n_unique_cells_used
+ Nurr2c      MHb-1          1145         215                1047
+    GFP      MHb-1           475         112                 431
+ Nurr2c      MHb-2          1138         272                1095
+    GFP      MHb-2           483         116                 431
+ Nurr2c      MHb-3          1301         203                1252
+    GFP      MHb-3          1368         208                1314
+ Nurr2c      MHb-4           443         104                 397
+    GFP      MHb-4           344          59                 289
+ Nurr2c      MHb-5           584         177                 532
+    GFP      MHb-5           217          40                 207
+
+No soft-threshold selection, network construction, or module detection was run.

@@ -1,0 +1,22 @@
+There were 11 warnings (use warnings() to see them)
+Warning: Data is of class dgeMatrix. Coercing to dgCMatrix.
+Warning messages:
+1: In MetacellsByGroups(seurat_obj = seurat_obj, group.by = group_by,  :
+  Removing the following groups that did not meet min_cells: MHb-Neuron#Sample-13#GFP#MHb-4, MHb-Neuron#Sample-13#GFP#MHb-5, MHb-Neuron#Sample-14#Nurr2c#MHb-4, MHb-Neuron#Sample-14#Nurr2c#MHb-5, MHb-Neuron#Sample-16#Nurr2c#MHb-4, MHb-Neuron#Sample-16#Nurr2c#MHb-5, MHb-Neuron#Sample-2#Nurr2c#MHb-5, MHb-Neuron#Sample-3#Nurr2c#MHb-1, MHb-Neuron#Sample-3#Nurr2c#MHb-2, MHb-Neuron#Sample-3#Nurr2c#MHb-5, MHb-Neuron#Sample-8#GFP#MHb-1, MHb-Neuron#Sample-8#GFP#MHb-2, MHb-Neuron#Sample-8#GFP#MHb-4, MHb-Neuron#Sample-8#GFP#MHb-5, MHb-Neuron#Sample-9#GFP#MHb-1, MHb-Neuron#Sample-9#GFP#MHb-2
+2: In (function (seurat_obj, name = "agg", ident.group = "seurat_clusters",  :
+  Metacell failed
+3: In (function (seurat_obj, name = "agg", ident.group = "seurat_clusters",  :
+  Metacell failed
+4: In (function (seurat_obj, name = "agg", ident.group = "seurat_clusters",  :
+  Metacell failed
+5: In (function (seurat_obj, name = "agg", ident.group = "seurat_clusters",  :
+  Metacell failed
+6: In (function (seurat_obj, name = "agg", ident.group = "seurat_clusters",  :
+  Metacell failed
+Normalizing layer: counts
+Performing log-normalization
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+Warning message:
+The following requested variables were not found: condition 

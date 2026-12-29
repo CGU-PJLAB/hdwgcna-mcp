@@ -1,0 +1,35 @@
+Warning: stack imbalance in 'invisible', 2 then 4
+There were 11 warnings (use warnings() to see them)
+Starting module network: black
+Finished module network: black (PDF and PNG)
+Starting module network: blue
+Finished module network: blue (PDF and PNG)
+Starting module network: brown
+Finished module network: brown (PDF and PNG)
+Starting module network: green
+Finished module network: green (PDF and PNG)
+Starting module network: magenta
+Finished module network: magenta (PDF and PNG)
+Starting module network: pink
+Finished module network: pink (PDF and PNG)
+Starting module network: red
+Finished module network: red (PDF and PNG)
+Starting module network: turquoise
+Finished module network: turquoise (PDF and PNG)
+Starting module network: yellow
+Finished module network: yellow (PDF and PNG)
+All module networks complete; starting enrichment
+Enriching against GO_Biological_Process_2021
+Enriching against GO_Cellular_Component_2021
+Enriching against GO_Molecular_Function_2021
+Enriching against WikiPathways_2019_Mouse
+Enriching against KEGG_2019_Mouse
+Saving final Seurat object
+Completed modules (9): black, blue, brown, green, magenta, pink, red, turquoise, yellow
+Grey excluded.
+Network panels: 9 PDFs and 9 PNGs (10 inner and 15 outer genes per module).
+Enrichment: 45 module-library comparisons, 72513 tested term rows, 118 rows with BH FDR < 0.05.
+One-sided hypergeometric overrepresentation using the exact Enrichr GMT libraries. The background for each library was the intersection of network genes and library genes (case-insensitive symbol matching); BH correction per module and library across all testable terms.
+Up to 100 genes per module ranked by own-module kME. Plots show up to 10 overlapping terms ranked by BH-adjusted p-value (including nonsignificant terms if needed).
+Enrichment figures: 9 module PDFs with five database pages each, plus 45 individual PNGs.
+Final Seurat object contains the enrichment table, coverage, input genes and module network plot data. Stopped after the requested outputs.

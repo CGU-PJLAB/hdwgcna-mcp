@@ -1,0 +1,6 @@
+Modules: black, blue, brown, green, magenta, pink, red, turquoise, yellow
+Networks plotted serially: 9. Each has 10 inner and 15 outer genes ordered by kME.
+Enrichment completed for 45 module–library combinations using 100 query genes per module; 45 plots each in PDF and PNG.
+Terms with overlap: 9955; results with BH FDR <= 0.05: 105.
+Source: exact named Enrichr libraries, downloaded as GMT. Tests were local; no gene lists submitted to an external service. Background is network genes annotated in each library.
+Final Seurat object retains module-analysis results and adds enrichment results. Grey was excluded throughout.

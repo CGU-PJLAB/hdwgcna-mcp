@@ -1,0 +1,21 @@
+options(future.globals.maxSize=8*1024^3)
+suppressMessages({library(Seurat);library(hdWGCNA);library(ggplot2);library(enrichR)})
+o<-readRDS("modules/seurat_hdWGCNA_updated.rds")
+mods<-setdiff(levels(GetModules(o)$module),"grey");print(mods)
+for(m in mods){
+  cat("Plotting",m,"\n")
+  ModuleNetworkPlot(o,mods=m,outdir="module_networks_raw",n_inner=10,n_outer=15)
+  pdfs<-list.files(file.path("module_networks_raw",m),pattern="pdf$",full.names=TRUE)
+  if(!length(pdfs)) pdfs<-list.files("module_networks_raw",pattern=paste0(m,".*pdf$"),recursive=TRUE,full.names=TRUE)
+  print(pdfs)
+  file.copy(pdfs[1],sprintf("module_networks/network_%s.pdf",m),overwrite=TRUE)
+  system(sprintf("pdftoppm -png -r 120 -singlefile module_networks/network_%s.pdf module_networks/network_%s",m,m))
+}
+dbs<-c("GO_Biological_Process_2021","GO_Cellular_Component_2021","GO_Molecular_Function_2021","WikiPathways_2019_Mouse","KEGG_2019_Mouse")
+o<-RunEnrichr(o,dbs=dbs,max_genes=100)
+tab<-GetEnrichrTable(o);write.csv(tab,"enrichment/enrichr_table.csv",row.names=FALSE)
+print(table(tab$module,tab$db))
+EnrichrBarPlot(o,outdir="enrichment/barplots",n_terms=10,plot_size=c(5,7),logscale=TRUE)
+EnrichrDotPlot(o,mods="all",database="GO_Biological_Process_2021",n_terms=10) -> dp
+ggsave("enrichment/enrichr_dotplot_GO_BP.pdf",dp,width=9,height=8)
+saveRDS(o,"final_seurat_hdWGCNA.rds")

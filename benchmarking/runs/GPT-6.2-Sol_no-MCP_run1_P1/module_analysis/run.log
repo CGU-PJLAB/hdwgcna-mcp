@@ -1,0 +1,71 @@
+Warning: stack imbalance in '<-', 2 then 4
+There were 11 warnings (use warnings() to see them)
+Calculating module eigengenes with Sample Harmony correction
+[1] "green"
+Centering and scaling data matrix
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+[1] "grey"
+Centering and scaling data matrix
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+[1] "turquoise"
+Centering and scaling data matrix
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+[1] "yellow"
+Centering and scaling data matrix
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+[1] "blue"
+Centering and scaling data matrix
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+[1] "red"
+Centering and scaling data matrix
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+[1] "brown"
+Centering and scaling data matrix
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+[1] "magenta"
+Centering and scaling data matrix
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+[1] "pink"
+Centering and scaling data matrix
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+[1] "black"
+Centering and scaling data matrix
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+There were 15 warnings (use warnings() to see them)
+Calculating Pearson kME and symmetric intramodular TOM degree
+Scoring top 25 signatures with UCell
+Generating TOM-based gene network visualizations
+Saving updated Seurat object
+MHb-Neuron cells: 7498 across 11 samples
+Assigned modules: 9; assigned genes: 6051; total network genes: 10321
+Module eigengenes were computed by module-wise PCA on normalized RNA and Harmony-adjusted by Sample. Original module assignments were retained.
+Pearson kME uses normalized single-cell RNA expression and Sample-adjusted eigengenes. TOM intramodular degree sums same-module connections, excluding self-links.
+UCell scores use 25 genes per assigned module, ranked by own-module kME, evaluated against whole RNA counts.
+Each edge plot shows the strongest requested fraction within each edge group (within a module or between modules), rounding to a whole edge. Edges are undirected and self-links were excluded.
+The gene-network UMAP embeds all assigned genes using TOM similarities to the 10 top hubs per module.
+               plot genes hubs labels eligible_edges displayed_edges
+1  hub_gene_network    72   27     27           2556            1917
+2 gene_network_umap  6051   90     45         540495           27025
+  target_fraction displayed_fraction
+1            0.75         0.75000000
+2            0.05         0.05000046

@@ -1,0 +1,13 @@
+Soft-Power Testing Summary
+Network type: signed
+Correlation function: cor (Pearson)
+datExpr dimensions: 1506 metacells x 10321 genes
+Recommended soft power (lowest Power with SFT.R.sq >= 0.8): 4 
+Recommended soft power (lowest Power > 3 with SFT.R.sq >= 0.8): 4 
+User-specified soft power used for network construction: 7
+Metrics at Power = 7:
+  Power SFT.R.sq     slope truncated.R.sq  mean.k. median.k.   max.k.
+7     7 0.829169 -1.557428      0.9680978 231.4069  138.7769 1078.448
+Metrics at Recommended Power = 4 :
+  Power  SFT.R.sq    slope truncated.R.sq mean.k. median.k.   max.k.
+4     4 0.8030808 -2.69555      0.8089971 893.494  777.3083 1848.169

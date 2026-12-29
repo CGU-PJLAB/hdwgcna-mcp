@@ -1,0 +1,68 @@
+There were 11 warnings (use warnings() to see them)
+Reading completed metacell checkpoint
+Testing soft powers on 1504 metacells and 10321 genes
+pickSoftThreshold: will use block size 4334.
+ pickSoftThreshold: calculating connectivity for given powers...
+   ..working on genes 1 through 4334 of 10321
+   ..working on genes 4335 through 8668 of 10321
+   ..working on genes 8669 through 10321 of 10321
+   Power SFT.R.sq  slope truncated.R.sq mean.k. median.k. max.k.
+1      1    0.102  7.190          0.925  5250.0  5.25e+03   5710
+2      2    0.204 -3.740          0.584  2790.0  2.71e+03   3540
+3      3    0.545 -3.100          0.432  1540.0  1.44e+03   2440
+4      4    0.799 -2.730          0.819   894.0  7.79e+02   1850
+5      5    0.829 -2.220          0.943   542.0  4.30e+02   1490
+6      6    0.822 -1.810          0.964   346.0  2.42e+02   1250
+7      7    0.819 -1.550          0.967   232.0  1.39e+02   1080
+8      8    0.837 -1.370          0.975   164.0  8.06e+01    960
+9      9    0.848 -1.240          0.978   122.0  4.75e+01    865
+10    10    0.859 -1.150          0.979    94.5  2.83e+01    788
+11    12    0.892 -1.040          0.981    62.8  1.04e+01    672
+12    14    0.923 -0.968          0.982    45.9  4.00e+00    587
+13    16    0.946 -0.927          0.982    35.7  1.57e+00    523
+14    18    0.967 -0.897          0.989    28.8  6.42e-01    471
+15    20    0.974 -0.881          0.988    23.9  2.69e-01    427
+16    22    0.978 -0.873          0.986    20.2  1.15e-01    390
+17    24    0.982 -0.872          0.986    17.3  4.94e-02    358
+18    26    0.984 -0.871          0.985    14.9  2.21e-02    331
+19    28    0.987 -0.870          0.987    13.0  9.97e-03    306
+20    30    0.984 -0.877          0.983    11.5  4.60e-03    285
+Warning message:
+executing %dopar% sequentially: no parallel backend registered 
+WGCNA recommended: 5 hdWGCNA automatic: 5 requested: 7 
+Constructing signed Pearson network at power 7 
+ Calculating consensus modules and module eigengenes block-wise from all genes
+ Calculating topological overlaps block-wise from all genes
+   Flagging genes and samples with too many missing values...
+    ..step 1
+ ....Working on set 1
+    TOM calculation: adjacency..
+    ..will not use multithreading.
+     Fraction of slow calculations: 0.000000
+    ..connectivity..
+    ..matrix multiplication (system BLAS)..
+    ..normalization..
+    ..done.
+ ..Working on block 1 .
+ ....Working on set 1
+ ....Calculating consensus network
+ ..Working on block 1 .
+ ....clustering and detecting modules..
+ ....calculating eigengenes..
+ ....checking consensus modules for statistical meaningfulness..
+ ....checking for genes that should be reassigned..
+ ..merging consensus modules that are too close..
+     mergeCloseModules: Merging modules whose distance is less than 0.2
+       Calculating new MEs...
+Saving network checkpoint and standalone model
+# MHb-Neuron co-expression network
+
+- Used 1504 normalized RNA metacells pooled across the retained samples, conditions, and annotations; 10321 of 10321 selected genes passed expression QC.
+- Tested signed Pearson soft powers 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30.
+- At R² ≥ 0.80, the hdWGCNA automatic recommendation was 5 (lowest tested power above 3 that met the threshold). The WGCNA picker returned 5.
+- Built the network at the requested power 7 (scale-free fit R² = 0.8191).
+- Signed adjacency, Pearson correlation, signed TOM, minimum module size 50, module merge cut height 0.20.
+- Found 9 modules containing 5904 genes; 4417 genes were unassigned (grey).
+- Stopped after network construction; no downstream module eigengene, trait association, or hub-gene analysis was run.
+
+The TOM is stored separately in `TOM/`; `tom_gene_order.csv` gives its row/column order. `network_model.rds` is the standalone network model; `mhb_network_checkpoint.rds` contains the parent Seurat object and hdWGCNA network state. 
