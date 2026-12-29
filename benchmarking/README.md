@@ -37,7 +37,12 @@ Text files over 1 MB are compressed as `.gz`. R can read a compressed CSV direct
 - Seurat objects (`.rds`) and TOM files (`.rda`), which the saved scripts recreate. Those of the example run are in the release linked above.
 - Plots and app job files, except in `example_run/`, and Enrichr library files downloaded by the models.
 - Chat logs of the client tests.
-- The R reference analysis. `check.py` and `check_nomcp.py` need its tables to run.
+
+## R reference analysis
+
+- `hdwgcna_R_reference.zip` in the [1.0.0](https://github.com/CGU-PJLAB/hdwgcna-mcp/releases/tag/1.0.0) release: R script and result tables of the reference analysis.
+- `evaluation_code/check.py`: compares app and natural-language runs with the R reference.
+- `evaluation_code/check_nomcp.py`: compares no-MCP runs with the R reference.
 
 ## Changes to the files
 
@@ -47,4 +52,4 @@ To rerun a script, replace the paths in it with your own.
 
 ## Data
 
-The input dataset is GSE208081 in the Gene Expression Omnibus. Image: `sinnn90/hdwgcna-mcp-app:1.0.0`.
+The input dataset is GSE208081 in the Gene Expression Omnibus. The Seurat object used in all runs, `GSE208081_MHb_neuronmap.rds`, is in the [1.0.0](https://github.com/CGU-PJLAB/hdwgcna-mcp/releases/tag/1.0.0) release. Image: `sinnn90/hdwgcna-mcp-app:1.0.0`.
