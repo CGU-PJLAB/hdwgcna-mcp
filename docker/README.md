@@ -18,6 +18,11 @@ Build the linux/amd64 image from the repository root:
 docker build --platform linux/amd64 -f docker/amd64/Dockerfile -t hdwgcna-mcp-app:1.0.0-amd64 .
 ```
 
-The linux/arm64 image uses the same package versions. It was built on an earlier
-image of this project that is not published, so it cannot be rebuilt from this
-repository alone. Use the released image instead.
+Build the linux/arm64 image from the repository root:
+
+```sh
+docker build --platform linux/arm64 -f docker/arm64/Dockerfile -t hdwgcna-mcp-app:1.0.0-arm64 .
+```
+
+The linux/arm64 image uses the same package versions. Its R environment comes from
+`sinnn90/hdwgcna-mcp-app:0.1.2`, an earlier image on Docker Hub. Use 1.0.0 for analysis.
