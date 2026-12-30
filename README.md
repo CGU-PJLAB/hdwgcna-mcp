@@ -5,6 +5,11 @@ analysis of single-cell RNA-seq data from an AI chat client. It provides an inte
 app with a fixed workflow and 31 [MCP](https://modelcontextprotocol.io) tools. The scripts,
 parameters, logs, and results of every step are saved in one output folder.
 
+## Documentation
+
+For installation, parameter settings, and the steps to reproduce the manuscript analysis,
+please refer to the [hdWGCNA-MCP User Guide](https://app.notion.com/p/44659a0bfaaf811c96e6c23f369cdbbf).
+
 ## Requirements
 
 - Docker
